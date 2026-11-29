@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:48:47.660037228Z",
+    "generatedAt": "2026-11-29T12:45:22.808328754Z",
     "module": ":src:ru:usagi",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 5705163226489175947,
             "name": "Usagi",
             "lang": "ru",
             "baseUrl": "https://web.usagi.one",
-            "status": "DOWN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,33 +22,35 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "DOWN",
-                    "durationMs": 30054,
-                    "message": "the site is unreachable (Connect timed out); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: Connect timed out"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 1007,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 30039,
-                    "message": "the site is unreachable (Connect timed out); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: Connect timed out"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 1177,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Поднятие уровня в одиночку -> /podniatie_urovnia_v_odinochku__A3b2ec",
+                        "Клинок, рассекающий демонов -> /blade_of_demon_destruction",
+                        "Сказания о демонах и богах -> /tales_of_demons_and_gods"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 30059,
-                    "message": "the site is unreachable (Connect timed out); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: Connect timed out"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 424,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Система четырехугольника -> /anomalous_system_quadrangle",
+                        "Удел Ненависти -> /urami_koi__koi__urami_koi",
+                        "Я начал играть за призывательницу в VRMMO -> /i_started_as_summoner_in_vrmmo"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -61,54 +63,74 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 996,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Поднятие уровня в одиночку -> /podniatie_urovnia_v_odinochku__A3b2ec",
+                        "Поднятие уровня в одиночку: Рагнарёк -> /the_solo_leveling__ragnarok",
+                        "Поднятие уровня в одиночку: Истоки Охотника -> /solo_leveling__hunter_origin"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
+                    "name": "chapters",
+                    "status": "BLOCKED",
+                    "durationMs": 419,
+                    "message": "the source requires login or credentials the sweep cannot provide; the source is not broken",
+                    "notes": [
+                        "java.lang.Exception: Для просмотра контента необходима авторизация через WebView🌍 или включите автоматическую авторизацию в настройках расширения"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:57:10.578984987Z",
+    "comparedTo": "2026-11-27T12:48:47.660037228Z",
     "changes": [
         {
             "source": "Usagi",
             "lang": "ru",
             "scenario": "connectivity",
-            "from": "WARN",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "Usagi",
             "lang": "ru",
             "scenario": "popular",
-            "from": "BLOCKED",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "Usagi",
             "lang": "ru",
             "scenario": "latest",
-            "from": "BLOCKED",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
+        },
+        {
+            "source": "Usagi",
+            "lang": "ru",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Usagi",
+            "lang": "ru",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "BLOCKED"
         }
     ],
     "throttledHosts": []

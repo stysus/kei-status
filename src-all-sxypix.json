@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:42:15.215132258Z",
+    "generatedAt": "2026-11-29T12:19:42.431409735Z",
     "module": ":src:all:sxypix",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 2675708767508746065,
             "name": "SxyPix",
             "lang": "all",
             "baseUrl": "https://www.sxypix.com",
-            "status": "WARN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 518,
+                    "status": "WARN",
+                    "durationMs": 516,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 403"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 293,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Blake Blossom, Kaby Snow, Slim Poke, Chocolate Rod, Hollywood Cash, Sly Diggler & Goldey - Blonde Beauty Takes 6 Cocks In First Gangbang -> c7730f5bddde1643b800518e3b6134a3",
-                        "!Perfect Hottie -> 52f54470f3bc9ff03110ff17f90e60de",
-                        "#MomsTeachSex Elizabeth Skylar - Before I Leave Stepmom Teaches Me How To Be A Man -> 1087965e158418706426e56492ec23e7"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 144,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 218,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Audrey Bitoni-Emergency Dick Distraction-Brazzers -> d0470e1783454371585726acad1077d9",
-                        "Violet Starr-My Dads Hot Girlfriend -> f5c5a46ad7773840c2c132101ef23d25",
-                        "Kylee Strutt-Tits On a Plane-Brazzers -> 3533dbb04728eb8d7e9a3c7fc3633b77"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 142,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,100 +61,82 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "WARN",
-                    "durationMs": 203,
-                    "message": null,
-                    "notes": [
-                        "returned an empty list",
-                        "query \"Blake Blossom, Kaby Snow, Slim Poke, Chocolate Rod, Hollywood Cash, Sly Diggler & Goldey\" matched no results in the first page",
-                        "a retry without punctuation (\"Blake Blossom Kaby Snow Slim Poke Chocolate Rod Hollywood Cash Sly Diggler Goldey\") also matched nothing"
-                    ],
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 496,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Gallery -> c7730f5bddde1643b800518e3b6134a3"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 461,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://x.sxypix.com/pixiw/4USid9KLQOowiv6UM63qEA/1795914000/o/615a8441dc8ea/c7730f5bddde1643b800518e3b6134a3/107186269f01c0607a2a8f6d33596ba4.webp",
-                        "https://x.sxypix.com/pixiw/hBimmpnLSMAByaO66Z0NYw/1795914000/o/615a8441dc8ea/c7730f5bddde1643b800518e3b6134a3/28ab7fc3735631c6fec618feefd6d398.webp",
-                        "https://x.sxypix.com/pixiw/7pUs20wlC7Wpyv8cIZSsAQ/1795914000/o/615a8441dc8ea/c7730f5bddde1643b800518e3b6134a3/0d6a2fb3012040ca6001cb85f6ead0b3.webp"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 662,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-25T13:11:33.311196513Z",
+    "comparedTo": "2026-11-27T12:42:15.215132258Z",
     "changes": [
         {
             "source": "SxyPix",
             "lang": "all",
             "scenario": "connectivity",
-            "from": "WARN",
-            "to": "PASS"
-        },
-        {
-            "source": "SxyPix",
-            "lang": "all",
-            "scenario": "popular",
-            "from": "BLOCKED",
-            "to": "PASS"
-        },
-        {
-            "source": "SxyPix",
-            "lang": "all",
-            "scenario": "latest",
-            "from": "BLOCKED",
-            "to": "PASS"
-        },
-        {
-            "source": "SxyPix",
-            "lang": "all",
-            "scenario": "search",
-            "from": "SKIP",
+            "from": "PASS",
             "to": "WARN"
         },
         {
             "source": "SxyPix",
             "lang": "all",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "SxyPix",
+            "lang": "all",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "SxyPix",
+            "lang": "all",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "SxyPix",
+            "lang": "all",
+            "scenario": "search",
+            "from": "WARN",
+            "to": "SKIP"
         },
         {
             "source": "SxyPix",
             "lang": "all",
             "scenario": "pages",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "SxyPix",
             "lang": "all",
             "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

@@ -1,100 +1,43 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:41:41.312155025Z",
+    "generatedAt": "2026-11-29T12:04:37.429648226Z",
     "module": ":src:fr:manganova",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
-            "sourceId": 514127183927359583,
-            "name": "MangaNova",
-            "lang": "fr",
-            "baseUrl": "https://www.manga-nova.com",
-            "status": "BLOCKED",
+            "sourceId": 0,
+            "name": ":src:fr:manganova",
+            "lang": "",
+            "baseUrl": "",
+            "status": "FAIL",
             "scenarios": [
                 {
-                    "name": "metadata",
-                    "status": "PASS",
+                    "name": "load",
+                    "status": "FAIL",
                     "durationMs": 0,
-                    "message": null,
-                    "notes": [],
-                    "samples": []
-                },
-                {
-                    "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 257,
-                    "message": null,
-                    "notes": [
-                        "home page returned HTTP 500"
-                    ],
-                    "samples": []
-                },
-                {
-                    "name": "popular",
-                    "status": "BLOCKED",
-                    "durationMs": 399,
-                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
-                    ],
-                    "samples": []
-                },
-                {
-                    "name": "latest",
-                    "status": "BLOCKED",
-                    "durationMs": 207,
-                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
-                    ],
-                    "samples": []
-                },
-                {
-                    "name": "filters",
-                    "status": "PASS",
-                    "durationMs": 0,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "0 filters"
-                    ]
-                },
-                {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
-                    "samples": []
-                },
-                {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
-                    "samples": []
-                },
-                {
-                    "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "message": "Missing extensions-source/src/fr/manganova/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:fr:manganova :src:fr:manganova:dumpHarnessClasspath",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-22T11:45:45.245814697Z",
+    "comparedTo": "2026-11-27T12:41:41.312155025Z",
     "changes": [
+        {
+            "source": ":src:fr:manganova",
+            "lang": "",
+            "scenario": null,
+            "from": null,
+            "to": "FAIL"
+        },
         {
             "source": "MangaNova",
             "lang": "fr",
-            "scenario": "connectivity",
-            "from": "PASS",
-            "to": "WARN"
+            "scenario": null,
+            "from": "BLOCKED",
+            "to": null
         }
     ],
     "throttledHosts": []

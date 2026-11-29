@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-26T13:05:41.271939530Z",
+    "generatedAt": "2026-11-29T12:28:11.262578972Z",
     "module": ":src:ru:yagamiproject",
     "sourceRoot": "",
-    "extensionCommit": "5244cf49",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 5458965504724393093,
             "name": "YagamiProject",
             "lang": "ru",
             "baseUrl": "https://read.yagami.me",
-            "status": "DOWN",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,33 +22,37 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "DOWN",
-                    "durationMs": 30852,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 1593,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 30005,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 1154,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Up Up Balloon -> /series/up_up_balloon/",
+                        "NCT: Dream Contact -> /series/nct_dream_contact/",
+                        "Momo Kanchou no Himitsu Kichi -> /series/momo_kanchou_no_himitsu_kichi/"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 30001,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
+                    "status": "WARN",
+                    "durationMs": 436,
+                    "message": null,
                     "notes": [
-                        "java.net.SocketTimeoutException: timeout"
+                        "duplicate manga urls: [/series/tower_of_god/]"
                     ],
-                    "samples": []
+                    "samples": [
+                        "Up Up Balloon -> /series/up_up_balloon/",
+                        "Goodbye Dragon Life, Hello Human Life -> /series/goodbye_dragon_life_hello_human_life/",
+                        "Tower of God -> /series/tower_of_god/"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -61,82 +65,98 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 376,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Up Up Balloon -> /series/up_up_balloon/"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 400,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Том 1. Глава 1 -> /read/up_up_balloon/1/1/"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 399,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://read.yagami.me/read/up_up_balloon/1/1/page/1",
+                        "https://read.yagami.me/read/up_up_balloon/1/1/page/2",
+                        "https://read.yagami.me/read/up_up_balloon/1/1/page/3"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 6305,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-30T01:35:11.435165472Z",
+    "comparedTo": "2026-11-26T13:05:41.271939530Z",
     "changes": [
         {
             "source": "YagamiProject",
             "lang": "ru",
             "scenario": "connectivity",
-            "from": "PASS",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "YagamiProject",
             "lang": "ru",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "YagamiProject",
             "lang": "ru",
             "scenario": "latest",
-            "from": "WARN",
-            "to": "DOWN"
-        },
-        {
-            "source": "YagamiProject",
-            "lang": "ru",
-            "scenario": "chapters",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "DOWN",
+            "to": "WARN"
         },
         {
             "source": "YagamiProject",
             "lang": "ru",
             "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "YagamiProject",
+            "lang": "ru",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
         },
         {
             "source": "YagamiProject",
             "lang": "ru",
             "scenario": "pages",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
         },
         {
             "source": "YagamiProject",
             "lang": "ru",
             "scenario": "images",
-            "from": "PASS",
-            "to": null
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

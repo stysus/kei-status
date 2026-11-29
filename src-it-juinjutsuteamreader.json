@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-23T13:12:16.350696291Z",
+    "generatedAt": "2026-11-29T12:21:22.077742815Z",
     "module": ":src:it:juinjutsuteamreader",
     "sourceRoot": "",
-    "extensionCommit": "582615a3",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 1779918793601923139,
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 584,
+                    "durationMs": 820,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,7 +31,7 @@
                 {
                     "name": "popular",
                     "status": "WARN",
-                    "durationMs": 169,
+                    "durationMs": 231,
                     "message": null,
                     "notes": [
                         "manga[0] has no thumbnail",
@@ -41,9 +41,9 @@
                         "manga[4] has no thumbnail"
                     ],
                     "samples": [
+                        "Choujin X -> /series/choujin-x/",
                         "One Piece -> /series/one-piece/",
-                        "Four Knights of Apocalypse - Mokushiroku no Yonkishi -> /series/four-knights-of-apocalypse-mokushiroku-no-yonkishi/",
-                        "Choujin X -> /series/choujin-x/"
+                        "Four Knights of Apocalypse - Mokushiroku no Yonkishi -> /series/four-knights-of-apocalypse-mokushiroku-no-yonkishi/"
                     ]
                 },
                 {
@@ -67,42 +67,44 @@
                 {
                     "name": "search",
                     "status": "WARN",
-                    "durationMs": 153,
+                    "durationMs": 207,
                     "message": null,
                     "notes": [
                         "returned an empty list",
-                        "query \"One Piece\" matched no results in the first page"
+                        "query \"Choujin X\" matched no results in the first page"
                     ],
                     "samples": []
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 857,
+                    "status": "WARN",
+                    "durationMs": 709,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "duplicate chapter urls: [/read/choujin-x/it/0/1/0/juin-jutsu-team/]"
+                    ],
                     "samples": [
-                        "One Piece 1199 ita: Ciò che è stato trasmesso di generazione in generazione -> /read/one-piece/it/0/1199/",
-                        "One Piece 1198 ita: L'isola dei mostri -> /read/one-piece/it/0/1198/",
-                        "One Piece 1197 ita: L'amore è difesa -> /read/one-piece/it/0/1197/"
+                        "Choujin X 78.1: Origami Anchor, Parte 1 -> /read/choujin-x/it/0/78/1/",
+                        "Choujin X 77.2: Cheese Pasta, Parte 2 -> /read/choujin-x/it/0/77/2/",
+                        "Choujin X 77.1: Cheese Pasta, Parte 1 -> /read/choujin-x/it/0/77/1/"
                     ]
                 },
                 {
                     "name": "pages",
                     "status": "PASS",
-                    "durationMs": 578,
+                    "durationMs": 586,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "https://www.juinjutsureader.ovh/content/comics/one-piece_5c20fe1b74f39/949-5-roronoa-zoro-cade-in-mare_5d41f9203b26b/00.jpg",
-                        "https://www.juinjutsureader.ovh/content/comics/one-piece_5c20fe1b74f39/949-5-roronoa-zoro-cade-in-mare_5d41f9203b26b/01.jpg",
-                        "https://www.juinjutsureader.ovh/content/comics/one-piece_5c20fe1b74f39/949-5-roronoa-zoro-cade-in-mare_5d41f9203b26b/02.png"
+                        "https://www.juinjutsureader.ovh/content/comics/choujin-x_60089471a11b7/26-2-estate-sull-isola-delle-bestie-parte-2_6307184d17b1b/00.jpg",
+                        "https://www.juinjutsureader.ovh/content/comics/choujin-x_60089471a11b7/26-2-estate-sull-isola-delle-bestie-parte-2_6307184d17b1b/01.png",
+                        "https://www.juinjutsureader.ovh/content/comics/choujin-x_60089471a11b7/26-2-estate-sull-isola-delle-bestie-parte-2_6307184d17b1b/02.png"
                     ]
                 },
                 {
                     "name": "images",
                     "status": "PASS",
-                    "durationMs": 930,
+                    "durationMs": 1557,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -110,7 +112,15 @@
             ]
         }
     ],
-    "comparedTo": "2026-11-19T12:01:14.419226724Z",
-    "changes": [],
+    "comparedTo": "2026-11-23T13:12:16.350696291Z",
+    "changes": [
+        {
+            "source": "Juin Jutsu Team Reader",
+            "lang": "it",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "WARN"
+        }
+    ],
     "throttledHosts": []
 }

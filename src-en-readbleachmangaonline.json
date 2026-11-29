@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-08T13:33:30.670281681Z",
+    "generatedAt": "2026-11-29T12:21:51.447221031Z",
     "module": ":src:en:readbleachmangaonline",
     "sourceRoot": "",
-    "extensionCommit": "48b29182",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 8536242988682411945,
             "name": "Read Bleach Manga Online",
             "lang": "en",
             "baseUrl": "https://ww7.readbleachmanga.com",
-            "status": "WARN",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,10 +22,13 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 727,
+                    "status": "WARN",
+                    "durationMs": 19564,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 522",
+                        "home page body is empty"
+                    ],
                     "samples": []
                 },
                 {
@@ -84,40 +87,55 @@
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 826,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Bleach Chapter 686.5 - No breaths from hell -> https://ww7.readbleachmanga.com/chapter/bleach-chapter-686.5/",
-                        "Bleach Chapter 686 - Death & Strawberry -> https://ww7.readbleachmanga.com/chapter/bleach-chapter-686/",
-                        "Bleach Chapter 685 -> https://ww7.readbleachmanga.com/chapter/bleach-chapter-685/"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 413,
+                    "message": "the site's origin server is not responding (HTTP 522); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 522"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 347,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.readbleachmanga.com/file/mangap/552/10686500/1.jpeg",
-                        "https://cdn.readbleachmanga.com/file/mangap/552/10686500/2.jpeg",
-                        "https://cdn.readbleachmanga.com/file/mangap/552/10686500/3.jpeg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 765,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": null,
-    "changes": [],
+    "comparedTo": "2026-11-08T13:33:30.670281681Z",
+    "changes": [
+        {
+            "source": "Read Bleach Manga Online",
+            "lang": "en",
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Read Bleach Manga Online",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Read Bleach Manga Online",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Read Bleach Manga Online",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
+        }
+    ],
     "throttledHosts": []
 }

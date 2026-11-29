@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:42:35.687921661Z",
+    "generatedAt": "2026-11-29T12:19:39.725511735Z",
     "module": ":src:en:streamexunoriginal",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 4588902933476711975,
             "name": "StreameX (unoriginal)",
             "lang": "en",
             "baseUrl": "https://streamex.hn",
-            "status": "PASS",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,23 +22,23 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 2200,
-                    "message": null,
-                    "notes": [],
+                    "status": "BLOCKED",
+                    "durationMs": 3681,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from streamex.hn (HTTP 503)"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 223,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Chainsaw Man -> 105778",
-                        "Solo Leveling -> 105398",
-                        "Jujutsu Kaisen -> 101517"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 182,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from streamex.hn (HTTP 503)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
@@ -59,66 +59,74 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 408,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chainsaw Man -> 105778",
-                        "Tatsuki Fujimoto Before Chainsaw Man: 22-26 -> 141157",
-                        "Tatsuki Fujimoto Before Chainsaw Man: 17-21 -> 139855"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 433,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 232 -> /manga/read/105778?chapterId=723-10232000/chainsaw-man-chapter-232",
-                        "Chapter 231 -> /manga/read/105778?chapterId=723-10231000/chainsaw-man-chapter-231",
-                        "Chapter 230 -> /manga/read/105778?chapterId=723-10230000/chainsaw-man-chapter-230"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 221,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://www.streamex.hn/api/manga-image?url=https%3A%2F%2Fcdn.readdetectiveconan.com%2Ffile%2Fmangap%2F723%2F10001000%2F1.jpeg%3Ft%3D1663049146",
-                        "https://www.streamex.hn/api/manga-image?url=https%3A%2F%2Fcdn.readdetectiveconan.com%2Ffile%2Fmangap%2F723%2F10001000%2F2.jpeg%3Ft%3D1663049146",
-                        "https://www.streamex.hn/api/manga-image?url=https%3A%2F%2Fcdn.readdetectiveconan.com%2Ffile%2Fmangap%2F723%2F10001000%2F3.jpeg%3Ft%3D1663049146"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1005,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:16.122800901Z",
+    "comparedTo": "2026-11-27T12:42:35.687921661Z",
     "changes": [
         {
             "source": "StreameX (unoriginal)",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
-            "source": ":src:en:streamexunoriginal",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "StreameX (unoriginal)",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "StreameX (unoriginal)",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "StreameX (unoriginal)",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "StreameX (unoriginal)",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "StreameX (unoriginal)",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

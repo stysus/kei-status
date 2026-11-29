@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:48:05.718886706Z",
+    "generatedAt": "2026-11-29T12:20:28.920286531Z",
     "module": ":src:it:nifteam",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 7816508865953731299,
@@ -23,41 +23,30 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 857,
+                    "durationMs": 1206,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 474,
+                    "status": "WARN",
+                    "durationMs": 247,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "#DRCL Midnight Children -> /slide/series/drcl-midnight-children/",
-                        "Astro Royale -> /slide/series/astro-royale/",
-                        "B - Manga -> /slide/series/b-manga/"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
                     "status": "WARN",
-                    "durationMs": 195,
+                    "durationMs": 206,
                     "message": null,
                     "notes": [
-                        "manga[0] has no thumbnail",
-                        "manga[1] has no thumbnail",
-                        "manga[2] has no thumbnail",
-                        "manga[3] has no thumbnail",
-                        "manga[4] has no thumbnail",
-                        "duplicate manga urls: [/slide/series/b2-manga/, /slide/series/f-manga/, /slide/series/nif-bl/]"
+                        "returned an empty list"
                     ],
-                    "samples": [
-                        "NIF - BL -> /slide/series/nif-bl/",
-                        "B2 - Manga -> /slide/series/b2-manga/",
-                        "One Piece NIF -> /slide/series/one-piece-nif/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -70,86 +59,68 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "WARN",
-                    "durationMs": 185,
-                    "message": null,
-                    "notes": [
-                        "manga[0] has no thumbnail"
-                    ],
-                    "samples": [
-                        "#DRCL Midnight Children -> /slide/series/drcl-midnight-children/"
-                    ]
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 190,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 1: One Shot -> /slide/read/drcl-midnight-children/it/0/1/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 235,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://read-nifteam.info/slide/content/comics/drcl-midnight-children_5fe658e18839b/1-0-one-shot_5fe658f30c579/00.png",
-                        "https://read-nifteam.info/slide/content/comics/drcl-midnight-children_5fe658e18839b/1-0-one-shot_5fe658f30c579/01.png",
-                        "https://read-nifteam.info/slide/content/comics/drcl-midnight-children_5fe658e18839b/1-0-one-shot_5fe658f30c579/02-03.png"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1176,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:58:03.078245276Z",
+    "comparedTo": "2026-11-27T12:48:05.718886706Z",
     "changes": [
         {
             "source": "NIFTeam",
             "lang": "it",
             "scenario": "popular",
-            "from": "WARN",
-            "to": "PASS"
-        },
-        {
-            "source": "NIFTeam",
-            "lang": "it",
-            "scenario": "search",
-            "from": "SKIP",
+            "from": "PASS",
             "to": "WARN"
         },
         {
             "source": "NIFTeam",
             "lang": "it",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "NIFTeam",
+            "lang": "it",
+            "scenario": "search",
+            "from": "WARN",
+            "to": "SKIP"
         },
         {
             "source": "NIFTeam",
             "lang": "it",
             "scenario": "pages",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "NIFTeam",
             "lang": "it",
             "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

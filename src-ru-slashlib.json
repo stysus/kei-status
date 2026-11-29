@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T13:01:02.955603306Z",
+    "generatedAt": "2026-11-29T12:29:28.636995017Z",
     "module": ":src:ru:slashlib",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 2730544188738947015,
@@ -23,35 +23,39 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 972,
+                    "durationMs": 668,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "BLOCKED",
-                    "durationMs": 10035,
-                    "message": "the site requires a WebView session the sweep's browser did not complete; the source is not broken",
-                    "notes": [
-                        "keiyoushi.utils.WebViewTimeoutException: Timed out waiting for WebView after 10s"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 8099,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Secret Alliance -> /23435--secret-alliance",
+                        "Surviving Romance -> /60127--a-surviving-romance-",
+                        "Wolf and dog -> /24394--wolf-and-dog"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "BLOCKED",
-                    "durationMs": 10036,
-                    "message": "the site requires a WebView session the sweep's browser did not complete; the source is not broken",
-                    "notes": [
-                        "keiyoushi.utils.WebViewTimeoutException: Timed out waiting for WebView after 10s"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 873,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Plot Armor ON! -> /276795--plot-armor-on",
+                        "It’s Not My Fault That I’m Not Popular! -> /1219--watashi-ga-motenai-no-wa-dou-kangaete-mo-omaera-ga-warui",
+                        "From Now on We Begin Ethics. -> /23011--koko-wa-ima-kara-rinri-desu"
+                    ]
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -59,47 +63,65 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 1458,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Secret Alliance -> /23435--secret-alliance"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
+                    "name": "chapters",
+                    "status": "BLOCKED",
+                    "durationMs": 1475,
+                    "message": "the source requires login or credentials the sweep cannot provide; the source is not broken",
+                    "notes": [
+                        "java.io.IOException: HTTP error 404. Проверьте сайт. Попробуйте авторизоваться через WebView🌎︎ и обновите список. Для завершения авторизации может потребоваться перезапустить приложение с полной остановкой."
+                    ],
                     "samples": []
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:16.166207620Z",
+    "comparedTo": "2026-11-27T13:01:02.955603306Z",
     "changes": [
         {
             "source": "SlashLib",
             "lang": "ru",
-            "scenario": null,
-            "from": null,
-            "to": "BLOCKED"
+            "scenario": "popular",
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
-            "source": ":src:ru:slashlib",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "SlashLib",
+            "lang": "ru",
+            "scenario": "latest",
+            "from": "BLOCKED",
+            "to": "PASS"
+        },
+        {
+            "source": "SlashLib",
+            "lang": "ru",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "SlashLib",
+            "lang": "ru",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "BLOCKED"
         }
     ],
     "throttledHosts": []

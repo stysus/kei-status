@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:53:18.533346035Z",
+    "generatedAt": "2026-11-29T12:21:27.855110364Z",
     "module": ":src:id:comicaso",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 1390978553596884683,
             "name": "Comicaso",
             "lang": "id",
-            "baseUrl": "https://comicaso.site",
-            "status": "DOWN",
+            "baseUrl": "https://comicaso.co",
+            "status": "PASS",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,33 +22,35 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "DOWN",
-                    "durationMs": 43,
-                    "message": "the site is unreachable (comicaso.site: Name or service not known); the source is not at fault",
-                    "notes": [
-                        "java.net.UnknownHostException: comicaso.site: Name or service not known"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 723,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 3,
-                    "message": "the site is unreachable (comicaso.site); the source is not at fault",
-                    "notes": [
-                        "java.net.UnknownHostException: comicaso.site"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 157,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Accidental Love -> /manga/accidental-love",
+                        "I Only Need the Duke's Child -> /manga/i-only-need-the-dukes-child",
+                        "The Witch's Mate is Too Perfect -> /manga/the-witchs-mate-is-too-perfect"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 0,
-                    "message": "the site is unreachable (comicaso.site); the source is not at fault",
-                    "notes": [
-                        "java.net.UnknownHostException: comicaso.site"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 142,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Unshakable Female Lead in Regret Genre -> /manga/unshakable-female-lead-in-regret-genre",
+                        "The Maid With a Child -> /manga/the-maid-with-a-child",
+                        "The Grand Duke's New Daughter-In-Law Is a Little Fierce -> /manga/the-grand-duke-s-new-daughter-in-law-is-a-little-fierce"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -61,47 +63,100 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 514,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Accidental Love -> /manga/accidental-love"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 337,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Chapter 95 -> /read/accidental-love/311017",
+                        "Chapter 94 -> /read/accidental-love/305595",
+                        "Chapter 93 -> /read/accidental-love/252594"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 435,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://new.comicaso.one/2026/11/manga_c08b89f4fa17/c1e6a96b24f033c1ded56a20cc5420a3/00001.webp#new.comicaso.cc,new.comicaso.co",
+                        "https://new.comicaso.one/2026/11/manga_c08b89f4fa17/c1e6a96b24f033c1ded56a20cc5420a3/00002.webp#new.comicaso.cc,new.comicaso.co",
+                        "https://new.comicaso.one/2026/11/manga_c08b89f4fa17/c1e6a96b24f033c1ded56a20cc5420a3/00003.webp#new.comicaso.cc,new.comicaso.co"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 1598,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:16.143133648Z",
+    "comparedTo": "2026-11-27T12:53:18.533346035Z",
     "changes": [
         {
             "source": "Comicaso",
             "lang": "id",
-            "scenario": null,
-            "from": null,
-            "to": "DOWN"
+            "scenario": "connectivity",
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
-            "source": ":src:id:comicaso",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "Comicaso",
+            "lang": "id",
+            "scenario": "popular",
+            "from": "DOWN",
+            "to": "PASS"
+        },
+        {
+            "source": "Comicaso",
+            "lang": "id",
+            "scenario": "latest",
+            "from": "DOWN",
+            "to": "PASS"
+        },
+        {
+            "source": "Comicaso",
+            "lang": "id",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Comicaso",
+            "lang": "id",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Comicaso",
+            "lang": "id",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Comicaso",
+            "lang": "id",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

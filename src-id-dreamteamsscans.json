@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-10-30T01:33:34.000675360Z",
+    "generatedAt": "2026-11-29T12:21:41.354581455Z",
     "module": ":src:id:dreamteamsscans",
     "sourceRoot": "",
-    "extensionCommit": "dbf6c05d",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 4473891485969679132,
             "name": "DreamTeams Scans",
             "lang": "id",
             "baseUrl": "https://dreamteams.space",
-            "status": "PASS",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,33 +23,31 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 1595,
+                    "durationMs": 1502,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 693,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "You Are My World -> /you-are-my-world",
-                        "Sour or Bitter -> /sour-or-bitter",
-                        "The Playroom -> /the-playroom"
-                    ]
+                    "status": "FAIL",
+                    "durationMs": 825,
+                    "message": "Field 'total_pages' is required for type with serial name 'eu.kanade.tachiyomi.multisrc.loneseal.SearchResponseDto', but it was missing",
+                    "notes": [
+                        "kotlinx.serialization.MissingFieldException: Field 'total_pages' is required for type with serial name 'eu.kanade.tachiyomi.multisrc.loneseal.SearchResponseDto', but it was missing at path: $"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 195,
+                    "durationMs": 442,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "You Get Me Going -> /you-get-me-going",
-                        "Conquer My Heart -> /conquer-my-heart",
-                        "Beware of the Strongest Man Who is Crazy About Me -> /beware-of-the-strongest-man-who-is-crazy-about-me"
+                        "stop stop! -> /stop-stop",
+                        "Whispering Tiger -> /whispering-tiger",
+                        "You Get Me Going -> /you-get-me-going"
                     ]
                 },
                 {
@@ -64,57 +62,69 @@
                 },
                 {
                     "name": "search",
-                    "status": "PASS",
-                    "durationMs": 166,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "You Are My World -> /you-are-my-world"
-                    ]
+                    "status": "FAIL",
+                    "durationMs": 722,
+                    "message": "Field 'total_pages' is required for type with serial name 'eu.kanade.tachiyomi.multisrc.loneseal.SearchResponseDto', but it was missing",
+                    "notes": [
+                        "kotlinx.serialization.MissingFieldException: Field 'total_pages' is required for type with serial name 'eu.kanade.tachiyomi.multisrc.loneseal.SearchResponseDto', but it was missing at path: $"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 198,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 192,
+                    "message": "Unexpected JSON token at offset 578: Expected quotation mark '\"', but had '0' instead at path: $.rating_average\nJSON input: .....r_name\":null,\"rating_average\":0.0,\"rating_count\":0,\"readers_.....",
                     "notes": [],
-                    "samples": [
-                        "Chapter 28 - Chapter 28 -> /comic/you-are-my-world/chapter/chapter-28",
-                        "Chapter 27 - Chapter 27 -> /comic/you-are-my-world/chapter/chapter-27",
-                        "Chapter 26 - Chapter 26 -> /comic/you-are-my-world/chapter/chapter-26"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 147,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.dreamteams.space/comic/you-are-my-world/chapter-01/001.jpg",
-                        "https://cdn.dreamteams.space/comic/you-are-my-world/chapter-01/002.jpg",
-                        "https://cdn.dreamteams.space/comic/you-are-my-world/chapter-01/003.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 720,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-28T18:35:20.458153048Z",
+    "comparedTo": "2026-10-30T01:33:34.000675360Z",
     "changes": [
         {
             "source": "DreamTeams Scans",
             "lang": "id",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "DreamTeams Scans",
+            "lang": "id",
             "scenario": "search",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "DreamTeams Scans",
+            "lang": "id",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "DreamTeams Scans",
+            "lang": "id",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "DreamTeams Scans",
+            "lang": "id",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

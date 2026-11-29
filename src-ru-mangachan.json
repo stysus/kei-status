@@ -1,42 +1,115 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:33:36.472974074Z",
+    "generatedAt": "2026-11-29T12:45:11.216017853Z",
     "module": ":src:ru:mangachan",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
-            "sourceId": 0,
-            "name": ":src:ru:mangachan",
-            "lang": "",
-            "baseUrl": "",
-            "status": "FAIL",
+            "sourceId": 7,
+            "name": "MangaChan",
+            "lang": "ru",
+            "baseUrl": "https://im.manga-chan.me",
+            "status": "DOWN",
             "scenarios": [
                 {
-                    "name": "load",
-                    "status": "FAIL",
+                    "name": "metadata",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "Missing extensions-source/src/ru/mangachan/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:ru:mangachan :src:ru:mangachan:dumpHarnessClasspath",
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "connectivity",
+                    "status": "PASS",
+                    "durationMs": 1468,
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "popular",
+                    "status": "DOWN",
+                    "durationMs": 319,
+                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "latest",
+                    "status": "PASS",
+                    "durationMs": 1300,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Evil's Return -> /manga/175133-evils-return.html",
+                        "Oh My Goddess! The Adventures of Mini-Goddess -> /manga/175132-oh-my-goddess-the-adventures-of-mini-goddess.html",
+                        "Yaoyorozu Toriatsukai Setsumeisho -> /manga/175125-yaoyorozu-toriatsukai-setsumeisho.html"
+                    ]
+                },
+                {
+                    "name": "filters",
+                    "status": "PASS",
+                    "durationMs": 0,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "3 filters"
+                    ]
+                },
+                {
+                    "name": "search",
+                    "status": "WARN",
+                    "durationMs": 1333,
+                    "message": null,
+                    "notes": [
+                        "query \"Evil's Return\" matched no results in the first page",
+                        "a retry without punctuation (\"Evil s Return\") also matched nothing"
+                    ],
+                    "samples": [
+                        "Maou no Hajimekata - The Comic (Как стать повелителем Демонов) -> /manga/40964-maou-no-hajimekata-the-comic.html",
+                        "Youjo Senki (Военная хроника маленькой девочки) -> /manga/54964-youjo-senki.html",
+                        "Kurosaki-kun no Iinari ni Nante Naranai (Я не буду делать, как говорит Куросаки-кун) -> /manga/37733-defying-kurosaki-kun.html"
+                    ]
+                },
+                {
+                    "name": "chapters",
+                    "status": "DOWN",
+                    "durationMs": 157,
+                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "pages",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:59:08.454575187Z",
+    "comparedTo": "2026-11-27T12:33:36.472974074Z",
     "changes": [
-        {
-            "source": ":src:ru:mangachan",
-            "lang": "",
-            "scenario": null,
-            "from": null,
-            "to": "FAIL"
-        },
         {
             "source": "MangaChan",
             "lang": "ru",
             "scenario": null,
-            "from": "WARN",
+            "from": null,
+            "to": "DOWN"
+        },
+        {
+            "source": ":src:ru:mangachan",
+            "lang": "",
+            "scenario": null,
+            "from": "FAIL",
             "to": null
         }
     ],

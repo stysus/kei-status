@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-10-30T01:35:05.249161802Z",
+    "generatedAt": "2026-11-29T12:24:56.487204922Z",
     "module": ":src:fr:twatt",
     "sourceRoot": "",
-    "extensionCommit": "dbf6c05d",
+    "extensionCommit": "cf65ae94",
     "sources": [
         {
             "sourceId": 5157242904926355900,
             "name": "Twatt",
             "lang": "fr",
             "baseUrl": "https://twatt.fr",
-            "status": "WARN",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,23 +22,23 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 854,
-                    "message": null,
-                    "notes": [],
+                    "status": "DOWN",
+                    "durationMs": 70,
+                    "message": "the site is unreachable (twatt.fr: Name or service not known); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: twatt.fr: Name or service not known"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 1474,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Nation Class Dungeon Architect -> /serie/7a119403-a88c-42d8-9fe0-9fba6c1849ac",
-                        "SSS Grade Saint-Knight -> /serie/7dc5753f-6bc0-45a3-8ef4-cc22b5925c11",
-                        "The Baby Divine Beast -> /serie/3ae42a20-e175-4b38-ad77-d3e232145e4b"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 3,
+                    "message": "the site is unreachable (twatt.fr); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: twatt.fr"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
@@ -59,44 +59,61 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 296,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Nation Class Dungeon Architect -> /serie/7a119403-a88c-42d8-9fe0-9fba6c1849ac"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "WARN",
-                    "durationMs": 242,
-                    "message": null,
-                    "notes": [
-                        "chapter list is empty"
-                    ],
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no chapters available",
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-28T18:34:29.156430714Z",
+    "comparedTo": "2026-10-30T01:35:05.249161802Z",
     "changes": [
         {
             "source": "Twatt",
             "lang": "fr",
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Twatt",
+            "lang": "fr",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Twatt",
+            "lang": "fr",
+            "scenario": "chapters",
+            "from": "WARN",
+            "to": "SKIP"
+        },
+        {
+            "source": "Twatt",
+            "lang": "fr",
             "scenario": "search",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
         }
     ],
     "throttledHosts": []
