@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:24:22.052523082Z",
+    "generatedAt": "2026-11-30T14:03:33.463315902Z",
     "module": ":src:en:rosesquadscans",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 5475936177780301452,
             "name": "Rose Squad Scans",
             "lang": "en",
             "baseUrl": "https://rosesquadscans.aishiteru.org",
-            "status": "WARN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,31 +22,37 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 533,
-                    "message": null,
-                    "notes": [],
+                    "status": "BLOCKED",
+                    "durationMs": 1394,
+                    "message": "the source requires login or credentials the sweep cannot provide; the source is not broken",
+                    "notes": [
+                        "java.io.IOException: It's necessary to login via WebView to access this source."
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "WARN",
-                    "durationMs": 1802,
+                    "status": "PASS",
+                    "durationMs": 1398,
                     "message": null,
-                    "notes": [
-                        "returned an empty list"
-                    ],
-                    "samples": []
+                    "notes": [],
+                    "samples": [
+                        "I’ll Be Managing Your Desires -> 210",
+                        "Anti Alpha -> 305",
+                        "A Wolf and a Bear -> 390"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "WARN",
-                    "durationMs": 2000,
+                    "status": "PASS",
+                    "durationMs": 1995,
                     "message": null,
-                    "notes": [
-                        "returned an empty list"
-                    ],
-                    "samples": []
+                    "notes": [],
+                    "samples": [
+                        "Kimi ni Koisuru Hazu ga Nai -> 248",
+                        "Chigireru Kubiwa -> 3601",
+                        "Run! Mr. Ha -> 380"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -59,68 +65,72 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 3952,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "I’ll Be Managing Your Desires -> 210"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
+                    "name": "chapters",
+                    "status": "BLOCKED",
+                    "durationMs": 4239,
+                    "message": "the source requires login or credentials the sweep cannot provide; the source is not broken",
+                    "notes": [
+                        "java.io.IOException: It's necessary to login via WebView to access this source."
+                    ],
                     "samples": []
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-25T13:16:37.146723919Z",
+    "comparedTo": "2026-11-29T12:24:22.052523082Z",
     "changes": [
         {
             "source": "Rose Squad Scans",
             "lang": "en",
             "scenario": "connectivity",
-            "from": "BLOCKED",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
             "source": "Rose Squad Scans",
             "lang": "en",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "WARN"
+            "from": "WARN",
+            "to": "PASS"
         },
         {
             "source": "Rose Squad Scans",
             "lang": "en",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "WARN"
-        },
-        {
-            "source": "Rose Squad Scans",
-            "lang": "en",
-            "scenario": "chapters",
-            "from": "BLOCKED",
-            "to": "SKIP"
+            "from": "WARN",
+            "to": "PASS"
         },
         {
             "source": "Rose Squad Scans",
             "lang": "en",
             "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Rose Squad Scans",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "BLOCKED"
         }
     ],
     "throttledHosts": []

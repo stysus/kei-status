@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-10-30T01:29:36.272736146Z",
+    "generatedAt": "2026-11-30T14:00:58.736273365Z",
     "module": ":src:en:kenscans",
     "sourceRoot": "",
-    "extensionCommit": "dbf6c05d",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 7831933086917318633,
             "name": "Ken Scans",
             "lang": "en",
             "baseUrl": "https://kencomics.com",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 797,
-                    "message": null,
-                    "notes": [],
+                    "status": "BLOCKED",
+                    "durationMs": 167,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from kencomics.com (HTTP 403)"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 746,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "I've Been Invincible for a Long Time -> it-turns-out-that-i-have-been-invincible-for-a-long-time#44",
-                        "Prices Depreciated, and I Became the World's Richest Person -> prices-depreciated-and-i-became-the-worlds-richest-person#45",
-                        "I Will Fall With The Emperor  -> i-will-fall-with-the-emperor#149"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 67,
+                    "message": "the site is unreachable (api.kencomics.com: Name or service not known); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: api.kencomics.com: Name or service not known"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 233,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "May Lady Ungnyeo Protect Us -> may-lady-ungnyeo-protect-us#268",
-                        "Counterattack System: I Maxed Out the Goddess' Favorability -> counterattack-system:-i-maxed-out-the-goddess'-favorability#252",
-                        "Wheat, Butter, And Revenge -> wheat-butter-and-revenge#285"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 0,
+                    "message": "the site is unreachable (api.kencomics.com); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: api.kencomics.com"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,58 +61,82 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 230,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "I've Been Invincible for a Long Time -> it-turns-out-that-i-have-been-invincible-for-a-long-time#44"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 747,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 226 -> /series/it-turns-out-that-i-have-been-invincible-for-a-long-time/chapter-226#7995",
-                        "Chapter 225 -> /series/it-turns-out-that-i-have-been-invincible-for-a-long-time/chapter-225#7994",
-                        "Chapter 224 -> /series/it-turns-out-that-i-have-been-invincible-for-a-long-time/chapter-224#7993"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 271,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://storage.kencomics.com/public/upload/series/ive-been-invincible-for-a-long-time-manhua/5e849bdc-1d96-4bab-9e98-d65631ae12ab/page-0001_0000_1790464003831-269567.webp",
-                        "https://storage.kencomics.com/public/upload/series/ive-been-invincible-for-a-long-time-manhua/5e849bdc-1d96-4bab-9e98-d65631ae12ab/page-0002_0000_1790464003831-662784.webp",
-                        "https://storage.kencomics.com/public/upload/series/ive-been-invincible-for-a-long-time-manhua/5e849bdc-1d96-4bab-9e98-d65631ae12ab/page-0003_0000_1790464003831-154917.webp"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1381,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-28T18:34:13.943218796Z",
+    "comparedTo": "2026-10-30T01:29:36.272736146Z",
     "changes": [
         {
             "source": "Ken Scans",
             "lang": "en",
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "Ken Scans",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Ken Scans",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Ken Scans",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Ken Scans",
+            "lang": "en",
             "scenario": "search",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Ken Scans",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Ken Scans",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:47:30.969380906Z",
+    "generatedAt": "2026-11-30T14:01:30.861624071Z",
     "module": ":src:en:zinmanga",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 5990114708086767078,
             "name": "Zinmanga",
             "lang": "en",
             "baseUrl": "https://mangazin.org",
-            "status": "WARN",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,40 +22,38 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 973,
-                    "message": null,
-                    "notes": [],
+                    "status": "DOWN",
+                    "durationMs": 3384,
+                    "message": "the site is unreachable (mangazin.org: Name or service not known); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: mangazin.org: Name or service not known"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 797,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "CEO Above, Me Below -> 1925",
-                        "Take Your Mommy Home -> 8994",
-                        "The Wife Contract And My Daughter’S Nanny -> 1890"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 2,
+                    "message": "the site is unreachable (mangazin.org); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: mangazin.org"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 740,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "The Yellow-haired Villain in Female Main Character’s Novel wants Happiness -> 63419",
-                        "Sister, I Am the Queen in This Life -> 24835",
-                        "That’s Not What My Will Said -> 60445"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 0,
+                    "message": "the site is unreachable (mangazin.org); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: mangazin.org"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,68 +61,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 595,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "CEO Above, Me Below -> 1925"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1098,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 656 -> chapter-656",
-                        "Chapter 655 -> chapter-655",
-                        "Chapter 654 -> chapter-654"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 1041,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "https://cdn-1.mangazin.org/manga_01b7ebbc8e1990be2acfee93902b2675/chapter_660/ch_660_1.jpg",
-                        "https://cdn-1.mangazin.org/manga_01b7ebbc8e1990be2acfee93902b2675/chapter_660/ch_660_2.jpg",
-                        "https://cdn-1.mangazin.org/manga_01b7ebbc8e1990be2acfee93902b2675/chapter_660/ch_660_3.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "WARN",
-                    "durationMs": 657,
-                    "message": null,
-                    "notes": [
-                        "page[0] image returned HTTP 404",
-                        "page[1] image returned HTTP 404",
-                        "page[2] image returned HTTP 404"
-                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:13.614209042Z",
+    "comparedTo": "2026-11-27T12:47:30.969380906Z",
     "changes": [
         {
             "source": "Zinmanga",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "WARN"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
-            "source": ":src:en:zinmanga",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Zinmanga",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Zinmanga",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Zinmanga",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Zinmanga",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Zinmanga",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Zinmanga",
+            "lang": "en",
+            "scenario": "images",
+            "from": "WARN",
             "to": null
         }
     ],

@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:49:48.835350817Z",
+    "generatedAt": "2026-11-30T14:06:01.710043608Z",
     "module": ":src:vi:luvaholic",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 1369379704953903278,
             "name": "Luvaholic",
             "lang": "vi",
             "baseUrl": "https://luvaholic.website",
-            "status": "WARN",
+            "status": "PASS",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,30 +23,34 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 1111,
+                    "durationMs": 1227,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "WARN",
-                    "durationMs": 246,
+                    "status": "PASS",
+                    "durationMs": 272,
                     "message": null,
-                    "notes": [
-                        "returned an empty list"
-                    ],
-                    "samples": []
+                    "notes": [],
+                    "samples": [
+                        "Bà chị thích ‘chơi trần’ ở cửa hàng tiện lợi -> /ba-chi-thich-choi-tran-o-cua-hang-tien-loi/",
+                        "Chúng Tớ Bắt Đầu Từ Bạn Bè -> /chung-to-bat-dau-tu-ban-be/",
+                        "Cô bạn gái Rouka -> /co-ban-gai-rouka/"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "WARN",
-                    "durationMs": 205,
+                    "status": "PASS",
+                    "durationMs": 460,
                     "message": null,
-                    "notes": [
-                        "returned an empty list"
-                    ],
-                    "samples": []
+                    "notes": [],
+                    "samples": [
+                        "Tuyển tập Oneshort của tác giả @R_Kitada -> /tuyen-tap-oneshort-cua-tac-gia-r_kitada/",
+                        "Cô bạn ngôn tình hay ngôn lù -> /co-ban-ngon-tinh-hay-ngon-lu/",
+                        "Tuyển tập Oneshort của tác giả @aruminearumi -> /tuyen-tap-oneshort-cua-tac-gia-aruminearumi/"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -59,47 +63,92 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
-                    "samples": []
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 686,
+                    "message": null,
+                    "notes": [
+                        "the site found nothing for \"Bà chị thích ‘chơi trần’ ở cửa hàng tiện lợi\"; the retry with \"Bà chị thích chơi trần ở cửa hàng tiện lợi\" did"
+                    ],
+                    "samples": [
+                        "Bà chị thích ‘chơi trần’ ở cửa hàng tiện lợi -> /ba-chi-thich-choi-tran-o-cua-hang-tien-loi/"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 235,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Bà chị thích ‘chơi trần’ ở cửa hàng tiện lợi -> /ba-chi-thich-choi-tran-o-cua-hang-tien-loi/ba-chi-thich-choi-tran-o-cua-hang-tien-loi-ba-chi-thich-choi-tran-o-cua-hang-tien-loi/"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 230,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://luvaholic.website/tg-proxy/?fid=BQACAgUAAyEGAATQ5OxpAAIB7GocGE5clre0txXia2GwfG40SJSGAAJZHQACs7XgVECi53R4-d-_OwQ",
+                        "https://luvaholic.website/tg-proxy/?fid=BQACAgUAAyEGAATQ5OxpAAIB7WocGFIndoV8sgbeutGi86lKrf3DAAJaHQACs7XgVHgM6rvY9PDtOwQ"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 4596,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:33:35.114416340Z",
+    "comparedTo": "2026-11-29T12:49:48.835350817Z",
     "changes": [
         {
             "source": "Luvaholic",
             "lang": "vi",
-            "scenario": null,
-            "from": null,
-            "to": "WARN"
+            "scenario": "popular",
+            "from": "WARN",
+            "to": "PASS"
         },
         {
-            "source": ":src:vi:luvaholic",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "Luvaholic",
+            "lang": "vi",
+            "scenario": "latest",
+            "from": "WARN",
+            "to": "PASS"
+        },
+        {
+            "source": "Luvaholic",
+            "lang": "vi",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Luvaholic",
+            "lang": "vi",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Luvaholic",
+            "lang": "vi",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Luvaholic",
+            "lang": "vi",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

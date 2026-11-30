@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:21:06.059715758Z",
+    "generatedAt": "2026-11-30T14:05:36.037748771Z",
     "module": ":src:en:wildtoon",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 4082152694771839662,
             "name": "Wildtoon",
             "lang": "en",
             "baseUrl": "https://wildtoon.com",
-            "status": "DOWN",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,38 +22,40 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 4448,
+                    "status": "PASS",
+                    "durationMs": 28611,
                     "message": null,
-                    "notes": [
-                        "home page returned HTTP 500"
-                    ],
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 370,
-                    "message": "the site's origin server is not responding (HTTP 500); the source is not at fault",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 500"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 11053,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "The Boss’s Wife (Official) -> /webtoon/the-bosss-wife-official/",
+                        "Power Play (Siren) (Official) -> /webtoon/power-play-siren-official/",
+                        "Synced for Pleasure (Official) -> /webtoon/synced-for-pleasure-official/"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 569,
-                    "message": "the site's origin server is not responding (HTTP 500); the source is not at fault",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 500"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 7219,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Five Girls, One Dorm -> /webtoon/five-girls-one-dorm/",
+                        "Building My Roster -> /webtoon/building-my-roster/",
+                        "Breeding Protocol -> /webtoon/breeding-protocol/"
+                    ]
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -61,82 +63,102 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 12146,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "The Boss’s Wife (Official) -> /webtoon/the-bosss-wife-official/"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
-                    "samples": []
+                    "name": "chapters",
+                    "status": "WARN",
+                    "durationMs": 8694,
+                    "message": null,
+                    "notes": [
+                        "duplicate chapter urls: [/the-bosss-wife-official-chapter-47/, /the-bosss-wife-official-chapter-48/, /the-bosss-wife-official-chapter-49/]"
+                    ],
+                    "samples": [
+                        "Chapter 81 -> /the-bosss-wife-official-chapter-81/",
+                        "Chapter 82 -> /the-bosss-wife-official-chapter-82/",
+                        "Chapter 80 -> /the-bosss-wife-official-chapter-80/"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 1139,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://wildtoon.com/wp-content/uploads/focus/en_03/the-bosss-wife-official/chapter-81/0001.jpg",
+                        "https://wildtoon.com/wp-content/uploads/focus/en_03/the-bosss-wife-official/chapter-81/0002.jpg",
+                        "https://wildtoon.com/wp-content/uploads/focus/en_03/the-bosss-wife-official/chapter-81/0003.jpg"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 1740,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-20T12:02:51.552366712Z",
+    "comparedTo": "2026-11-29T12:21:06.059715758Z",
     "changes": [
         {
             "source": "Wildtoon",
             "lang": "en",
             "scenario": "connectivity",
-            "from": "PASS",
-            "to": "WARN"
+            "from": "WARN",
+            "to": "PASS"
         },
         {
             "source": "Wildtoon",
             "lang": "en",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "Wildtoon",
             "lang": "en",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "DOWN"
-        },
-        {
-            "source": "Wildtoon",
-            "lang": "en",
-            "scenario": "chapters",
-            "from": "WARN",
-            "to": "SKIP"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "Wildtoon",
             "lang": "en",
             "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Wildtoon",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "WARN"
         },
         {
             "source": "Wildtoon",
             "lang": "en",
             "scenario": "pages",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
         },
         {
             "source": "Wildtoon",
             "lang": "en",
             "scenario": "images",
-            "from": "PASS",
-            "to": null
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

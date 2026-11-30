@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-13T11:20:22.945133227Z",
+    "generatedAt": "2026-11-30T14:02:20.711304238Z",
     "module": ":src:es:lmtoonline",
     "sourceRoot": "",
-    "extensionCommit": "c3bc55d5",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 7732736838916328250,
             "name": "Lmtos",
             "lang": "es",
             "baseUrl": "https://lmtos.net",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 5091,
+                    "status": "WARN",
+                    "durationMs": 5536,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 526"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 320,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "¿A qué jugamos después del ultimo tren? -> a-que-jugamos-despues-del-ultimo-tren",
-                        "Akebi-chan no Sailor Fuku -> akebi-chan-no-sailor-fuku",
-                        "Akunin-zura Shita B-kyuu Boukensha: Shujinkou to Sono Osananajimi-tachi no Papa ni Naru -> akunin-zura-shita-b-kyuu-boukensha-shujinkou-to-sono-osananajimi-tachi-no-papa-ni-naru"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 239,
+                    "message": "the site's origin server is not responding (HTTP 526); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 526"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 226,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Boku no Kenzen na Mahou Gakuen Seikatsu -> boku-no-kenzen-na-mahou-gakuen-seikatsu",
-                        "Tsugi wa anata ga yarareru ban desu -> tsugi-wa-anata-ga-yarareru-ban-desu",
-                        "La exgeneral malvada está enamorada de la chica mágica -> la-exgeneral-malvada-esta-enamorada-de-la-chica-magica"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 321,
+                    "message": "the site's origin server is not responding (HTTP 526); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 526"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,64 +61,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 1151,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "¿A qué jugamos después del ultimo tren? -> a-que-jugamos-despues-del-ultimo-tren"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 370,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Cap. 3 -> a-que-jugamos-despues-del-ultimo-tren/capitulo-3",
-                        "Cap. 2 -> a-que-jugamos-despues-del-ultimo-tren/capitulo-2",
-                        "Cap. 1 -> a-que-jugamos-despues-del-ultimo-tren/capitulo-1"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 1209,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://img.lmtos.net/manga/a-que-jugamos-despues-del-ultimo-tren/capitulo-3/001-mtoorgoe-7aac66bc.webp",
-                        "https://img.lmtos.net/manga/a-que-jugamos-despues-del-ultimo-tren/capitulo-3/002-mtoorgoe-7aac66bc.webp",
-                        "https://img.lmtos.net/manga/a-que-jugamos-despues-del-ultimo-tren/capitulo-3/003-mtoorgoe-7aac66bc.webp"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 78,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-12T11:25:40.539187802Z",
+    "comparedTo": "2026-11-13T11:20:22.945133227Z",
     "changes": [
         {
             "source": "Lmtos",
             "lang": "es",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
         },
         {
-            "source": ":src:es:lmtoonline",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Lmtos",
+            "lang": "es",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Lmtos",
+            "lang": "es",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Lmtos",
+            "lang": "es",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Lmtos",
+            "lang": "es",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Lmtos",
+            "lang": "es",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Lmtos",
+            "lang": "es",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

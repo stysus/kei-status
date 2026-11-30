@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:48:14.878807662Z",
+    "generatedAt": "2026-11-30T14:03:59.022593978Z",
     "module": ":src:id:softkomik",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 4398521787288838980,
             "name": "Softkomik",
             "lang": "id",
             "baseUrl": "https://softkomik.app",
-            "status": "WARN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 638,
+                    "durationMs": 388,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,7 +31,7 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 328,
+                    "durationMs": 248,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -43,19 +43,19 @@
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 380,
+                    "durationMs": 255,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "The Heavenly Demon Wrecks the Tower -> the-heavenly-demon-wrecks-the-tower-bahasa-indonesia",
-                        "Shinkon Quest - Maou no Musume wa Majime Yuusha wo Otoshitai -> shinkon-quest-maou-no-musume-wa-majime-yuusha-wo-otoshitai-bahasa-indonesia",
-                        "Haitoku Onee-san no Yuuwaku ni Kimi wa Kateru ka? -> haitoku-onee-san-no-yuuwaku-ni-kimi-wa-kateru-ka-bahasa-indonesia"
+                        "I’m Starting to See the Captain as a Woman -> i-m-starting-to-see-the-captain-as-a-woman-bahasa-indonesia",
+                        "Violet Scandal (Pieona) -> violet-scandal-pieona-bahasa-indonesia",
+                        "Number 30 | 2026 -> number-30-2026-bahasa-indonesia"
                     ]
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 0,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -65,7 +65,7 @@
                 {
                     "name": "search",
                     "status": "WARN",
-                    "durationMs": 301,
+                    "durationMs": 257,
                     "message": null,
                     "notes": [
                         "manga[0] has no thumbnail"
@@ -76,49 +76,47 @@
                 },
                 {
                     "name": "chapters",
-                    "status": "WARN",
-                    "durationMs": 1481,
-                    "message": null,
+                    "status": "BLOCKED",
+                    "durationMs": 574,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
                     "notes": [
-                        "duplicate chapter urls: [/nano-machine-han-joong-wueol-ya-bahasa-indonesia/chapter/314, /nano-machine-han-joong-wueol-ya-bahasa-indonesia/chapter/321]"
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from v2.softkomik.org (HTTP 403)"
                     ],
-                    "samples": [
-                        "Chapter 340 -> /nano-machine-han-joong-wueol-ya-bahasa-indonesia/chapter/340",
-                        "Chapter 339 -> /nano-machine-han-joong-wueol-ya-bahasa-indonesia/chapter/339",
-                        "Chapter 338 -> /nano-machine-han-joong-wueol-ya-bahasa-indonesia/chapter/338"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 519,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://psy1.komik.im/uploads/nano-machine/chapter-001/softkomik-0010.webp?id=T4Kmwztku",
-                        "https://psy1.komik.im/uploads/nano-machine/chapter-001/softkomik-0011.webp?id=T4Kmwztku",
-                        "https://psy1.komik.im/uploads/nano-machine/chapter-001/softkomik-0012.webp?id=T4Kmwztku"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 489,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-24T14:17:11.105609956Z",
+    "comparedTo": "2026-11-27T12:48:14.878807662Z",
     "changes": [
         {
             "source": "Softkomik",
             "lang": "id",
-            "scenario": "images",
+            "scenario": "chapters",
             "from": "WARN",
-            "to": "PASS"
+            "to": "BLOCKED"
+        },
+        {
+            "source": "Softkomik",
+            "lang": "id",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Softkomik",
+            "lang": "id",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

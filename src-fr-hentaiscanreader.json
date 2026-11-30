@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:59:10.637937829Z",
+    "generatedAt": "2026-11-30T14:03:20.062325660Z",
     "module": ":src:fr:hentaiscanreader",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 8376548397716758785,
             "name": "Hentai Scan Reader",
             "lang": "fr",
             "baseUrl": "https://hentai.scanreader.net",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,33 +23,35 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 733,
+                    "durationMs": 916,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 338,
+                    "status": "WARN",
+                    "durationMs": 365,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "manga[4] has no thumbnail"
+                    ],
                     "samples": [
-                        "Tensei Coliseum: Saijaku Skill de Saikyou no Onna-tachi o Koryaku Shite Dorei Harem Tsukurimasu -> /mangas/tensei-coliseum-saijaku-skill-de-saikyou-no-onna-tachi-o-koryaku-shite-dorei-harem-tsukurimasu/",
                         "Secret Class -> /mangas/secret-class/",
-                        "The Turning Point -> /mangas/the-turning-point/"
+                        "The Eminence in Shadow -「I NEED MORE POWER!」(Doujinshi) -> /mangas/the-eminence-in-shadow-%e3%80%8ci-need-more-power%e3%80%8ddoujinshi/",
+                        "Instant Sex Lottery Ticket -> /mangas/instant-sex-lottery-ticket/"
                     ]
                 },
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 270,
+                    "durationMs": 289,
                     "message": null,
                     "notes": [],
                     "samples": [
+                        "Secret Likes ❤️ -> /mangas/secret-likes-%e2%9d%a4%ef%b8%8f/",
                         "Bound by sin -> /mangas/bound-by-sin/",
-                        "Guide for Proper Foresight -> /mangas/guide-for-proper-foresight/",
-                        "The light I give you -> /mangas/the-light-i-give-you/"
+                        "Guide for Proper Foresight -> /mangas/guide-for-proper-foresight/"
                     ]
                 },
                 {
@@ -65,68 +67,65 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 1083,
+                    "durationMs": 2344,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "Tensei Coliseum: Saijaku Skill de Saikyou no Onna-tachi o Koryaku Shite Dorei Harem Tsukurimasu -> /mangas/tensei-coliseum-saijaku-skill-de-saikyou-no-onna-tachi-o-koryaku-shite-dorei-harem-tsukurimasu/"
+                        "Secret Class -> /mangas/secret-class/",
+                        "Secret! Orgasm♡Hero -> /mangas/secret-orgasm%e2%99%a1hero/",
+                        "A Personal Vendetta -> /mangas/a-personal-vendetta/"
                     ]
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1479,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Chap 1 Mon skill est trop nul…? -> /chapitre/mon-skill-est-trop-nul/"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 437,
+                    "message": "the site's origin server is not responding (HTTP 503); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 503"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 1215,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://hentai.scanreader.net/wp-content/uploads/sites/2/2026/02/1-385cb0210225607aa6b2801c7223eeaecb413216e463b6550eeb5be6f9b4b792.png",
-                        "https://hentai.scanreader.net/wp-content/uploads/sites/2/2026/02/2-e0e5f3839ccff2ff68759494a118bfc807ea62e9f3193c8d801ee2ade0537b9c.png",
-                        "https://hentai.scanreader.net/wp-content/uploads/sites/2/2026/02/3-e97e4988373c370d48c30c45eabedfbc1b9dbb11d2e1e91d324af3bf78c95583.png"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1111,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:55:39.069312278Z",
+    "comparedTo": "2026-11-27T12:59:10.637937829Z",
     "changes": [
         {
             "source": "Hentai Scan Reader",
             "lang": "fr",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Hentai Scan Reader",
+            "lang": "fr",
             "scenario": "chapters",
-            "from": "DOWN",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
             "source": "Hentai Scan Reader",
             "lang": "fr",
             "scenario": "pages",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "Hentai Scan Reader",
             "lang": "fr",
             "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

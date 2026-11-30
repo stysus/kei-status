@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:37:53.470612783Z",
+    "generatedAt": "2026-11-30T14:05:51.925239726Z",
     "module": ":src:id:manhwaindo",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 862941840467210819,
             "name": "Manhwa Indo",
             "lang": "id",
             "baseUrl": "https://www.manhwaindo.my",
-            "status": "BLOCKED",
+            "status": "PASS",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,38 +22,40 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 594,
+                    "status": "PASS",
+                    "durationMs": 280,
                     "message": null,
-                    "notes": [
-                        "home page returned HTTP 403"
-                    ],
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "BLOCKED",
-                    "durationMs": 37,
-                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 410,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Eleceed -> /series/eleceed/",
+                        "Revenge Of The Iron-Blooded Sword Hound -> /series/revenge-of-the-iron-blooded-sword-hound/",
+                        "Killer Peter -> /series/killer-peter/"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "BLOCKED",
-                    "durationMs": 27,
-                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 399,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Academy’s Genius Swordmaster -> /series/academys-genius-swordmaster/",
+                        "Sacchi Sarenai Saikyou Shoku Rule Breaker -> /series/sacchi-sarenai-saikyou-shoku-rule-breaker/",
+                        "Orcsen Oukokushi ~Yaban na Orc no Kuni wa, Ikanishite Heiwa na Elf no Kuni wo Yakiharau ni Itatta ka~ -> /series/orcsen-oukokushi-yaban-na-orc-no-kuni-wa-ikanishite-heiwa-na-elf-no-kuni-wo-yakiharau-ni-itatta-ka/"
+                    ]
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -61,47 +63,100 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 498,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Eleceed -> /series/eleceed/"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 386,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Chapter 428 -> /eleceed-chapter-428/",
+                        "Chapter 427 -> /eleceed-chapter-427/",
+                        "Chapter 426 -> /eleceed-chapter-426/"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 236,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://imgx-id.gmbr.pro/uploads/manga-images/e/eleceed/chapter-428/1.jpg",
+                        "https://imgx-id.gmbr.pro/uploads/manga-images/e/eleceed/chapter-428/2.jpg",
+                        "https://imgx-id.gmbr.pro/uploads/manga-images/e/eleceed/chapter-428/3.jpg"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 214,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:33:36.453676680Z",
+    "comparedTo": "2026-11-29T12:37:53.470612783Z",
     "changes": [
         {
             "source": "Manhwa Indo",
             "lang": "id",
-            "scenario": null,
-            "from": null,
-            "to": "BLOCKED"
+            "scenario": "connectivity",
+            "from": "WARN",
+            "to": "PASS"
         },
         {
-            "source": ":src:id:manhwaindo",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "Manhwa Indo",
+            "lang": "id",
+            "scenario": "popular",
+            "from": "BLOCKED",
+            "to": "PASS"
+        },
+        {
+            "source": "Manhwa Indo",
+            "lang": "id",
+            "scenario": "latest",
+            "from": "BLOCKED",
+            "to": "PASS"
+        },
+        {
+            "source": "Manhwa Indo",
+            "lang": "id",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Manhwa Indo",
+            "lang": "id",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Manhwa Indo",
+            "lang": "id",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Manhwa Indo",
+            "lang": "id",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:42:29.944305934Z",
+    "generatedAt": "2026-11-30T13:59:31.936274321Z",
     "module": ":src:en:lunatoons",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 4513668905743562887,
             "name": "Luna Toons",
             "lang": "en",
             "baseUrl": "https://lunatoons.net",
-            "status": "WARN",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,40 +22,41 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 148,
-                    "message": null,
-                    "notes": [],
+                    "status": "DOWN",
+                    "durationMs": 19,
+                    "message": "the site is unreachable (Connection refused (connect failed)); the source is not at fault",
+                    "notes": [
+                        "java.net.ConnectException: Failed to connect to lunatoons.net/162.35.104.99:443",
+                        "java.net.ConnectException: Connection refused (connect failed)"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 48,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Tears on a Withered Flower -> /tears-on-a-withered-flower",
-                        "The Mating of Elves -> /the-mating-of-elves",
-                        "Cry, or Better Yet, Beg -> /cry-or-better-yet-beg"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 10,
+                    "message": "the site is unreachable (Connection refused (connect failed)); the source is not at fault",
+                    "notes": [
+                        "java.net.ConnectException: Failed to connect to lunatoons.net/162.35.104.99:443",
+                        "java.net.ConnectException: Connection refused (connect failed)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 28,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Love RPG -> /love-rpg",
-                        "My Girlfriend Whom I Don’t Know -> /my-girlfriend-whom-i-don-t-know",
-                        "Beloved Vina -> /beloved-vina"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 8,
+                    "message": "the site is unreachable (Connection refused (connect failed)); the source is not at fault",
+                    "notes": [
+                        "java.net.ConnectException: Failed to connect to lunatoons.net/162.35.104.99:443",
+                        "java.net.ConnectException: Connection refused (connect failed)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,68 +64,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 76,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Tears on a Withered Flower -> /tears-on-a-withered-flower",
-                        "The Marchioness Was Deflowered by a Slave -> /the-marchioness-was-deflowered-by-a-slave",
-                        "The Witch’s Tears Become Poison -> /the-witch-s-tears-become-poison"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "WARN",
-                    "durationMs": 71,
-                    "message": null,
-                    "notes": [
-                        "duplicate chapter urls: [/tears-on-a-withered-flower-chapter-97]"
-                    ],
-                    "samples": [
-                        "Chapter 128 - S2 -> /tears-on-a-withered-flower-chapter-128",
-                        "Chapter 127 - S2 -> /tears-on-a-withered-flower-chapter-127",
-                        "Chapter 126 - S2 -> /tears-on-a-withered-flower-chapter-126"
-                    ]
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 34,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.meowing.org/uploads/660b65c5da3.avif",
-                        "https://cdn.meowing.org/uploads/660b65c8bc0.avif",
-                        "https://cdn.meowing.org/uploads/660b65c9531.avif"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1094,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:06.821522988Z",
+    "comparedTo": "2026-11-27T12:42:29.944305934Z",
     "changes": [
         {
             "source": "Luna Toons",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "WARN"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
-            "source": ":src:en:lunatoons",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Luna Toons",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Luna Toons",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Luna Toons",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "WARN",
+            "to": "SKIP"
+        },
+        {
+            "source": "Luna Toons",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Luna Toons",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Luna Toons",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

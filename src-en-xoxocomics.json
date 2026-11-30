@@ -1,42 +1,133 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:04:37.421688107Z",
+    "generatedAt": "2026-11-30T14:02:32.344784073Z",
     "module": ":src:en:xoxocomics",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
-            "sourceId": 0,
-            "name": ":src:en:xoxocomics",
-            "lang": "",
-            "baseUrl": "",
-            "status": "FAIL",
+            "sourceId": 2385956107618754468,
+            "name": "XOXO Comics",
+            "lang": "en",
+            "baseUrl": "https://xoxocomic.com",
+            "status": "WARN",
             "scenarios": [
                 {
-                    "name": "load",
-                    "status": "FAIL",
+                    "name": "metadata",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "Missing extensions-source/src/en/xoxocomics/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:en:xoxocomics :src:en:xoxocomics:dumpHarnessClasspath",
+                    "message": null,
                     "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "connectivity",
+                    "status": "PASS",
+                    "durationMs": 471,
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "popular",
+                    "status": "PASS",
+                    "durationMs": 75,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Monstress -> /comic/monstress",
+                        "Harley Quinn (2021) -> /comic/harley-quinn-2021",
+                        "The Flash (2023) -> /comic/the-flash-2023"
+                    ]
+                },
+                {
+                    "name": "latest",
+                    "status": "WARN",
+                    "durationMs": 695,
+                    "message": null,
+                    "notes": [
+                        "duplicate manga urls: [/comic/absolute-wonder-woman, /comic/batman-bad-seeds-gotham-general-2026, /comic/captain-america-2025]"
+                    ],
+                    "samples": [
+                        "Batman: Bad Seeds - Gotham General (2026-) -> /comic/batman-bad-seeds-gotham-general-2026",
+                        "The Darkness (2025) -> /comic/the-darkness-2025",
+                        "Monstress -> /comic/monstress"
+                    ]
+                },
+                {
+                    "name": "filters",
+                    "status": "PASS",
+                    "durationMs": 2,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "4 filters"
+                    ]
+                },
+                {
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 244,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Monstress -> /comic/monstress",
+                        "Monstress: Talk Stories -> /comic/monstress-talk-stories"
+                    ]
+                },
+                {
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 192,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Monstress Issue #66 -> /comic/monstress/issue-66",
+                        "Monstress Issue #65 -> /comic/monstress/issue-65",
+                        "Monstress Issue #64 -> /comic/monstress/issue-64"
+                    ]
+                },
+                {
+                    "name": "pages",
+                    "status": "PASS",
+                    "durationMs": 52,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://xoxocomic.com/comic/monstress/issue-66/304055/1.jpg",
+                        "https://xoxocomic.com/comic/monstress/issue-66/304055/2.jpg",
+                        "https://xoxocomic.com/comic/monstress/issue-66/304055/3.jpg"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "WARN",
+                    "durationMs": 193,
+                    "message": null,
+                    "notes": [
+                        "page[0] image bytes did not decode ('text/html; charset=UTF-8')",
+                        "page[1] image bytes did not decode ('text/html; charset=UTF-8')",
+                        "page[2] image bytes did not decode ('text/html; charset=UTF-8')"
+                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:47:11.151460121Z",
+    "comparedTo": "2026-11-29T12:04:37.421688107Z",
     "changes": [
-        {
-            "source": ":src:en:xoxocomics",
-            "lang": "",
-            "scenario": null,
-            "from": null,
-            "to": "FAIL"
-        },
         {
             "source": "XOXO Comics",
             "lang": "en",
             "scenario": null,
-            "from": "WARN",
+            "from": null,
+            "to": "WARN"
+        },
+        {
+            "source": ":src:en:xoxocomics",
+            "lang": "",
+            "scenario": null,
+            "from": "FAIL",
             "to": null
         }
     ],

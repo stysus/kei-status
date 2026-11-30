@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T13:04:23.128120623Z",
+    "generatedAt": "2026-11-30T14:12:25.347888541Z",
     "module": ":src:tr:trmanga",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 7237724101525767746,
             "name": "TrManga",
             "lang": "tr",
             "baseUrl": "https://trmanga.com",
-            "status": "BLOCKED",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 675,
+                    "durationMs": 725,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,7 +31,7 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 234,
+                    "durationMs": 260,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -43,13 +43,13 @@
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 203,
+                    "durationMs": 244,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "The Night at the Crossroads -> /webtoon/the-night-at-the-crossroads",
-                        "Chilling Romance -> /webtoon/chilling-romance",
-                        "The Princess in the Dumpster -> /webtoon/the-princess-in-the-dumpster"
+                        "You're the Weird One, Senior! -> /webtoon/youre-the-weird-one-senior",
+                        "Baby Tyrant -> /webtoon/baby-tyrant",
+                        "İtaatkar İmparator Beni Yiyor -> /webtoon/itaatkar-imparator-beni-yiyor"
                     ]
                 },
                 {
@@ -65,7 +65,7 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 240,
+                    "durationMs": 262,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -75,7 +75,7 @@
                 {
                     "name": "chapters",
                     "status": "PASS",
-                    "durationMs": 281,
+                    "durationMs": 320,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -86,32 +86,40 @@
                 },
                 {
                     "name": "pages",
-                    "status": "BLOCKED",
-                    "durationMs": 195,
-                    "message": "the source requires login or credentials the sweep cannot provide; the source is not broken",
+                    "status": "WARN",
+                    "durationMs": 490,
+                    "message": null,
                     "notes": [
-                        "java.lang.Exception: Bu bölüm üyelere özeldir. Okumak için WebView üzerinden giriş yapın"
+                        "page list is empty"
                     ],
+                    "samples": []
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 0,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:13.647291911Z",
+    "comparedTo": "2026-11-27T13:04:23.128120623Z",
     "changes": [
         {
             "source": "TrManga",
             "lang": "tr",
-            "scenario": null,
-            "from": null,
-            "to": "BLOCKED"
+            "scenario": "pages",
+            "from": "BLOCKED",
+            "to": "WARN"
         },
         {
-            "source": ":src:tr:trmanga",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "TrManga",
+            "lang": "tr",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

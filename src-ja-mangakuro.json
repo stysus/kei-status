@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-24T14:10:56.657533857Z",
+    "generatedAt": "2026-11-30T14:04:59.213744821Z",
     "module": ":src:ja:mangakuro",
     "sourceRoot": "",
-    "extensionCommit": "14e22396",
+    "extensionCommit": "0793b1b5",
     "sources": [
         {
             "sourceId": 4278045440527026000,
             "name": "MangaKuro",
             "lang": "ja",
             "baseUrl": "https://mangakuro.net",
-            "status": "PASS",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 875,
+                    "durationMs": 747,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,7 +31,7 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 767,
+                    "durationMs": 582,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -43,7 +43,7 @@
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 433,
+                    "durationMs": 476,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -65,7 +65,7 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 360,
+                    "durationMs": 306,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -75,7 +75,7 @@
                 {
                     "name": "chapters",
                     "status": "PASS",
-                    "durationMs": 387,
+                    "durationMs": 334,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -87,7 +87,7 @@
                 {
                     "name": "pages",
                     "status": "PASS",
-                    "durationMs": 724,
+                    "durationMs": 559,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -98,23 +98,27 @@
                 },
                 {
                     "name": "images",
-                    "status": "PASS",
-                    "durationMs": 395,
+                    "status": "WARN",
+                    "durationMs": 30119,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "page[0] image request failed: SocketTimeoutException: timeout",
+                        "page[1] image request failed: SocketTimeoutException: timeout",
+                        "page[2] image request failed: SocketTimeoutException: timeout"
+                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-23T13:19:09.368531285Z",
+    "comparedTo": "2026-11-24T14:10:56.657533857Z",
     "changes": [
         {
             "source": "MangaKuro",
             "lang": "ja",
             "scenario": "images",
-            "from": "FAIL",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "WARN"
         }
     ],
     "throttledHosts": []
