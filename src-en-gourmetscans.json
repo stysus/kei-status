@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-22T11:41:53.553422767Z",
+    "generatedAt": "2026-12-01T21:24:40.925719879Z",
     "module": ":src:en:gourmetscans",
     "sourceRoot": "",
-    "extensionCommit": "293eb3cd",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 3694940277826033657,
             "name": "Gourmet Scans",
             "lang": "en",
             "baseUrl": "https://gourmetsupremacy.com",
-            "status": "PASS",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 1127,
+                    "durationMs": 1034,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,7 +31,7 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 977,
+                    "durationMs": 1047,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -43,7 +43,7 @@
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 997,
+                    "durationMs": 1175,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -55,7 +55,7 @@
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 3,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -65,7 +65,7 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 519,
+                    "durationMs": 514,
                     "message": null,
                     "notes": [
                         "the site found nothing for \"It’s Time to Change the Genre\"; the retry with \"It s Time to Change the Genre\" did"
@@ -76,53 +76,46 @@
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 335,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "The End Notes - Afterword -> the-end-notes",
-                        "Side Story 3 - Ruediger Winterwald (Fin) -> side-story-3",
-                        "Side Story 2 - Ruediger Winterwald -> side-story-2"
-                    ]
+                    "status": "FAIL",
+                    "durationMs": 1458,
+                    "message": "NullPointerException at MadaraBase.parseDetails(MadaraBase.kt:227)",
+                    "notes": [
+                        "java.lang.NullPointerException: <no message>"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 817,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://gourmetsupremacy.com/wp-content/uploads/WP-manga/data/manga_60843620e2917/9982b0bb9b81cedfb4f58d416d47ae2a/01_01.jpg",
-                        "https://gourmetsupremacy.com/wp-content/uploads/WP-manga/data/manga_60843620e2917/9982b0bb9b81cedfb4f58d416d47ae2a/01_02.jpg",
-                        "https://gourmetsupremacy.com/wp-content/uploads/WP-manga/data/manga_60843620e2917/9982b0bb9b81cedfb4f58d416d47ae2a/01_03.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 191,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-21T11:13:43.652406594Z",
+    "comparedTo": "2026-11-22T11:41:53.553422767Z",
     "changes": [
         {
             "source": "Gourmet Scans",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "FAIL"
         },
         {
-            "source": ":src:en:gourmetscans",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Gourmet Scans",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Gourmet Scans",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

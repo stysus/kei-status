@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:21:10.060105072Z",
+    "generatedAt": "2026-12-01T21:27:00.457682469Z",
     "module": ":src:es:bloomscans",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 2598725055968738551,
@@ -22,16 +22,18 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 489,
+                    "status": "WARN",
+                    "durationMs": 534,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 403"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 82,
+                    "durationMs": 362,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -43,7 +45,7 @@
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 77,
+                    "durationMs": 160,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -65,49 +67,52 @@
                 {
                     "name": "search",
                     "status": "FAIL",
-                    "durationMs": 169,
+                    "durationMs": 121,
                     "message": "HTTP error 404",
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 179,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 255,
+                    "message": "HTTP error 404",
                     "notes": [],
-                    "samples": [
-                        "Chapter 0124 -> /jardin-de-mayo-novela-capitulo-0124/",
-                        "Chapter 0123 -> /jardin-de-mayo-novela-capitulo-0123/",
-                        "Chapter 0122 -> /jardin-de-mayo-novela-capitulo-0122/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "FAIL",
-                    "durationMs": 123,
-                    "message": "HTTP error 404",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:33:35.057697391Z",
+    "comparedTo": "2026-11-29T12:21:10.060105072Z",
     "changes": [
         {
             "source": "Bloom Scans",
             "lang": "es",
-            "scenario": null,
-            "from": null,
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Bloom Scans",
+            "lang": "es",
+            "scenario": "chapters",
+            "from": "PASS",
             "to": "FAIL"
         },
         {
-            "source": ":src:es:bloomscans",
-            "lang": "",
-            "scenario": null,
+            "source": "Bloom Scans",
+            "lang": "es",
+            "scenario": "pages",
             "from": "FAIL",
-            "to": null
+            "to": "SKIP"
         }
     ],
     "throttledHosts": []

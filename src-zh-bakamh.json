@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:48:48.327277189Z",
+    "generatedAt": "2026-12-01T21:32:03.110911876Z",
     "module": ":src:zh:bakamh",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 3712194609356981776,
             "name": "巴卡漫画",
             "lang": "zh",
-            "baseUrl": "https://bakamh.com",
-            "status": "DOWN",
+            "baseUrl": "https://miwumh.com",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,79 +22,124 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 42912,
+                    "status": "PASS",
+                    "durationMs": 5293,
                     "message": null,
-                    "notes": [
-                        "home page returned HTTP 522"
-                    ],
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 19456,
-                    "message": "the site's origin server is not responding (HTTP 522); the source is not at fault",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 522"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 482,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "社团学姐 -> 2975",
+                        "秘密教学 -> 3037",
+                        "飞机杯女神连线中 -> 10844"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 19456,
-                    "message": "the site's origin server is not responding (HTTP 522); the source is not at fault",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 522"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 478,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "苔藓 -> 15346",
+                        "神秘房客 -> 15328",
+                        "看不见听不见我爱你 -> 15292"
+                    ]
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "8 filters"
+                        "9 filters"
+                    ]
+                },
+                {
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 590,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "社团学姐 -> 2975"
                     ]
                 },
                 {
                     "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 1083,
+                    "message": null,
                     "notes": [],
-                    "samples": []
-                },
-                {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
-                    "samples": []
+                    "samples": [
+                        "后记 -> c-222",
+                        "第221话 白佳贞&陈钰琳 最终话 要不要和我共组家庭?♥ -> c-221",
+                        "第220话 白佳贞&陈钰琳 和我的两个爱人♥ -> c-220"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
+                    "status": "BLOCKED",
+                    "durationMs": 837,
+                    "message": "the source requires login or credentials the sweep cannot provide; the source is not broken",
+                    "notes": [
+                        "java.lang.IllegalStateException: 需在 WebView 中登录，账号有封禁风险"
+                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T13:01:27.367590683Z",
+    "comparedTo": "2026-11-27T12:48:48.327277189Z",
     "changes": [
         {
             "source": "巴卡漫画",
             "lang": "zh",
             "scenario": "connectivity",
-            "from": "BLOCKED",
-            "to": "WARN"
+            "from": "WARN",
+            "to": "PASS"
+        },
+        {
+            "source": "巴卡漫画",
+            "lang": "zh",
+            "scenario": "popular",
+            "from": "DOWN",
+            "to": "PASS"
+        },
+        {
+            "source": "巴卡漫画",
+            "lang": "zh",
+            "scenario": "latest",
+            "from": "DOWN",
+            "to": "PASS"
+        },
+        {
+            "source": "巴卡漫画",
+            "lang": "zh",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "巴卡漫画",
+            "lang": "zh",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "巴卡漫画",
+            "lang": "zh",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "BLOCKED"
         }
     ],
     "throttledHosts": []

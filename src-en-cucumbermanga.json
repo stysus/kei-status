@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-10-30T01:27:22.138486872Z",
+    "generatedAt": "2026-12-01T21:23:39.395186216Z",
     "module": ":src:en:cucumbermanga",
     "sourceRoot": "",
-    "extensionCommit": "dbf6c05d",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 3890119680043332770,
             "name": "Cucumber Manga",
             "lang": "en",
             "baseUrl": "https://cucumbermanga.com",
-            "status": "PASS",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,34 +23,30 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 985,
+                    "durationMs": 1126,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 448,
+                    "status": "WARN",
+                    "durationMs": 360,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Blossoms of The White Night [Cucumbermanga] -> 3719",
-                        "Jinx [Cucumbermanga] -> 5838",
-                        "Beyond The Limit -> 1058"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 472,
+                    "status": "WARN",
+                    "durationMs": 333,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "The Evolution of Species -> 3854",
-                        "Happy Twogether -> 3651",
-                        "A Crown of Thorns -> 2732"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,58 +59,75 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 403,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Blossoms of The White Night [Cucumbermanga] -> 3719"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 336,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 31.6 -> chapter-31-6",
-                        "Chapter 31.5 [UNCENSORED] -> chapter-31-5-uncensored",
-                        "Chapter 31 [UNCENSORED] Season 1 Finale -> chapter-31-uncensored-season-1-finale"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 224,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cucumbermanga.com/wp-content/uploads/WP-manga/data/manga_68fb85d796afe/b80eb9e7676d61ac255bdeb8f2d1073c/1-(1)-.jpg",
-                        "https://cucumbermanga.com/wp-content/uploads/WP-manga/data/manga_68fb85d796afe/b80eb9e7676d61ac255bdeb8f2d1073c/1-(1).jpg",
-                        "https://cucumbermanga.com/wp-content/uploads/WP-manga/data/manga_68fb85d796afe/b80eb9e7676d61ac255bdeb8f2d1073c/1-(2).jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1154,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-28T18:30:29.070570733Z",
+    "comparedTo": "2026-10-30T01:27:22.138486872Z",
     "changes": [
         {
             "source": "Cucumber Manga",
             "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Cucumber Manga",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Cucumber Manga",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Cucumber Manga",
+            "lang": "en",
             "scenario": "search",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Cucumber Manga",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Cucumber Manga",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

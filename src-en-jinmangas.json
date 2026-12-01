@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-10-30T01:28:20.407477044Z",
+    "generatedAt": "2026-12-01T21:27:25.750536Z",
     "module": ":src:en:jinmangas",
     "sourceRoot": "",
-    "extensionCommit": "dbf6c05d",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 5727368826344311935,
             "name": "Jinmangas",
             "lang": "en",
             "baseUrl": "https://mangafree.info",
-            "status": "PASS",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,39 +23,35 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 936,
+                    "durationMs": 762,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 464,
+                    "status": "WARN",
+                    "durationMs": 362,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Someone Stop Her! -> 3285",
-                        "Perfect Secret Love: The Bad New Wife Is A Little Sweet -> 742",
-                        "National School Prince Is A Girl -> 802"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 462,
+                    "status": "WARN",
+                    "durationMs": 352,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Risky Deals And The Girl Next Door -> 4314",
-                        "The Boundary of Delusion -> 5308",
-                        "Quiet in the Office! -> 3075"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 3,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,59 +59,75 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 413,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Someone Stop Her! [UNCENSORED] -> 5553",
-                        "Someone Stop Her! -> 3285"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 392,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 117.5 -> chapter-117-5",
-                        "Chapter 117 -> chapter-117",
-                        "Chapter 116.5 -> chapter-116-5"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 219,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "http://mangafree.info/wp-content/uploads/WP-manga/data/manga_688397779e09f/409d75c8cc09911988bec0b28c012ca9/4_5_11zon.jpg",
-                        "http://mangafree.info/wp-content/uploads/WP-manga/data/manga_688397779e09f/409d75c8cc09911988bec0b28c012ca9/5_6_11zon.jpg",
-                        "http://mangafree.info/wp-content/uploads/WP-manga/data/manga_688397779e09f/409d75c8cc09911988bec0b28c012ca9/6_7_11zon.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1516,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-29T10:18:31.011903975Z",
+    "comparedTo": "2026-10-30T01:28:20.407477044Z",
     "changes": [
         {
             "source": "Jinmangas",
             "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Jinmangas",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Jinmangas",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Jinmangas",
+            "lang": "en",
             "scenario": "search",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Jinmangas",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Jinmangas",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

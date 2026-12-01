@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-20T12:07:36.484726656Z",
+    "generatedAt": "2026-12-01T21:35:37.524966879Z",
     "module": ":src:zh:cmanhua",
     "sourceRoot": "",
-    "extensionCommit": "ef952a64",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 7460126106933105633,
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 539,
+                    "durationMs": 27140,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,17 +31,19 @@
                 {
                     "name": "popular",
                     "status": "FAIL",
-                    "durationMs": 212,
+                    "durationMs": 1273,
                     "message": "HTTP error 404",
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "FAIL",
-                    "durationMs": 206,
-                    "message": "HTTP error 404",
-                    "notes": [],
+                    "status": "DOWN",
+                    "durationMs": 30001,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout"
+                    ],
                     "samples": []
                 },
                 {
@@ -81,49 +83,14 @@
             ]
         }
     ],
-    "comparedTo": "2026-11-19T12:11:39.743260861Z",
+    "comparedTo": "2026-11-20T12:07:36.484726656Z",
     "changes": [
         {
             "source": "CManhua",
             "lang": "zh",
-            "scenario": "popular",
-            "from": "PASS",
-            "to": "FAIL"
-        },
-        {
-            "source": "CManhua",
-            "lang": "zh",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "FAIL"
-        },
-        {
-            "source": "CManhua",
-            "lang": "zh",
-            "scenario": "chapters",
-            "from": "PASS",
-            "to": "SKIP"
-        },
-        {
-            "source": "CManhua",
-            "lang": "zh",
-            "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
-        },
-        {
-            "source": "CManhua",
-            "lang": "zh",
-            "scenario": "pages",
-            "from": "PASS",
-            "to": "SKIP"
-        },
-        {
-            "source": "CManhua",
-            "lang": "zh",
-            "scenario": "images",
-            "from": "PASS",
-            "to": null
+            "from": "FAIL",
+            "to": "DOWN"
         }
     ],
     "throttledHosts": []

@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-13T11:14:40.963021801Z",
+    "generatedAt": "2026-12-01T21:24:05.187548689Z",
     "module": ":src:en:allporncomic",
     "sourceRoot": "",
-    "extensionCommit": "c3bc55d5",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 8547397037512613554,
             "name": "AllPornComic",
             "lang": "en",
             "baseUrl": "https://allporncomic.com",
-            "status": "PASS",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,39 +23,37 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 144,
+                    "durationMs": 1382,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 556,
+                    "status": "WARN",
+                    "durationMs": 312,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Trick Or Treat [Pegasus Smith] -> /porncomic/trick-or-treat-pegasus-smithb/",
-                        "Bucket List [Himeros3D] -> /porncomic/bucket-list-himeros3d/",
-                        "MILF Catcher’s (Various) [Croc] -> /porncomic/milf-catchers-the-fairly-oddparents-dexters-laboratory-the-simpsons-croc/"
-                    ]
+                    "notes": [
+                        "returned an empty list",
+                        "hasNextPage=true but list is empty"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 174,
+                    "status": "WARN",
+                    "durationMs": 188,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Alpha Beta Son [NotEnoughMilk] -> /porncomic/alpha-beta-son-notenoughmilk/",
-                        "Swimsuit Shopping [NotEnoughMilk] -> /porncomic/swimsuit-shopping-notenoughmilk/",
-                        "Who Heals the Healer? (Pokemon) [Kinkymation] -> /porncomic/who-heals-the-healer-pokemon-kinkymation/"
-                    ]
+                    "notes": [
+                        "returned an empty list",
+                        "hasNextPage=true but list is empty"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 3,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,74 +61,75 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 555,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Trick or Treat (Gravity Falls) [Landidzu] -> /porncomic/trick-or-treat-gravity-falls-landidzu/",
-                        "Trick or Treat! – Halloween Special (Justice League) [GhostlessM] -> /porncomic/trick-or-treat-halloween-special-justice-league-ghostlessm/",
-                        "Trick or Treat [MAD-Project] -> /porncomic/trick-or-treat-mad-project/"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 33,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "15 . Timmy Strikes Back - Chapter 14 [Pegasus Smith] -> 15-timmy-strikes-back",
-                        "14 . Timmy Strikes Back - Chapter 13 [Pegasus Smith] -> 14-timmy-strikes-back",
-                        "13 . Timmy Strikes Back - Chapter 12 [Pegasus Smith] -> 13-timmy-strikes-back"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 67,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.allporncomic.com/wp-content/uploads/WP-manga/data/manga_5eb6fffc1d757/2c610c14f03d3d92b4b363c8b4fb983c/000.JPG",
-                        "https://cdn.allporncomic.com/wp-content/uploads/WP-manga/data/manga_5eb6fffc1d757/2c610c14f03d3d92b4b363c8b4fb983c/000x.jpg",
-                        "https://cdn.allporncomic.com/wp-content/uploads/WP-manga/data/manga_5eb6fffc1d757/2c610c14f03d3d92b4b363c8b4fb983c/001.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 153,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-12T11:33:20.987653442Z",
+    "comparedTo": "2026-11-13T11:14:40.963021801Z",
     "changes": [
         {
             "source": "AllPornComic",
             "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "AllPornComic",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "AllPornComic",
+            "lang": "en",
             "scenario": "chapters",
-            "from": "FAIL",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "AllPornComic",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "AllPornComic",
             "lang": "en",
             "scenario": "pages",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "AllPornComic",
             "lang": "en",
             "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

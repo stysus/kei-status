@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:20:12.164080588Z",
+    "generatedAt": "2026-12-01T21:24:26.497927909Z",
     "module": ":src:en:babesrater",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 3304965214527977054,
             "name": "Babes Rater",
             "lang": "en",
             "baseUrl": "https://babesrater.com",
-            "status": "WARN",
+            "status": "PASS",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,20 +23,22 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 367,
+                    "durationMs": 211,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "WARN",
-                    "durationMs": 234,
+                    "status": "PASS",
+                    "durationMs": 114,
                     "message": null,
-                    "notes": [
-                        "returned an empty list"
-                    ],
-                    "samples": []
+                    "notes": [],
+                    "samples": [
+                        "Vasia X -> /person/210114/vasia-x",
+                        "Panagiota Vlanti -> /person/222867/panagiota-vlanti",
+                        "Gloria Sol -> /person/55088/gloria-sol"
+                    ]
                 },
                 {
                     "name": "latest",
@@ -57,47 +59,86 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 542,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Vasia X -> /person/210114/vasia-x"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 293,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "HotnessRater pictures, page 1 -> /person/210114/vasia-x?pageHot=1",
+                        "Nude pictures, page 4 -> /person/210114/vasia-x?page=4",
+                        "Nude pictures, page 3 -> /person/210114/vasia-x?page=3"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 105,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://img4.hotnessrater.com/7504643/vasia-x-nude.jpg",
+                        "https://img2.hotnessrater.com/7393457/vasia-x-nude.jpg",
+                        "https://img4.hotnessrater.com/7393467/vasia-x-nude.jpg"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 347,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:33:35.023746572Z",
+    "comparedTo": "2026-11-29T12:20:12.164080588Z",
     "changes": [
         {
             "source": "Babes Rater",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "WARN"
+            "scenario": "popular",
+            "from": "WARN",
+            "to": "PASS"
         },
         {
-            "source": ":src:en:babesrater",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "Babes Rater",
+            "lang": "en",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Babes Rater",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Babes Rater",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Babes Rater",
+            "lang": "en",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

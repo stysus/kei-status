@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T14:08:32.031889100Z",
+    "generatedAt": "2026-12-01T21:31:22.287504409Z",
     "module": ":src:ru:henchan",
     "sourceRoot": "",
-    "extensionCommit": "0793b1b5",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 5504588601186153612,
@@ -23,34 +23,30 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 866,
+                    "durationMs": 1190,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 867,
+                    "status": "WARN",
+                    "durationMs": 350,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Kono, Hikyoumono!! -> /manga/16866-kono-hikyoumono.html",
-                        "Kyoushi to Seito to - глава 1 -> /manga/9179-kyoushi-to-seito-to-glava-1.html",
-                        "Pandemonium - часть 1 -> /manga/17531-pandemonium-chast-1.html"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 3387,
+                    "status": "WARN",
+                    "durationMs": 429,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Tasha Henshin no Golem Girl - Глава 8 -> /manga/55796-tasha-henshin-no-golem-girl-glava-8.html",
-                        "Дафни и Велма -> /manga/55795-dafni-i-velma.html",
-                        "Переполняясь Чернотой - Глава 1 -> /manga/55794-perepolnyayas-chernotoy-glava-1.html"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,65 +59,61 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 10807,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Kono, Hikyoumono!! -> /manga/16866-kono-hikyoumono.html"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "WARN",
-                    "durationMs": 342,
-                    "message": null,
-                    "notes": [
-                        "chapter list is empty"
-                    ],
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no chapters available",
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-24T14:14:13.912181530Z",
+    "comparedTo": "2026-11-30T14:08:32.031889100Z",
     "changes": [
         {
             "source": "HenChan",
             "lang": "ru",
             "scenario": "popular",
-            "from": "WARN",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "WARN"
         },
         {
             "source": "HenChan",
             "lang": "ru",
             "scenario": "latest",
-            "from": "WARN",
-            "to": "PASS"
-        },
-        {
-            "source": "HenChan",
-            "lang": "ru",
-            "scenario": "search",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "WARN"
         },
         {
             "source": "HenChan",
             "lang": "ru",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "WARN"
+            "from": "WARN",
+            "to": "SKIP"
+        },
+        {
+            "source": "HenChan",
+            "lang": "ru",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
         }
     ],
     "throttledHosts": []

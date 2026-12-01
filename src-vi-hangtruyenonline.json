@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T13:05:02.554313768Z",
+    "generatedAt": "2026-12-01T21:32:55.168194068Z",
     "module": ":src:vi:hangtruyenonline",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 2658264403201402304,
             "name": "HangTruyenOnline",
             "lang": "vi",
             "baseUrl": "https://hangtruyen.online",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,40 +22,38 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 3206,
+                    "status": "WARN",
+                    "durationMs": 3410,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 500"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 2071,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Võ Luyện Đỉnh Phong -> /truyen-tranh/vo-luyen-dinh-phong",
-                        "Đại Quản Gia Là Ma Hoàng -> /truyen-tranh/dai-quan-gia-la-ma-hoang",
-                        "Thám Tử Conan -> /truyen-tranh/tham-tu-conan"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 1614,
+                    "message": "the site's origin server is not responding (HTTP 500); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 500"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 2106,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Kiếm Sĩ Thiên Tài Của Học Viện -> /truyen-tranh/kiem-si-thien-tai-cua-hoc-vien",
-                        "Kỷ Nguyên Kỳ Lạ -> /truyen-tranh/ky-nguyen-ky-la",
-                        "Hoshi No Koe -> /truyen-tranh/hoshi-no-koe"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 3119,
+                    "message": "the site's origin server is not responding (HTTP 500); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 500"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,64 +61,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 2015,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Võ Luyện Đỉnh Phong -> /truyen-tranh/vo-luyen-dinh-phong"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 7636,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 3860 -> /truyen-tranh/vo-luyen-dinh-phong/chapter-3860",
-                        "Chapter 3858 -> /truyen-tranh/vo-luyen-dinh-phong/chapter-3858",
-                        "Chapter 3857 -> /truyen-tranh/vo-luyen-dinh-phong/chapter-3857"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 4722,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://api.hangtruyen.online/v1/uploads/vo-luyen-dinh-phong/3860/0.jpg",
-                        "https://api.hangtruyen.online/v1/uploads/vo-luyen-dinh-phong/3860/1.jpg",
-                        "https://api.hangtruyen.online/v1/uploads/vo-luyen-dinh-phong/3860/2.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 3458,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:06.898950803Z",
+    "comparedTo": "2026-11-27T13:05:02.554313768Z",
     "changes": [
         {
             "source": "HangTruyenOnline",
             "lang": "vi",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
         },
         {
-            "source": ":src:vi:hangtruyenonline",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "HangTruyenOnline",
+            "lang": "vi",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "HangTruyenOnline",
+            "lang": "vi",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "HangTruyenOnline",
+            "lang": "vi",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "HangTruyenOnline",
+            "lang": "vi",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "HangTruyenOnline",
+            "lang": "vi",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "HangTruyenOnline",
+            "lang": "vi",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

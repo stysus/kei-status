@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:17:56.880286792Z",
+    "generatedAt": "2026-12-01T21:25:18.219166874Z",
     "module": ":src:en:linkmanga",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 8622937201319058235,
             "name": "LinkManga",
             "lang": "en",
             "baseUrl": "https://linkmanga.com",
-            "status": "WARN",
+            "status": "PASS",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,38 +22,40 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 633,
+                    "status": "PASS",
+                    "durationMs": 983,
                     "message": null,
-                    "notes": [
-                        "home page returned HTTP 500"
-                    ],
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "WARN",
-                    "durationMs": 161,
+                    "status": "PASS",
+                    "durationMs": 354,
                     "message": null,
-                    "notes": [
-                        "returned an empty list"
-                    ],
-                    "samples": []
+                    "notes": [],
+                    "samples": [
+                        "The Lazy Prince Becomes a Genius -> 8",
+                        "Magic Emperor -> 362",
+                        "Kimi ga Hoeru Tame no Uta wo -> 1730"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "WARN",
-                    "durationMs": 168,
+                    "status": "PASS",
+                    "durationMs": 343,
                     "message": null,
-                    "notes": [
-                        "returned an empty list"
-                    ],
-                    "samples": []
+                    "notes": [],
+                    "samples": [
+                        "Cultivation Chat Group -> 9728",
+                        "Argate online -> 9726",
+                        "The Regressed Mercenary Has a Plan -> 663"
+                    ]
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 3,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -61,40 +63,100 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 314,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "The Lazy Prince Becomes a Genius -> 8"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 289,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "chapter 169 -> ch-169",
+                        "chapter 168 -> ch-168",
+                        "chapter 167 -> ch-167"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 288,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://linkmanga.com/wp-content/uploads/WP-manga/data/manga_6a2fd59248089/ch-169/m001.jpg",
+                        "https://linkmanga.com/wp-content/uploads/WP-manga/data/manga_6a2fd59248089/ch-169/m002.jpg",
+                        "https://linkmanga.com/wp-content/uploads/WP-manga/data/manga_6a2fd59248089/ch-169/m003.jpg"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 831,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:38:55.090520133Z",
+    "comparedTo": "2026-11-29T12:17:56.880286792Z",
     "changes": [
         {
             "source": "LinkManga",
             "lang": "en",
             "scenario": "connectivity",
-            "from": "PASS",
-            "to": "WARN"
+            "from": "WARN",
+            "to": "PASS"
+        },
+        {
+            "source": "LinkManga",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "WARN",
+            "to": "PASS"
+        },
+        {
+            "source": "LinkManga",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "WARN",
+            "to": "PASS"
+        },
+        {
+            "source": "LinkManga",
+            "lang": "en",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "LinkManga",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "LinkManga",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "LinkManga",
+            "lang": "en",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

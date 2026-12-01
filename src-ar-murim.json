@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T14:00:18.636760737Z",
+    "generatedAt": "2026-12-01T21:25:29.820744219Z",
     "module": ":src:ar:murim",
     "sourceRoot": "",
-    "extensionCommit": "0793b1b5",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 4966914277555229831,
             "name": "Murim",
             "lang": "ar",
             "baseUrl": "https://murim-manga.blogspot.com",
-            "status": "THROTTLED",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,21 +22,23 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "THROTTLED",
-                    "durationMs": 7047,
-                    "message": "the site is rate-limiting this sweep (HTTP 429); the source was not checked",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 429"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 435,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "murim-manga.blogspot.com answered HTTP 429 earlier in this run",
+                    "status": "PASS",
+                    "durationMs": 80,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "الموريم -> /2026/02/blog-post.html",
+                        "God of Blackfield -> /2025/11/god-of-blackfield.html",
+                        "The Dark Mage’s Return to Enlistment -> /2026/02/the-dark-mages-return-to-enlistment.html"
+                    ]
                 },
                 {
                     "name": "latest",
@@ -48,57 +50,109 @@
                 },
                 {
                     "name": "filters",
-                    "status": "SKIP",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "murim-manga.blogspot.com answered HTTP 429 earlier in this run",
+                    "message": null,
                     "notes": [],
-                    "samples": []
-                },
-                {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
-                    "samples": []
+                    "samples": [
+                        "0 filters"
+                    ]
                 },
                 {
                     "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 946,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "الموريم -> /2026/02/blog-post.html",
+                        "The Absolute Scholar -> /2025/11/the-absolute-scholar.html",
+                        "I Reincarnated As The Crazed Heir -> /2025/09/i-reincarnated-as-crazed-heir.html"
+                    ]
+                },
+                {
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 856,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "الفصل 2 -> /2026/02/2.html",
+                        "الفصل 1  -> /2026/02/1.html"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
+                    "status": "WARN",
+                    "durationMs": 469,
+                    "message": null,
+                    "notes": [
+                        "page list is empty"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-29T12:04:37.390548973Z",
+    "comparedTo": "2026-11-30T14:00:18.636760737Z",
     "changes": [
         {
             "source": "Murim",
             "lang": "ar",
-            "scenario": null,
-            "from": null,
-            "to": "THROTTLED"
+            "scenario": "connectivity",
+            "from": "THROTTLED",
+            "to": "PASS"
         },
         {
-            "source": ":src:ar:murim",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "Murim",
+            "lang": "ar",
+            "scenario": "popular",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Murim",
+            "lang": "ar",
+            "scenario": "filters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Murim",
+            "lang": "ar",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Murim",
+            "lang": "ar",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Murim",
+            "lang": "ar",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "WARN"
+        },
+        {
+            "source": "Murim",
+            "lang": "ar",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
-    "throttledHosts": [
-        "murim-manga.blogspot.com"
-    ]
+    "throttledHosts": []
 }

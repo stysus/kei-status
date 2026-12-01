@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T14:15:55.436369899Z",
+    "generatedAt": "2026-12-01T21:33:14.427027693Z",
     "module": ":src:zh:ikmmh",
     "sourceRoot": "",
-    "extensionCommit": "0793b1b5",
+    "extensionCommit": "c5803ad5",
     "sources": [
         {
             "sourceId": 1793919771803569726,
             "name": "爱看漫",
             "lang": "zh",
             "baseUrl": "https://ymcdnyfqdapp.ikmmh.com",
-            "status": "PASS",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 901,
+                    "status": "WARN",
+                    "durationMs": 1738,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 403"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 253,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "重生者的隐退生活 -> /book/53574/",
-                        "狗狗日记~ -> /book/68862/",
-                        "末日来袭 -> /book/64546/"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 2263,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 401,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "财富自由后，她们献上了忠诚 -> /book/62333/",
-                        "我的徒弟都是大反派 -> /book/46594/",
-                        "霸气小厨娘：想吃就挠墙 -> /book/70882/"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 2258,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,100 +61,82 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 245,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "重生者的隐退生活 -> /book/53574/"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1259,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "[第113话] 朗基努斯之枪 -> /chapter/53574/2369708.html",
-                        "[第112话] 俯首称臣 -> /chapter/53574/2369707.html",
-                        "[第111话] 阿尔曼的宝石 -> /chapter/53574/2369706.html"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 2786,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://pppic.greenkosovo.com/manwa/276242/30463228/4c4febef0c701fce0182e7640ec1a005.webp",
-                        "https://pppic.greenkosovo.com/manwa/276242/30463228/c9e4a9da91ceb71771fbdb73d0ddbec1.webp",
-                        "https://pppic.greenkosovo.com/manwa/276242/30463228/211e02755bef25322544e89ba8c8c428.webp"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 513,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-03T07:29:03.946499225Z",
+    "comparedTo": "2026-11-30T14:15:55.436369899Z",
     "changes": [
         {
             "source": "爱看漫",
             "lang": "zh",
             "scenario": "connectivity",
-            "from": "WARN",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "WARN"
         },
         {
             "source": "爱看漫",
             "lang": "zh",
             "scenario": "popular",
-            "from": "BLOCKED",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
             "source": "爱看漫",
             "lang": "zh",
             "scenario": "latest",
-            "from": "BLOCKED",
-            "to": "PASS"
-        },
-        {
-            "source": "爱看漫",
-            "lang": "zh",
-            "scenario": "search",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
             "source": "爱看漫",
             "lang": "zh",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "爱看漫",
+            "lang": "zh",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "爱看漫",
             "lang": "zh",
             "scenario": "pages",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "爱看漫",
             "lang": "zh",
             "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []
