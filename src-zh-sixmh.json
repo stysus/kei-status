@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T13:07:04.715554603Z",
+    "generatedAt": "2026-12-03T02:46:24.040119632Z",
     "module": ":src:zh:sixmh",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 5183325399429659419,
             "name": "六漫画",
             "lang": "zh",
             "baseUrl": "https://www.liumanhua.com",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,40 +22,38 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 512,
-                    "message": null,
-                    "notes": [],
+                    "status": "DOWN",
+                    "durationMs": 35,
+                    "message": "the site is unreachable (www.liumanhua.com: Name or service not known); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: www.liumanhua.com: Name or service not known"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 420,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "魔都精兵的奴隶 -> /263176",
-                        "枯萎之花上的眼泪 -> /555957",
-                        "鬼灭之刃 -> /255429"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 3,
+                    "message": "the site is unreachable (www.liumanhua.com); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: www.liumanhua.com"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 572,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "心动☆广播部 -> /620449",
-                        "是你让我无法呼吸——后日谈 -> /619674",
-                        "屠龙之番 -> /621373"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 0,
+                    "message": "the site is unreachable (www.liumanhua.com); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: www.liumanhua.com"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,64 +61,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 293,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "魔都精兵的奴隶 -> /263176"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 563,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "第188话 -> /263176/225296.html",
-                        "第187话 -> /263176/225087.html",
-                        "第186话 -> /263176/225011.html"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 469,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://s2.bzcdn.net/scomic/modujingbingdenuli-zhucunyangping/0/226-4vy7/1.jpg",
-                        "https://s2.bzcdn.net/scomic/modujingbingdenuli-zhucunyangping/0/226-4vy7/2.jpg",
-                        "https://s2.bzcdn.net/scomic/modujingbingdenuli-zhucunyangping/0/226-4vy7/3.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 674,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:06.903285581Z",
+    "comparedTo": "2026-11-27T13:07:04.715554603Z",
     "changes": [
         {
             "source": "六漫画",
             "lang": "zh",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
-            "source": ":src:zh:sixmh",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "六漫画",
+            "lang": "zh",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "六漫画",
+            "lang": "zh",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "六漫画",
+            "lang": "zh",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "六漫画",
+            "lang": "zh",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "六漫画",
+            "lang": "zh",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "六漫画",
+            "lang": "zh",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

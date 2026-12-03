@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-13T11:11:10.702320605Z",
+    "generatedAt": "2026-12-03T02:33:49.239207577Z",
     "module": ":src:all:doudoudoujin",
     "sourceRoot": "",
-    "extensionCommit": "c3bc55d5",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 4031568581018999460,
             "name": "DouDouDoujin",
             "lang": "all",
             "baseUrl": "https://doudoudoujin.com",
-            "status": "PASS",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,22 +23,18 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 2908,
+                    "durationMs": 2950,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 1603,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 1275,
+                    "message": "Unexpected JSON token at offset 0: Unexpected symbol 'S' in numeric literal at path: $\nJSON input: SingleFetchRedirect",
                     "notes": [],
-                    "samples": [
-                        "Dangerous Potion -> /series/dangerous-potion",
-                        "Project Omagatoki -> /series/project-omagatoki",
-                        "One Hit Wonder -> /series/one-hit-wonder"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "latest",
@@ -59,50 +55,69 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 1225,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Dangerous Potion -> /series/dangerous-potion"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1280,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "危険な媚薬 -> /mangas/危険な媚薬",
-                        "Dangerous Potion -> /mangas/dangerous-potion"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 958,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://storage-prod.doudoujin.ai/manga-storage-prod.doudoujin.ai/01KT6QZ8RNBDMEEW05S1AB92HS/01KT6R362NYNY6CXA8E3GBN3FS.jpg",
-                        "https://storage-prod.doudoujin.ai/manga-storage-prod.doudoujin.ai/01KT6QZ8RNBDMEEW05S1AB92HS/01KT6QZQ1PEDHCFQ9SB0DFFTVH.jpg",
-                        "https://storage-prod.doudoujin.ai/manga-storage-prod.doudoujin.ai/01KT6QZ8RNBDMEEW05S1AB92HS/01KT6QZQWY9KT7MC6EA4AYD8ZZ.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1724,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": null,
-    "changes": [],
+    "comparedTo": "2026-11-13T11:11:10.702320605Z",
+    "changes": [
+        {
+            "source": "DouDouDoujin",
+            "lang": "all",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "DouDouDoujin",
+            "lang": "all",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "DouDouDoujin",
+            "lang": "all",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "DouDouDoujin",
+            "lang": "all",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "DouDouDoujin",
+            "lang": "all",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
+        }
+    ],
     "throttledHosts": []
 }

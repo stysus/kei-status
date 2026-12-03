@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T21:28:37.991579305Z",
+    "generatedAt": "2026-12-03T02:42:10.413292778Z",
     "module": ":src:ja:rawotaku",
     "sourceRoot": "",
-    "extensionCommit": "c5803ad5",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 7370546749583817262,
             "name": "Raw Otaku",
             "lang": "ja",
             "baseUrl": "https://rawotaku.com",
-            "status": "DOWN",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,26 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "DOWN",
-                    "durationMs": 280,
-                    "message": "the site's TLS/SSL certificate is invalid or the connection was rejected; the source is not at fault",
-                    "notes": [
-                        "javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake",
-                        "java.io.EOFException: SSL peer shut down incorrectly"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 306,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 157,
-                    "message": "the site's TLS/SSL certificate is invalid or the connection was rejected; the source is not at fault",
-                    "notes": [
-                        "javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake",
-                        "java.io.EOFException: SSL peer shut down incorrectly"
-                    ],
+                    "status": "FAIL",
+                    "durationMs": 249,
+                    "message": "HTTP error 404",
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 167,
-                    "message": "the site's TLS/SSL certificate is invalid or the connection was rejected; the source is not at fault",
-                    "notes": [
-                        "javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake",
-                        "java.io.EOFException: SSL peer shut down incorrectly"
-                    ],
+                    "status": "FAIL",
+                    "durationMs": 720,
+                    "message": "HTTP error 404",
+                    "notes": [],
                     "samples": []
                 },
                 {
@@ -90,56 +81,28 @@
             ]
         }
     ],
-    "comparedTo": "2026-11-24T14:19:47.340776571Z",
+    "comparedTo": "2026-12-01T21:28:37.991579305Z",
     "changes": [
         {
             "source": "Raw Otaku",
             "lang": "ja",
             "scenario": "connectivity",
-            "from": "PASS",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "Raw Otaku",
             "lang": "ja",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "FAIL"
         },
         {
             "source": "Raw Otaku",
             "lang": "ja",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "DOWN"
-        },
-        {
-            "source": "Raw Otaku",
-            "lang": "ja",
-            "scenario": "chapters",
-            "from": "PASS",
-            "to": "SKIP"
-        },
-        {
-            "source": "Raw Otaku",
-            "lang": "ja",
-            "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
-        },
-        {
-            "source": "Raw Otaku",
-            "lang": "ja",
-            "scenario": "pages",
-            "from": "PASS",
-            "to": "SKIP"
-        },
-        {
-            "source": "Raw Otaku",
-            "lang": "ja",
-            "scenario": "images",
-            "from": "PASS",
-            "to": null
+            "from": "DOWN",
+            "to": "FAIL"
         }
     ],
     "throttledHosts": []

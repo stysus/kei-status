@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-22T11:55:59.423234747Z",
+    "generatedAt": "2026-12-03T02:49:12.441724435Z",
     "module": ":src:pt:manganyx",
     "sourceRoot": "",
-    "extensionCommit": "293eb3cd",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 5545056451990986567,
             "name": "Manga NXY",
             "lang": "pt-BR",
             "baseUrl": "https://manganyx.com",
-            "status": "PASS",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 4762,
-                    "message": null,
-                    "notes": [],
+                    "status": "BLOCKED",
+                    "durationMs": 5327,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from manganyx.com (HTTP 403)"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 563,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Blue Lock -> blue-lock",
-                        "One Piece -> one-piece",
-                        "Gantz -> gantz"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 388,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from manganyx.com (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 722,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "O Tutorial é Muito Difícil -> o-tutorial-e-muito-dificil",
-                        "O Herói Lendário é um Estudante de Honra na Academia -> o-heroi-lendario-e-um-estudante-de-honra-na-academia",
-                        "O Filho Mais Novo do Mestre Espadachim -> o-filho-mais-novo-do-mestre-espadachim"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 378,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from manganyx.com (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,56 +61,68 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 470,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Blue Lock -> blue-lock"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1099,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Capítulo 369 -> chp_1795019958688",
-                        "Capítulo 368 -> chp_1794446233555",
-                        "Capítulo 367 -> chp_1793668482002"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
-                    "durationMs": 782,
-                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403",
-                        "pages are only checked on a chapter that needs no unlock"
-                    ],
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-21T11:13:50.904557472Z",
+    "comparedTo": "2026-11-22T11:55:59.423234747Z",
     "changes": [
         {
             "source": "Manga NXY",
             "lang": "pt-BR",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
-            "source": ":src:pt:manganyx",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "Manga NXY",
+            "lang": "pt-BR",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "Manga NXY",
+            "lang": "pt-BR",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "Manga NXY",
+            "lang": "pt-BR",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Manga NXY",
+            "lang": "pt-BR",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
         }
     ],
     "throttledHosts": []

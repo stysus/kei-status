@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-10-30T01:32:46.209376260Z",
+    "generatedAt": "2026-12-03T02:53:48.896773320Z",
     "module": ":src:ru:mangapoisk",
     "sourceRoot": "",
-    "extensionCommit": "dbf6c05d",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 4092015241327675443,
             "name": "MangaPoisk",
             "lang": "ru",
             "baseUrl": "https://mangapoisk.me",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 1216,
-                    "message": null,
-                    "notes": [],
+                    "status": "DOWN",
+                    "durationMs": 30089,
+                    "message": "the site is unreachable (Connect timed out); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: Connect timed out"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 533,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Во всеоружии (перезапуск) -> /manga/overgeared-abs3nSd",
-                        "Как выжить в академии -> /manga/how-to-survive-at-the-academy-abs3n8k",
-                        "Подземная Одиссея -> /manga/dungeon-odyssey-abs3mJl"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 30035,
+                    "message": "the site is unreachable (Connect timed out); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: Connect timed out"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 316,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Перерождение в бессмертного Ли -> /manga/great-immortal",
-                        "На колени, эрцгерцог! -> /manga/kneel-down-grand-duke",
-                        "Возвращение доктора, желающего спокойной жизни -> /manga/the-regression-doctor-wanted-to-live-quietly"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 30025,
+                    "message": "the site is unreachable (Connect timed out); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: Connect timed out"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,58 +61,82 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 285,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Во всеоружии (перезапуск) -> /manga/overgeared-abs3nSd"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1682,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Том 1 Глава 300 -> /manga/overgeared-abs3nSd/chapter/1-300",
-                        "Том 1 Глава 299 -> /manga/overgeared-abs3nSd/chapter/1-299",
-                        "Том 1 Глава 298 -> /manga/overgeared-abs3nSd/chapter/1-298"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 232,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://static2.mangapoisk.me/pages/6788/268120/HMaQmxNcoH94DDqwO9rGJDo5cvObtyw1QRJdu2or.jpg?quality=72",
-                        "https://static2.mangapoisk.me/pages/6788/268120/85HA4TBzrGboSZPE4c4f2AGruTcz4TrcdzWHrJ1B.jpg?quality=79",
-                        "https://static2.mangapoisk.me/pages/6788/268120/qSZNRPoC3VCz0hIRxeUZdFBagGGcbydWK1Dnnk8f.jpg?quality=79"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 206,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-28T18:39:13.507329293Z",
+    "comparedTo": "2026-10-30T01:32:46.209376260Z",
     "changes": [
         {
             "source": "MangaPoisk",
             "lang": "ru",
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "MangaPoisk",
+            "lang": "ru",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "MangaPoisk",
+            "lang": "ru",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "MangaPoisk",
+            "lang": "ru",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "MangaPoisk",
+            "lang": "ru",
             "scenario": "search",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "MangaPoisk",
+            "lang": "ru",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "MangaPoisk",
+            "lang": "ru",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

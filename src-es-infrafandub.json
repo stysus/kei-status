@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:48:34.077745865Z",
+    "generatedAt": "2026-12-03T02:39:56.502648261Z",
     "module": ":src:es:infrafandub",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 5594696691862732725,
             "name": "InfraFandub",
             "lang": "es",
             "baseUrl": "https://infrafandub.com",
-            "status": "PASS",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,23 +22,21 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 473,
+                    "status": "WARN",
+                    "durationMs": 172,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 404"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 814,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 39,
+                    "message": "HTTP error 404",
                     "notes": [],
-                    "samples": [
-                        "Combat Continent IV -> /manga/combat-continent-iv/",
-                        "Retornando a la supervivencia -> /manga/retornando-a-lasupervivencia/",
-                        "Sistema de dragón -> /manga/sistema-de-dragon/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "latest",
@@ -51,7 +49,7 @@
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 3,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -59,64 +57,74 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 1828,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Combat Continent IV -> /manga/combat-continent-iv/"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1283,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Capitulo 239 Versión 2 -> capitulo-239-version-2",
-                        "Capitulo 699 -> capitulo-699",
-                        "Capitulo 698 -> capitulo-698"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 1231,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://i.imgur.com/sdCRXpZ.png",
-                        "https://i.imgur.com/ilAeCaD.jpg",
-                        "https://i.imgur.com/kOzNaik.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1151,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:16.130203353Z",
+    "comparedTo": "2026-11-27T12:48:34.077745865Z",
     "changes": [
         {
             "source": "InfraFandub",
             "lang": "es",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
         },
         {
-            "source": ":src:es:infrafandub",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "InfraFandub",
+            "lang": "es",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "InfraFandub",
+            "lang": "es",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "InfraFandub",
+            "lang": "es",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "InfraFandub",
+            "lang": "es",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "InfraFandub",
+            "lang": "es",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

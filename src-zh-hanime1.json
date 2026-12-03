@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-20T12:04:43.497564364Z",
+    "generatedAt": "2026-12-03T02:45:08.248263134Z",
     "module": ":src:zh:hanime1",
     "sourceRoot": "",
-    "extensionCommit": "ef952a64",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 2853734405579058222,
             "name": "Hanime1.me",
             "lang": "zh",
             "baseUrl": "https://hanimeone.me",
-            "status": "BLOCKED",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,33 +22,35 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "BLOCKED",
-                    "durationMs": 137,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from hanimeone.me (HTTP 403)"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 482,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "BLOCKED",
-                    "durationMs": 16,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from hanimeone.me (HTTP 403)"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 330,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "[Nagase Tooru] Seishun Complex1 | 青春劣等感 ～穿越時空來場色情無雙!!～1 [Digital] -> /comic/130358",
+                        "[Natsu no Kumo] Genkan no Kagi wa Manko ni Nakadashi Suru Koto ni Yotte, Sejou Suru Sekai no Hanashi. | 關於玄關鑰匙必須透過內射小穴才能上鎖的世界的故事。 [Chinese] -> /comic/167435",
+                        "[Armadillo (Renji, Daiji)] Shoushika Taisaku x Mote Appli ga Yabai Ken ni Tsuite | 少子化对策×桃花运应用所产生的不妙反应 [白杨汉化组] -> /comic/167422"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "BLOCKED",
-                    "durationMs": 21,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from hanimeone.me (HTTP 403)"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 310,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "[MadBull] 传说中的荡妇小分队1~5 [个人ai渣翻] -> /comic/167430",
+                        "DEAD RELATIVES [Chinese] -> /comic/167431",
+                        "[Guusuka] Gal Hame Dousei \"Zenpen\" [Digital] -> /comic/167432"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -61,82 +63,99 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
+                    "name": "search",
+                    "status": "WARN",
+                    "durationMs": 283,
+                    "message": null,
+                    "notes": [
+                        "returned an empty list",
+                        "query \"Seishun Complex1\" matched no results in the first page"
+                    ],
                     "samples": []
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 351,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "單章節 -> /comic/130358/1"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 810,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://i2.nhentai.net/galleries/3317537/1.webp",
+                        "https://i2.nhentai.net/galleries/3317537/2.jpg",
+                        "https://i2.nhentai.net/galleries/3317537/3.webp"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 867,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-19T12:04:54.946830236Z",
+    "comparedTo": "2026-11-20T12:04:43.497564364Z",
     "changes": [
         {
             "source": "Hanime1.me",
             "lang": "zh",
             "scenario": "connectivity",
-            "from": "PASS",
-            "to": "BLOCKED"
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
             "source": "Hanime1.me",
             "lang": "zh",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "BLOCKED"
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
             "source": "Hanime1.me",
             "lang": "zh",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "BLOCKED"
-        },
-        {
-            "source": "Hanime1.me",
-            "lang": "zh",
-            "scenario": "chapters",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
             "source": "Hanime1.me",
             "lang": "zh",
             "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "WARN"
+        },
+        {
+            "source": "Hanime1.me",
+            "lang": "zh",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
         },
         {
             "source": "Hanime1.me",
             "lang": "zh",
             "scenario": "pages",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
         },
         {
             "source": "Hanime1.me",
             "lang": "zh",
             "scenario": "images",
-            "from": "PASS",
-            "to": null
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

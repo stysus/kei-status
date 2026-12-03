@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:50:46.140910029Z",
+    "generatedAt": "2026-12-03T02:47:09.189582668Z",
     "module": ":src:zh:bh3",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 5943234929466346733,
             "name": "《崩坏3》IP站",
             "lang": "zh",
             "baseUrl": "https://comic.bh3.com",
-            "status": "PASS",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,23 +22,19 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 1253,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 45000,
+                    "message": "timed out after 45s",
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 192,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 45000,
+                    "message": "timed out after 45s",
                     "notes": [],
-                    "samples": [
-                        "逃离长空篇 -> /book/1001",
-                        "樱花追忆篇 -> /book/1002",
-                        "逆熵入侵篇 -> /book/1006"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "latest",
@@ -59,64 +55,67 @@
                     ]
                 },
                 {
-                    "name": "search",
+                    "name": "chapters",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "not supported by this source",
-                    "notes": [
-                        "java.lang.Exception: No search"
-                    ],
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1321,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "第六话 新的旅程 -> /book/1001/7",
-                        "第五话 隙间 -> /book/1001/6",
-                        "第四话 女王VS女王 -> /book/1001/5"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 195,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://act-webstatic.mihoyo.com/new_static_v2/comic/book/1001/1/0001.jpg",
-                        "https://act-webstatic.mihoyo.com/new_static_v2/comic/book/1001/1/0002.jpg",
-                        "https://act-webstatic.mihoyo.com/new_static_v2/comic/book/1001/1/0003.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 995,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:33:35.118850352Z",
+    "comparedTo": "2026-11-29T12:50:46.140910029Z",
     "changes": [
         {
             "source": "《崩坏3》IP站",
             "lang": "zh",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "FAIL"
         },
         {
-            "source": ":src:zh:bh3",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "《崩坏3》IP站",
+            "lang": "zh",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "《崩坏3》IP站",
+            "lang": "zh",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "《崩坏3》IP站",
+            "lang": "zh",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "《崩坏3》IP站",
+            "lang": "zh",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

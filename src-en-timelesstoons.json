@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:46:50.688880696Z",
+    "generatedAt": "2026-12-03T02:39:58.459788072Z",
     "module": ":src:en:timelesstoons",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 9063123408669132087,
             "name": "TimelessToons",
             "lang": "en",
             "baseUrl": "https://timelesstoons.org",
-            "status": "PASS",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,39 +23,35 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 1138,
+                    "durationMs": 505,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 84,
+                    "status": "WARN",
+                    "durationMs": 32,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "The Regressed Sword Saint’s Theory of Magic -> /series/the-regressed-sword-saints-theory-of-magic/",
-                        "Mommy, your dumplings know they are wrong -> /series/mommy-your-dumplings-know-they-are-wrong/",
-                        "Mr. CB -> /series/mr-cb/"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 655,
+                    "status": "WARN",
+                    "durationMs": 139,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "One-Night Marriage ~I Got Pregnant with the Elite Chief Superintendent's Baby~ -> /series/one-night-marriage-i-got-pregnant-with-the-elite-chief-superintendents-baby/",
-                        "Empress Will and Love -> /series/empress-will-and-love/",
-                        "My Older Brother Is a Mad Dog -> /series/my-older-brother-is-a-mad-dog/"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,64 +59,74 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 165,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "The Regressed Sword Saint’s Theory of Magic -> /series/the-regressed-sword-saints-theory-of-magic/"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1269,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 48 -> /chapter/64892d9c8ea-66017043a00/",
-                        "Chapter 47 -> /chapter/64892d9c8ea-65f8acdb091/",
-                        "Chapter 46 -> /chapter/64892d9c8ea-65f2622483b/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 128,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.meowing.org/uploads/660170ed860.avif",
-                        "https://cdn.meowing.org/uploads/660170f11d3.avif",
-                        "https://cdn.meowing.org/uploads/660170f50b3.avif"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 758,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:06.853553665Z",
+    "comparedTo": "2026-11-27T12:46:50.688880696Z",
     "changes": [
         {
             "source": "TimelessToons",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "WARN"
         },
         {
-            "source": ":src:en:timelesstoons",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "TimelessToons",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "TimelessToons",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "TimelessToons",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "TimelessToons",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "TimelessToons",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

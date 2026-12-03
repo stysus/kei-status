@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T14:13:28.387243711Z",
+    "generatedAt": "2026-12-03T02:47:25.952748005Z",
     "module": ":src:zh:rumanhuaunoriginal",
     "sourceRoot": "",
-    "extensionCommit": "0793b1b5",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 6075779468319464999,
             "name": "如漫画 (unoriginal)",
             "lang": "zh",
             "baseUrl": "https://m.rumanhua.org",
-            "status": "FAIL",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 449,
-                    "message": null,
-                    "notes": [],
+                    "status": "DOWN",
+                    "durationMs": 161,
+                    "message": "the site is unreachable (m.rumanhua.org: Name or service not known); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: m.rumanhua.org: Name or service not known"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 218,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "纯情丫头火辣辣 -> /news/507050",
-                        "鬼灭之刃 -> /news/535074",
-                        "憧憬成为魔法少女 -> /news/502035"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 3,
+                    "message": "the site is unreachable (m.rumanhua.org); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: m.rumanhua.org"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 211,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "天魔只想苟着 -> /news/615945",
-                        "致命偏宠 -> /news/560836",
-                        "觉醒了垃圾技能自动机能~咦、工会挖角的人们不再对我说「不需要」了 -> /news/510041"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 0,
+                    "message": "the site is unreachable (m.rumanhua.org); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: m.rumanhua.org"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,39 +61,76 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 978,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "纯情丫头火辣辣 -> /news/507050"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 229,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "第1话 -> /show/oXKl3hlDG5.html",
-                        "第2话 -> /show/e6ZQnUQK1K.html",
-                        "第3话 -> /show/no41rU8MXo.html"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "FAIL",
-                    "durationMs": 205,
-                    "message": "Input length must be multiple of 16 when decrypting with padded cipher",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-29T12:27:03.019642864Z",
-    "changes": [],
+    "comparedTo": "2026-11-30T14:13:28.387243711Z",
+    "changes": [
+        {
+            "source": "如漫画 (unoriginal)",
+            "lang": "zh",
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "如漫画 (unoriginal)",
+            "lang": "zh",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "如漫画 (unoriginal)",
+            "lang": "zh",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "如漫画 (unoriginal)",
+            "lang": "zh",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "如漫画 (unoriginal)",
+            "lang": "zh",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "如漫画 (unoriginal)",
+            "lang": "zh",
+            "scenario": "pages",
+            "from": "FAIL",
+            "to": "SKIP"
+        }
+    ],
     "throttledHosts": []
 }

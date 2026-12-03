@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-10T11:39:31.360436256Z",
+    "generatedAt": "2026-12-03T02:36:13.974191916Z",
     "module": ":src:en:yaoihub",
     "sourceRoot": "",
-    "extensionCommit": "3cf15bca",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 6718273076571980404,
             "name": "Yaoihub",
             "lang": "en",
             "baseUrl": "https://yaoihub.org",
-            "status": "PASS",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,34 +23,26 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 1219,
+                    "durationMs": 1949,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 1281,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 882,
+                    "message": "HTTP error 404",
                     "notes": [],
-                    "samples": [
-                        "Cherry Blossoms After Winter -> 84",
-                        "Passion -> 58",
-                        "Dog And Bird -> 52"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 1992,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 1968,
+                    "message": "HTTP error 404",
                     "notes": [],
-                    "samples": [
-                        "Sketch「Official」 -> 175",
-                        "A Well Known Love Affair -> 173",
-                        "Honey Bear -> 171"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,100 +55,75 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 3960,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Cherry Blossoms After Winter -> 84"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 4039,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 183 - Epilogue: Unofficial Translation -> chapter-183",
-                        "Chapter 182.02 - extra.2 - (Epilogue End) -> chapter-182-02",
-                        "Chapter 182.01 - extra.1 - (Epilogue) -> chapter-182-01"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 4266,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.tomatomanga.com/manga/manga_6af0df087b8b6/chapter-183/0000.jpg",
-                        "https://cdn.tomatomanga.com/manga/manga_6af0df087b8b6/chapter-183/0001.jpg",
-                        "https://cdn.tomatomanga.com/manga/manga_6af0df087b8b6/chapter-183/0002.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 8309,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-03T06:58:46.010382356Z",
+    "comparedTo": "2026-11-10T11:39:31.360436256Z",
     "changes": [
         {
             "source": "Yaoihub",
             "lang": "en",
-            "scenario": "connectivity",
-            "from": "WARN",
-            "to": "PASS"
-        },
-        {
-            "source": "Yaoihub",
-            "lang": "en",
             "scenario": "popular",
-            "from": "DOWN",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "FAIL"
         },
         {
             "source": "Yaoihub",
             "lang": "en",
             "scenario": "latest",
-            "from": "DOWN",
-            "to": "PASS"
-        },
-        {
-            "source": "Yaoihub",
-            "lang": "en",
-            "scenario": "search",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "FAIL"
         },
         {
             "source": "Yaoihub",
             "lang": "en",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Yaoihub",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "Yaoihub",
             "lang": "en",
             "scenario": "pages",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "Yaoihub",
             "lang": "en",
             "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

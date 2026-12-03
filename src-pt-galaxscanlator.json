@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:42:05.690126662Z",
+    "generatedAt": "2026-12-03T02:46:48.956678590Z",
     "module": ":src:pt:galaxscanlator",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 5553519415877811746,
             "name": "GALAX Scans",
             "lang": "pt-BR",
             "baseUrl": "https://galaxscanlator.blogspot.com",
-            "status": "WARN",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 250,
+                    "durationMs": 7361,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,7 +31,7 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 128,
+                    "durationMs": 6880,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -43,7 +43,7 @@
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 416,
+                    "durationMs": 423,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -55,7 +55,7 @@
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -65,7 +65,7 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 128,
+                    "durationMs": 229,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -74,51 +74,46 @@
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1436,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Savage Hero Chapter 34 -> /2026/10/savage-hero-34.html",
-                        "Savage Hero Chapter 33 -> /2026/10/savage-hero-33.html",
-                        "Savage Hero Chapter 32 -> /2026/10/savage-hero-32.html"
-                    ]
-                },
-                {
-                    "name": "pages",
-                    "status": "WARN",
-                    "durationMs": 494,
-                    "message": null,
+                    "status": "DOWN",
+                    "durationMs": 1637,
+                    "message": "the site's origin server is not responding (HTTP 500); the source is not at fault",
                     "notes": [
-                        "page list is empty"
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 500"
                     ],
                     "samples": []
                 },
                 {
-                    "name": "images",
-                    "status": "PASS",
+                    "name": "pages",
+                    "status": "SKIP",
                     "durationMs": 0,
-                    "message": null,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:33:36.414508868Z",
+    "comparedTo": "2026-11-29T12:42:05.690126662Z",
     "changes": [
         {
             "source": "GALAX Scans",
             "lang": "pt-BR",
-            "scenario": null,
-            "from": null,
-            "to": "WARN"
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
-            "source": ":src:pt:galaxscanlator",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "GALAX Scans",
+            "lang": "pt-BR",
+            "scenario": "pages",
+            "from": "WARN",
+            "to": "SKIP"
+        },
+        {
+            "source": "GALAX Scans",
+            "lang": "pt-BR",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

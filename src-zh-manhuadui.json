@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T21:34:57.440528156Z",
+    "generatedAt": "2026-12-03T02:44:50.909330682Z",
     "module": ":src:zh:manhuadui",
     "sourceRoot": "",
-    "extensionCommit": "c5803ad5",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 1637952806167036168,
@@ -23,34 +23,30 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 260,
+                    "durationMs": 19945,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 19479,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Fate x 月姬本子合集 -> /manhua/Fatexyuejibenziheji/",
-                        "枯萎之花上的眼泪 -> /manhua/kuweizhihuashangdeyanlei/",
-                        "一拳超人 -> /manhua/yiquanchaoren/"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 19358,
+                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 14283,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "全知读者视角 -> /manhua/quanzhiduzheshijiao/",
-                        "股间无双～被讨厌的勇者却被魔族所爱 -> /manhua/gujianwushuangbeitaoyandeyongzhequebeimozusuoai/",
-                        "这样子就可以 -> /manhua/zheyangzijiukeyi/"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 19818,
+                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,55 +59,68 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 14059,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Fate x 月姬本子合集 -> /manhua/Fatexyuejibenziheji/"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 17616,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "October 3rd Set Patreon HxD -> /manhua/Fatexyuejibenziheji/122911.html",
-                        "绝 -> /manhua/Fatexyuejibenziheji/122910.html",
-                        "October 2nd Set Patreon HxD -> /manhua/Fatexyuejibenziheji/122909.html"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "DOWN",
-                    "durationMs": 30001,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout"
-                    ],
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T13:06:48.582591186Z",
+    "comparedTo": "2026-12-01T21:34:57.440528156Z",
     "changes": [
         {
             "source": "优酷漫画",
             "lang": "zh",
-            "scenario": "pages",
+            "scenario": "popular",
             "from": "PASS",
             "to": "DOWN"
         },
         {
             "source": "优酷漫画",
             "lang": "zh",
-            "scenario": "images",
-            "from": "WARN",
-            "to": null
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "优酷漫画",
+            "lang": "zh",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "优酷漫画",
+            "lang": "zh",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "优酷漫画",
+            "lang": "zh",
+            "scenario": "pages",
+            "from": "DOWN",
+            "to": "SKIP"
         }
     ],
     "throttledHosts": []

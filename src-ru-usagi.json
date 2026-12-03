@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:45:22.808328754Z",
+    "generatedAt": "2026-12-03T02:43:41.530998240Z",
     "module": ":src:ru:usagi",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 5705163226489175947,
             "name": "Usagi",
             "lang": "ru",
             "baseUrl": "https://web.usagi.one",
-            "status": "BLOCKED",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 1007,
+                    "status": "WARN",
+                    "durationMs": 563,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 503"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 1177,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Поднятие уровня в одиночку -> /podniatie_urovnia_v_odinochku__A3b2ec",
-                        "Клинок, рассекающий демонов -> /blade_of_demon_destruction",
-                        "Сказания о демонах и богах -> /tales_of_demons_and_gods"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 170,
+                    "message": "the site's origin server is not responding (HTTP 503); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 503"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 424,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Система четырехугольника -> /anomalous_system_quadrangle",
-                        "Удел Ненависти -> /urami_koi__koi__urami_koi",
-                        "Я начал играть за призывательницу в VRMMO -> /i_started_as_summoner_in_vrmmo"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 678,
+                    "message": "the site's origin server is not responding (HTTP 503); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 503"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,74 +61,68 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 996,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Поднятие уровня в одиночку -> /podniatie_urovnia_v_odinochku__A3b2ec",
-                        "Поднятие уровня в одиночку: Рагнарёк -> /the_solo_leveling__ragnarok",
-                        "Поднятие уровня в одиночку: Истоки Охотника -> /solo_leveling__hunter_origin"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "BLOCKED",
-                    "durationMs": 419,
-                    "message": "the source requires login or credentials the sweep cannot provide; the source is not broken",
-                    "notes": [
-                        "java.lang.Exception: Для просмотра контента необходима авторизация через WebView🌍 или включите автоматическую авторизацию в настройках расширения"
-                    ],
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no chapters available",
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:48:47.660037228Z",
+    "comparedTo": "2026-11-29T12:45:22.808328754Z",
     "changes": [
         {
             "source": "Usagi",
             "lang": "ru",
             "scenario": "connectivity",
-            "from": "DOWN",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "WARN"
         },
         {
             "source": "Usagi",
             "lang": "ru",
             "scenario": "popular",
-            "from": "DOWN",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
             "source": "Usagi",
             "lang": "ru",
             "scenario": "latest",
-            "from": "DOWN",
-            "to": "PASS"
-        },
-        {
-            "source": "Usagi",
-            "lang": "ru",
-            "scenario": "search",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
             "source": "Usagi",
             "lang": "ru",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "BLOCKED"
+            "from": "BLOCKED",
+            "to": "SKIP"
+        },
+        {
+            "source": "Usagi",
+            "lang": "ru",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
         }
     ],
     "throttledHosts": []

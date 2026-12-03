@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T12:45:41.046022321Z",
+    "generatedAt": "2026-12-03T02:39:52.136936861Z",
     "module": ":src:en:readchainsawmanmangaonline",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 6207801235158968822,
             "name": "Read Chainsaw Man Manga Online",
             "lang": "en",
             "baseUrl": "https://ww6.readchainsawman.com",
-            "status": "WARN",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 371,
+                    "durationMs": 1269,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -86,53 +86,46 @@
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 569,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Chainsaw Man Chapter 232 - Thank You, Chainsaw Man -> https://ww6.readchainsawman.com/chapter/chainsaw-man-chapter-232/",
-                        "Chainsaw Man Chapter 231 - Goodbye, Pochita -> https://ww6.readchainsawman.com/chapter/chainsaw-man-chapter-231/",
-                        "Chainsaw Man Chapter 230 - Sex and Selection -> https://ww6.readchainsawman.com/chapter/chainsaw-man-chapter-230/"
-                    ]
+                    "status": "FAIL",
+                    "durationMs": 551,
+                    "message": "NullPointerException at MangaCatalog.mangaDetailsParse(MangaCatalog.kt:77)",
+                    "notes": [
+                        "java.lang.NullPointerException: <no message>"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 225,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.readchainsawman.com/file/mangap/723/10232000/019d2440-f7e7-7ee5-a6e4-f59e9bd75d70/1.jpeg",
-                        "https://cdn.readchainsawman.com/file/mangap/723/10232000/019d2440-f7e7-7ee5-a6e4-f59e9bd75d70/2.jpeg",
-                        "https://cdn.readchainsawman.com/file/mangap/723/10232000/019d2440-f7e7-7ee5-a6e4-f59e9bd75d70/3.jpeg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 48,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:06.846617673Z",
+    "comparedTo": "2026-11-27T12:45:41.046022321Z",
     "changes": [
         {
             "source": "Read Chainsaw Man Manga Online",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "WARN"
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "FAIL"
         },
         {
-            "source": ":src:en:readchainsawmanmangaonline",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Read Chainsaw Man Manga Online",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Read Chainsaw Man Manga Online",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

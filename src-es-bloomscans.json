@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T21:27:00.457682469Z",
+    "generatedAt": "2026-12-03T02:39:35.835546852Z",
     "module": ":src:es:bloomscans",
     "sourceRoot": "",
-    "extensionCommit": "c5803ad5",
+    "extensionCommit": "3d10cf18",
     "sources": [
         {
             "sourceId": 2598725055968738551,
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "WARN",
-                    "durationMs": 534,
+                    "durationMs": 166,
                     "message": null,
                     "notes": [
                         "home page returned HTTP 403"
@@ -32,32 +32,24 @@
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 362,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 66,
+                    "message": "HTTP error 404",
                     "notes": [],
-                    "samples": [
-                        "Jardín de Mayo (Novela) -> /series/jardin-de-mayo/",
-                        "Campos Marchitos (Novela) -> /series/campos-marchitos/",
-                        "Juventud en caos y amor -> /series/juventud-en-caos-y-amor/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 160,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 14,
+                    "message": "HTTP error 404",
                     "notes": [],
-                    "samples": [
-                        "Renacida para Gobernar -> /series/renacida-para-gobernar/",
-                        "Mi esposo debía desaparecer, pero resulto imposible -> /series/mi-esposo-debia-desaparecer-pero-resulto-imposible/",
-                        "Matrimonio por venganza -> /series/matrimonio-por-venganza/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -65,18 +57,18 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "FAIL",
-                    "durationMs": 121,
-                    "message": "HTTP error 404",
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "FAIL",
-                    "durationMs": 255,
-                    "message": "HTTP error 404",
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 },
@@ -84,33 +76,40 @@
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no chapters available",
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-29T12:21:10.060105072Z",
+    "comparedTo": "2026-12-01T21:27:00.457682469Z",
     "changes": [
         {
             "source": "Bloom Scans",
             "lang": "es",
-            "scenario": "connectivity",
-            "from": "PASS",
-            "to": "WARN"
-        },
-        {
-            "source": "Bloom Scans",
-            "lang": "es",
-            "scenario": "chapters",
+            "scenario": "popular",
             "from": "PASS",
             "to": "FAIL"
         },
         {
             "source": "Bloom Scans",
             "lang": "es",
-            "scenario": "pages",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "Bloom Scans",
+            "lang": "es",
+            "scenario": "chapters",
+            "from": "FAIL",
+            "to": "SKIP"
+        },
+        {
+            "source": "Bloom Scans",
+            "lang": "es",
+            "scenario": "search",
             "from": "FAIL",
             "to": "SKIP"
         }
