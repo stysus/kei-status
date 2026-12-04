@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-03T02:42:10.413292778Z",
+    "generatedAt": "2026-12-04T04:40:02.771344534Z",
     "module": ":src:ja:rawotaku",
     "sourceRoot": "",
-    "extensionCommit": "3d10cf18",
+    "extensionCommit": "df27a074",
     "sources": [
         {
             "sourceId": 7370546749583817262,
             "name": "Raw Otaku",
             "lang": "ja",
             "baseUrl": "https://rawotaku.com",
-            "status": "FAIL",
+            "status": "PASS",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,31 +23,39 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 306,
+                    "durationMs": 479,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "FAIL",
-                    "durationMs": 249,
-                    "message": "HTTP error 404",
+                    "status": "PASS",
+                    "durationMs": 1232,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "カラダにイイ男 -> /read/カラダにイイ男-raw/",
+                        "オナホ教室-新学期 -> /read/オナホ教室-新学期-raw/",
+                        "ワンピース -> /read/ワンピース-raw/"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "FAIL",
-                    "durationMs": 720,
-                    "message": "HTTP error 404",
+                    "status": "PASS",
+                    "durationMs": 221,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "鞭打ち少年 -> /read/鞭打ち少年-raw/",
+                        "50年後の老人ホーム -> /read/50年後の老人ホーム-raw/",
+                        "暴かれて、あい描く -> /read/暴かれて、あい描く-raw/"
+                    ]
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -55,54 +63,93 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 572,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "カラダにイイ男 -> /read/カラダにイイ男-raw/"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 606,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "第75話: カラダにイイ男 (Raw – Free) 【第75話】 -> /read/カラダにイイ男/ja/chapter-75-raw/#947097",
+                        "第74話: カラダにイイ男 (Raw – Free) 【第74話】 -> /read/カラダにイイ男/ja/chapter-74-raw/#947096",
+                        "第73話: カラダにイイ男 (Raw – Free) 【第73話】 -> /read/カラダにイイ男/ja/chapter-73-raw/#947095"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 572,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://sv1.freeimgmg.online/files/3954/112137/1.webp",
+                        "https://sv1.freeimgmg.online/files/3954/112137/2.webp",
+                        "https://sv1.freeimgmg.online/files/3954/112137/3.webp"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 1457,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-01T21:28:37.991579305Z",
+    "comparedTo": "2026-12-03T02:42:10.413292778Z",
     "changes": [
         {
             "source": "Raw Otaku",
             "lang": "ja",
-            "scenario": "connectivity",
-            "from": "DOWN",
+            "scenario": "popular",
+            "from": "FAIL",
             "to": "PASS"
         },
         {
             "source": "Raw Otaku",
             "lang": "ja",
-            "scenario": "popular",
-            "from": "DOWN",
-            "to": "FAIL"
+            "scenario": "latest",
+            "from": "FAIL",
+            "to": "PASS"
         },
         {
             "source": "Raw Otaku",
             "lang": "ja",
-            "scenario": "latest",
-            "from": "DOWN",
-            "to": "FAIL"
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Raw Otaku",
+            "lang": "ja",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Raw Otaku",
+            "lang": "ja",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Raw Otaku",
+            "lang": "ja",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

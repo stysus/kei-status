@@ -1,42 +1,123 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-03T02:29:40.782875881Z",
+    "generatedAt": "2026-12-04T04:52:52.727006840Z",
     "module": ":src:zh:jiuermanhua",
     "sourceRoot": "",
-    "extensionCommit": "3d10cf18",
+    "extensionCommit": "df27a074",
     "sources": [
         {
-            "sourceId": 0,
-            "name": ":src:zh:jiuermanhua",
-            "lang": "",
-            "baseUrl": "",
-            "status": "FAIL",
+            "sourceId": 1520913911854846698,
+            "name": "92漫画",
+            "lang": "zh",
+            "baseUrl": "http://www.92mh.com",
+            "status": "DOWN",
             "scenarios": [
                 {
-                    "name": "load",
-                    "status": "FAIL",
+                    "name": "metadata",
+                    "status": "WARN",
                     "durationMs": 0,
-                    "message": "Missing extensions-source/src/zh/jiuermanhua/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:zh:jiuermanhua :src:zh:jiuermanhua:dumpHarnessClasspath",
+                    "message": null,
+                    "notes": [
+                        "baseUrl is not https: http://www.92mh.com"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "connectivity",
+                    "status": "DOWN",
+                    "durationMs": 30050,
+                    "message": "the site is unreachable (Socket closed); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout",
+                        "java.net.SocketException: Socket closed"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "popular",
+                    "status": "PASS",
+                    "durationMs": 39,
+                    "message": null,
                     "notes": [],
+                    "samples": [
+                        "暴夜 -> /manhua/1212/",
+                        "魔咒 -> /manhua/653/",
+                        "魔法禁书目录 -> /manhua/370/"
+                    ]
+                },
+                {
+                    "name": "latest",
+                    "status": "PASS",
+                    "durationMs": 40,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "优等生跑来买成人玩具了 -> /manhua/7701/",
+                        "灰宫学姐可怕但又很可爱 -> /manhua/7114/",
+                        "战姬求生记-背负异世界命运的不正经异性交流 -> /manhua/6708/"
+                    ]
+                },
+                {
+                    "name": "filters",
+                    "status": "PASS",
+                    "durationMs": 1,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "3 filters"
+                    ]
+                },
+                {
+                    "name": "search",
+                    "status": "DOWN",
+                    "durationMs": 30929,
+                    "message": "the site is unreachable (Socket closed); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout",
+                        "java.net.SocketException: Socket closed"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 137,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "外传2 -> /manhua/1212/305421.html",
+                        "外传1 -> /manhua/1212/305420.html",
+                        "第96话完 -> /manhua/1212/305419.html"
+                    ]
+                },
+                {
+                    "name": "pages",
+                    "status": "DOWN",
+                    "durationMs": 30001,
+                    "message": "the site is unreachable (Socket closed); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout",
+                        "java.net.SocketException: Socket closed"
+                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-01T21:35:46.070446115Z",
+    "comparedTo": "2026-12-03T02:29:40.782875881Z",
     "changes": [
-        {
-            "source": ":src:zh:jiuermanhua",
-            "lang": "",
-            "scenario": null,
-            "from": null,
-            "to": "FAIL"
-        },
         {
             "source": "92漫画",
             "lang": "zh",
             "scenario": null,
-            "from": "BLOCKED",
+            "from": null,
+            "to": "DOWN"
+        },
+        {
+            "source": ":src:zh:jiuermanhua",
+            "lang": "",
+            "scenario": null,
+            "from": "FAIL",
             "to": null
         }
     ],

@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T14:09:34.211190065Z",
+    "generatedAt": "2026-12-04T04:45:39.118954180Z",
     "module": ":src:zh:budingmanhua",
     "sourceRoot": "",
-    "extensionCommit": "0793b1b5",
+    "extensionCommit": "df27a074",
     "sources": [
         {
             "sourceId": 9008068601279275187,
             "name": "布丁漫画",
             "lang": "zh",
             "baseUrl": "https://hxy4.com",
-            "status": "PASS",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 1228,
+                    "durationMs": 4136,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,13 +31,13 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 495,
+                    "durationMs": 482,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "（C107）临晓汀渚 -> /manhua/127111",
-                        "幸福国宅 -> /manhua/124365",
-                        "逆转再见命运之轮 -> /manhua/124346"
+                        "雪姑娘 -> /manhua/103186",
+                        "远野物语 -> /manhua/121237",
+                        "幼儿园魔王 -> /manhua/125930"
                     ]
                 },
                 {
@@ -61,56 +61,69 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 415,
+                    "durationMs": 426,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "（C107）临晓汀渚 -> /manhua/127111"
+                        "雪姑娘 -> /manhua/103186"
                     ]
                 },
                 {
                     "name": "chapters",
                     "status": "PASS",
-                    "durationMs": 528,
+                    "durationMs": 476,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "屠龙英雄们似乎被下了诅咒 2 -> /chapter/1695974",
-                        "屠龙英雄们似乎被下了诅咒 1 -> /chapter/1695973",
-                        "路德加似乎为了复仇而成为了海贼 3 -> /chapter/1695972"
+                        "第1话 -> /chapter/318417",
+                        "第4话 -> /chapter/1697102",
+                        "第3话 -> /chapter/1697101"
                     ]
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 296,
+                    "status": "WARN",
+                    "durationMs": 1228,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "duplicate page urls: [https://res.xiaoqinre.com/images/comic/853/1704347/16377349183jN79L4vMxkR-i_J.jpg, https://res.xiaoqinre.com/images/comic/853/1704347/1637734918sw8SDVsqYOJyn-u2.jpg, https://res.xiaoqinre.com/images/comic/853/1704347/1637734920SDP6g_FhGcV_Yzk7.jpg]"
+                    ],
                     "samples": [
-                        "https://img.ddmhjpg.top/xinhmg/neirong/30036/1881549/0.jpg",
-                        "https://img.ddmhjpg.top/xinhmg/neirong/30036/1881549/1.jpg",
-                        "https://img.ddmhjpg.top/xinhmg/neirong/30036/1881549/2.jpg"
+                        "https://res.xiaoqinre.com/images/comic/853/1704347/1637734941aPDILzTNN6mgR9MX.jpg",
+                        "https://res.xiaoqinre.com/images/comic/853/1704347/1637734940kNvRJBRGMq1kTWdO.jpg",
+                        "https://res.xiaoqinre.com/images/comic/853/1704347/1637734939bCTeAAZccHqYm0m4.jpg"
                     ]
                 },
                 {
                     "name": "images",
-                    "status": "PASS",
-                    "durationMs": 581,
+                    "status": "WARN",
+                    "durationMs": 830,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "page[0] image request failed: UnknownHostException: res.xiaoqinre.com",
+                        "page[1] image request failed: UnknownHostException: res.xiaoqinre.com: Name or service not known",
+                        "page[2] image request failed: UnknownHostException: res.xiaoqinre.com"
+                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-29T12:25:36.503750837Z",
+    "comparedTo": "2026-11-30T14:09:34.211190065Z",
     "changes": [
         {
             "source": "布丁漫画",
             "lang": "zh",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "布丁漫画",
+            "lang": "zh",
             "scenario": "images",
-            "from": "WARN",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "WARN"
         }
     ],
     "throttledHosts": []

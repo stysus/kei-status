@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-24T14:11:47.075575017Z",
+    "generatedAt": "2026-12-04T04:36:02.612060592Z",
     "module": ":src:de:mangatube",
     "sourceRoot": "",
-    "extensionCommit": "14e22396",
+    "extensionCommit": "df27a074",
     "sources": [
         {
             "sourceId": 6851437974515624757,
             "name": "Manga Tube",
             "lang": "de",
             "baseUrl": "https://manga-tube.me",
-            "status": "PASS",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 2465,
-                    "message": null,
-                    "notes": [],
+                    "status": "FAIL",
+                    "durationMs": 614,
+                    "message": "Fields [arg1, arg2, arg3] are required for type with serial name 'eu.kanade.tachiyomi.extension.de.mangatube.Challenge', but they were missing",
+                    "notes": [
+                        "kotlinx.serialization.MissingFieldException: Fields [arg1, arg2, arg3] are required for type with serial name 'eu.kanade.tachiyomi.extension.de.mangatube.Challenge', but they were missing at path: $"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 554,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "One Piece -> /series/one_piece",
-                        "All-Master Necromancer -> /series/all_master_necromancer",
-                        "Tales of Demons and Gods -> /series/tales_of_demons_and_gods"
-                    ]
+                    "status": "FAIL",
+                    "durationMs": 217,
+                    "message": "Fields [arg1, arg2, arg3] are required for type with serial name 'eu.kanade.tachiyomi.extension.de.mangatube.Challenge', but they were missing",
+                    "notes": [
+                        "kotlinx.serialization.MissingFieldException: Fields [arg1, arg2, arg3] are required for type with serial name 'eu.kanade.tachiyomi.extension.de.mangatube.Challenge', but they were missing at path: $"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 577,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Flying Witch -> /series/flying_witch",
-                        "One Piece -> /series/one_piece",
-                        "All-Master Necromancer -> /series/all_master_necromancer"
-                    ]
+                    "status": "FAIL",
+                    "durationMs": 93,
+                    "message": "Fields [arg1, arg2, arg3] are required for type with serial name 'eu.kanade.tachiyomi.extension.de.mangatube.Challenge', but they were missing",
+                    "notes": [
+                        "kotlinx.serialization.MissingFieldException: Fields [arg1, arg2, arg3] are required for type with serial name 'eu.kanade.tachiyomi.extension.de.mangatube.Challenge', but they were missing at path: $"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,66 +61,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 546,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "One Piece Theorien -> /series/one_piece_theorien",
-                        "One Piece: Return to the Reverie -> /series/one_piece_return_to_the_reverie",
-                        "One Piece: Strong World -> /series/one_piece_strong_world"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1261,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Ch. 1199 - Von Generation zu Generation weitergegeben -> /api/manga/one_piece/chapter/19872",
-                        "Ch. 1198 - Die Insel der Monster -> /api/manga/one_piece/chapter/19868",
-                        "Ch. 1197 - Liebe ist Verteidigung -> /api/manga/one_piece/chapter/19861"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 570,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://a.mtcdn.org/m/4-one_piece/42ca6d80-c5a6-4156-9db9-c431d4ea058d/processed/001_kKyYAV.png",
-                        "https://a.mtcdn.org/m/4-one_piece/42ca6d80-c5a6-4156-9db9-c431d4ea058d/processed/002_KVQnMI.png",
-                        "https://a.mtcdn.org/m/4-one_piece/42ca6d80-c5a6-4156-9db9-c431d4ea058d/processed/003_iAQqZe.png"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 2335,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-23T12:58:18.454772308Z",
+    "comparedTo": "2026-11-24T14:11:47.075575017Z",
     "changes": [
         {
             "source": "Manga Tube",
             "lang": "de",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "FAIL"
         },
         {
-            "source": ":src:de:mangatube",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Manga Tube",
+            "lang": "de",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "Manga Tube",
+            "lang": "de",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "Manga Tube",
+            "lang": "de",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Manga Tube",
+            "lang": "de",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Manga Tube",
+            "lang": "de",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Manga Tube",
+            "lang": "de",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

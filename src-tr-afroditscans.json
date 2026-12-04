@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T13:02:15.814534519Z",
+    "generatedAt": "2026-12-04T04:43:25.075005875Z",
     "module": ":src:tr:afroditscans",
     "sourceRoot": "",
-    "extensionCommit": "c09b1744",
+    "extensionCommit": "df27a074",
     "sources": [
         {
             "sourceId": 4839000923958753250,
             "name": "Afrodit Scans",
             "lang": "tr",
             "baseUrl": "https://afroditscans.com",
-            "status": "BLOCKED",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,33 +22,35 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "BLOCKED",
-                    "durationMs": 138,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from afroditscans.com (HTTP 403)"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 1010,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "BLOCKED",
-                    "durationMs": 60,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from afroditscans.com (HTTP 403)"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 1992,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Çocuğum İçin Dayanmalıyım! -> /manga/cocugum-icin-dayanmaliyim",
+                        "Ben Şeytanın Biricik Kızıyım! -> /manga/ben-seytanin-biricik-kiziyim",
+                        "Hay Aksi! Kötü Adamın Gelini Oldum! -> /manga/hay-aksi-kotu-adamin-gelini-oldum"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "BLOCKED",
-                    "durationMs": 21,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from afroditscans.com (HTTP 403)"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 2446,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Evlenmeden Olmaz! -> /manga/evlenmeden-olmaz",
+                        "11336 -> /manga/11336",
+                        "Kont'un Gizli Hizmetçisi -> /manga/kont-un-gizli-hizmetcisi"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -61,47 +63,104 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 364,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Çocuğum İçin Dayanmalıyım! -> /manga/cocugum-icin-dayanmaliyim"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 419,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Bölüm 80 -> /manga/cocugum-icin-dayanmaliyim/80-bolum-oku",
+                        "Bölüm 79 -> /manga/cocugum-icin-dayanmaliyim/79-bolum-oku",
+                        "Bölüm 78 -> /manga/cocugum-icin-dayanmaliyim/78-bolum-oku"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 432,
+                    "message": null,
                     "notes": [],
+                    "samples": [
+                        "https://cdn-a.efsaneler2.can.re/_manga/481/80/1.1.avif",
+                        "https://cdn-a.efsaneler2.can.re/_manga/481/80/1.2.avif",
+                        "https://cdn-a.efsaneler2.can.re/_manga/481/80/1.3.avif"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "WARN",
+                    "durationMs": 241,
+                    "message": null,
+                    "notes": [
+                        "page[0] image request failed: UnknownHostException: cdn-a.efsaneler2.can.re",
+                        "page[1] image request failed: UnknownHostException: cdn-a.efsaneler2.can.re: Name or service not known",
+                        "page[2] image request failed: UnknownHostException: cdn-a.efsaneler2.can.re"
+                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:13.638787187Z",
+    "comparedTo": "2026-11-27T13:02:15.814534519Z",
     "changes": [
         {
             "source": "Afrodit Scans",
             "lang": "tr",
-            "scenario": null,
-            "from": null,
-            "to": "BLOCKED"
+            "scenario": "connectivity",
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
-            "source": ":src:tr:afroditscans",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "Afrodit Scans",
+            "lang": "tr",
+            "scenario": "popular",
+            "from": "BLOCKED",
+            "to": "PASS"
+        },
+        {
+            "source": "Afrodit Scans",
+            "lang": "tr",
+            "scenario": "latest",
+            "from": "BLOCKED",
+            "to": "PASS"
+        },
+        {
+            "source": "Afrodit Scans",
+            "lang": "tr",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Afrodit Scans",
+            "lang": "tr",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Afrodit Scans",
+            "lang": "tr",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Afrodit Scans",
+            "lang": "tr",
+            "scenario": "images",
+            "from": null,
+            "to": "WARN"
         }
     ],
     "throttledHosts": []

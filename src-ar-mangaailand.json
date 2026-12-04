@@ -1,44 +1,104 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-03T02:29:41.032019575Z",
+    "generatedAt": "2026-12-04T04:34:39.876154072Z",
     "module": ":src:ar:mangaailand",
     "sourceRoot": "",
-    "extensionCommit": "3d10cf18",
+    "extensionCommit": "df27a074",
     "sources": [
         {
-            "sourceId": 0,
-            "name": ":src:ar:mangaailand",
-            "lang": "",
-            "baseUrl": "",
-            "status": "FAIL",
+            "sourceId": 7109397520501699498,
+            "name": "Manga Ai Land",
+            "lang": "ar",
+            "baseUrl": "https://manga-ai-land.blogspot.com",
+            "status": "THROTTLED",
             "scenarios": [
                 {
-                    "name": "load",
-                    "status": "FAIL",
+                    "name": "metadata",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "Missing extensions-source/src/ar/mangaailand/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:ar:mangaailand :src:ar:mangaailand:dumpHarnessClasspath",
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "connectivity",
+                    "status": "PASS",
+                    "durationMs": 7355,
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "popular",
+                    "status": "THROTTLED",
+                    "durationMs": 7530,
+                    "message": "the site is rate-limiting this sweep (HTTP 429); the source was not checked",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 429"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "latest",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "manga-ai-land.blogspot.com answered HTTP 429 earlier in this run",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "filters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "manga-ai-land.blogspot.com answered HTTP 429 earlier in this run",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "pages",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-01T21:25:52.108336407Z",
+    "comparedTo": "2026-12-03T02:29:41.032019575Z",
     "changes": [
-        {
-            "source": ":src:ar:mangaailand",
-            "lang": "",
-            "scenario": null,
-            "from": null,
-            "to": "FAIL"
-        },
         {
             "source": "Manga Ai Land",
             "lang": "ar",
             "scenario": null,
-            "from": "PASS",
+            "from": null,
+            "to": "THROTTLED"
+        },
+        {
+            "source": ":src:ar:mangaailand",
+            "lang": "",
+            "scenario": null,
+            "from": "FAIL",
             "to": null
         }
     ],
-    "throttledHosts": []
+    "throttledHosts": [
+        "manga-ai-land.blogspot.com"
+    ]
 }

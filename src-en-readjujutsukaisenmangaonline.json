@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-24T14:16:39.883884994Z",
+    "generatedAt": "2026-12-04T04:35:51.571113184Z",
     "module": ":src:en:readjujutsukaisenmangaonline",
     "sourceRoot": "",
-    "extensionCommit": "14e22396",
+    "extensionCommit": "df27a074",
     "sources": [
         {
             "sourceId": 808850989053853006,
             "name": "Read Jujutsu Kaisen Manga Online",
             "lang": "en",
             "baseUrl": "https://ww6.readjujutsukaisen.com",
-            "status": "WARN",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 804,
+                    "durationMs": 1043,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -84,53 +84,46 @@
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 514,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Jujutsu Kaisen Chapter 272.5 - EPILOGUE - OZAWA YUKO -> https://ww6.readjujutsukaisen.com/chapter/jujutsu-kaisen-chapter-272.5/",
-                        "Jujutsu Kaisen Chapter 272 - JUJUTSU KAISEN END -> https://ww6.readjujutsukaisen.com/chapter/jujutsu-kaisen-chapter-272/",
-                        "Jujutsu Kaisen Chapter 271 - Final Chapter: From Here on Out -> https://ww6.readjujutsukaisen.com/chapter/jujutsu-kaisen-chapter-271/"
-                    ]
+                    "status": "FAIL",
+                    "durationMs": 594,
+                    "message": "NullPointerException at MangaCatalog.mangaDetailsParse(MangaCatalog.kt:77)",
+                    "notes": [
+                        "java.lang.NullPointerException: <no message>"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 289,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.readjujutsukaisen.com/file/mangap/2085/10271500/0197848f-614d-7deb-9012-fc1f1554165b/1.jpeg",
-                        "https://cdn.readjujutsukaisen.com/file/mangap/2085/10271500/0197848f-614d-7deb-9012-fc1f1554165b/2.jpeg",
-                        "https://cdn.readjujutsukaisen.com/file/mangap/2085/10271500/0197848f-614d-7deb-9012-fc1f1554165b/3.jpeg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 427,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-23T12:58:18.481785215Z",
+    "comparedTo": "2026-11-24T14:16:39.883884994Z",
     "changes": [
         {
             "source": "Read Jujutsu Kaisen Manga Online",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "WARN"
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "FAIL"
         },
         {
-            "source": ":src:en:readjujutsukaisenmangaonline",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Read Jujutsu Kaisen Manga Online",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Read Jujutsu Kaisen Manga Online",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

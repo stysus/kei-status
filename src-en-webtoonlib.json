@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-03T02:40:52.982004571Z",
+    "generatedAt": "2026-12-04T04:35:10.166193371Z",
     "module": ":src:en:webtoonlib",
     "sourceRoot": "",
-    "extensionCommit": "3d10cf18",
+    "extensionCommit": "df27a074",
     "sources": [
         {
             "sourceId": 2442596821296482388,
             "name": "WebtoonLib",
             "lang": "en",
             "baseUrl": "https://webtoonlib.to",
-            "status": "FAIL",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,40 +22,38 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 101,
-                    "message": null,
-                    "notes": [],
+                    "status": "BLOCKED",
+                    "durationMs": 108,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from webtoonlib.to (HTTP 403)"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 371,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Minmotion Syndrome -> minmotion-syndrome-wtck5iks",
-                        "The Dangerous Convenience Store -> the-dangerous-convenience-store-35e812",
-                        "Surge Towards You -> surge-towards-you-085b9b"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 67,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from api.webtoonlib.to (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 194,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Is It Okay to Be Delicious? Even Childhood Friends? -> is-it-okay-to-be-delicious-even-childhood-friends-w9g4omcd",
-                        "Office Perfectionism -> office-perfectionism-ll7hb146",
-                        "The Villains' Beloved Villainess -> the-villains-beloved-villainess-iv6vbmpn"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 18,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from api.webtoonlib.to (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 4,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,81 +61,75 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 1607,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Minmotion Syndrome -> minmotion-syndrome-wtck5iks"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1111,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 94 -> minmotion-syndrome-wtck5iks/94-4a7erp",
-                        "Chapter 93 -> minmotion-syndrome-wtck5iks/93-9ffwha",
-                        "Chapter 92 -> minmotion-syndrome-wtck5iks/92-mzpjje"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "FAIL",
-                    "durationMs": 45000,
-                    "message": "timed out after 45s",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:39:41.346681334Z",
+    "comparedTo": "2026-12-03T02:40:52.982004571Z",
     "changes": [
         {
             "source": "WebtoonLib",
             "lang": "en",
             "scenario": "connectivity",
-            "from": "BLOCKED",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
             "source": "WebtoonLib",
             "lang": "en",
             "scenario": "popular",
-            "from": "BLOCKED",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
             "source": "WebtoonLib",
             "lang": "en",
             "scenario": "latest",
-            "from": "BLOCKED",
-            "to": "PASS"
-        },
-        {
-            "source": "WebtoonLib",
-            "lang": "en",
-            "scenario": "search",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
             "source": "WebtoonLib",
             "lang": "en",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "WebtoonLib",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "WebtoonLib",
             "lang": "en",
             "scenario": "pages",
-            "from": "SKIP",
-            "to": "FAIL"
+            "from": "FAIL",
+            "to": "SKIP"
         }
     ],
     "throttledHosts": []

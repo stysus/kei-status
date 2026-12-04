@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-03T02:35:03.239094048Z",
+    "generatedAt": "2026-12-04T04:32:19.780710562Z",
     "module": ":src:all:pornsticky",
     "sourceRoot": "",
-    "extensionCommit": "3d10cf18",
+    "extensionCommit": "df27a074",
     "sources": [
         {
             "sourceId": 5052420760211841842,
             "name": "PornSticky",
             "lang": "all",
             "baseUrl": "https://pornsticky.com",
-            "status": "WARN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,23 +22,23 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 768,
+                    "status": "WARN",
+                    "durationMs": 555,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 403"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 147,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Teen girl with a full bush sucks the jizz from her guy's penis after fucking -> /pics/teen-girl-with-a-full-bush-sucks-the-jizz-from-her-guys-penis-after-fucking-67883234/",
-                        "Young blonde Katrina gets totally naked in a sauna before toying her pussy -> /pics/young-blonde-katrina-gets-totally-naked-in-a-sauna-before-toying-her-pussy-21499245/",
-                        "Pinup model Dee Dee Lynn makes her hardcore porn premiere with Ryan Madison -> /pics/pinup-model-dee-dee-lynn-makes-her-hardcore-porn-premiere-with-ryan-madison-99037996/"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 231,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
@@ -59,93 +59,75 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "WARN",
-                    "durationMs": 500,
-                    "message": null,
-                    "notes": [
-                        "returned an empty list",
-                        "query \"Teen girl with a full bush sucks the jizz from her guy's penis after fucking\" matched no results in the first page",
-                        "a retry without punctuation (\"Teen girl with a full bush sucks the jizz from her guy s penis after fucking\") also matched nothing"
-                    ],
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 133,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Gallery -> /pics/teen-girl-with-a-full-bush-sucks-the-jizz-from-her-guys-penis-after-fucking-67883234/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 117,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdni.pornsticky.com/1280/1/226/67883234/67883234_001_f26c.jpg",
-                        "https://cdni.pornsticky.com/1280/1/226/67883234/67883234_002_4fc6.jpg",
-                        "https://cdni.pornsticky.com/1280/1/226/67883234/67883234_003_e253.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 456,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-29T12:16:25.096097113Z",
+    "comparedTo": "2026-12-03T02:35:03.239094048Z",
     "changes": [
         {
             "source": "PornSticky",
             "lang": "all",
             "scenario": "connectivity",
-            "from": "WARN",
-            "to": "PASS"
-        },
-        {
-            "source": "PornSticky",
-            "lang": "all",
-            "scenario": "popular",
-            "from": "BLOCKED",
-            "to": "PASS"
-        },
-        {
-            "source": "PornSticky",
-            "lang": "all",
-            "scenario": "search",
-            "from": "SKIP",
+            "from": "PASS",
             "to": "WARN"
         },
         {
             "source": "PornSticky",
             "lang": "all",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "PornSticky",
+            "lang": "all",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "PornSticky",
+            "lang": "all",
+            "scenario": "search",
+            "from": "WARN",
+            "to": "SKIP"
         },
         {
             "source": "PornSticky",
             "lang": "all",
             "scenario": "pages",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "PornSticky",
             "lang": "all",
             "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

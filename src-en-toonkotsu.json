@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:21:00.662343014Z",
+    "generatedAt": "2026-12-04T04:34:01.548020524Z",
     "module": ":src:en:toonkotsu",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "df27a074",
     "sources": [
         {
             "sourceId": 3504033188132514684,
             "name": "Toonkotsu",
             "lang": "en",
             "baseUrl": "https://toonkotsu.com",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 297,
+                    "status": "WARN",
+                    "durationMs": 725,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 503"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 434,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Chainsaw Man -> /title/ldk62",
-                        "Solo Leveling -> /title/j3m80",
-                        "Jujutsu Kaisen -> /title/bibd7"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 132,
+                    "message": "the site's origin server is not responding (HTTP 503); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 503"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 498,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Legend of Star General -> /title/f3cj2",
-                        "Koshaku no Tsukibito Ossan, Yonaoshi Tabi de Harem to Naru -> /title/qc1gf",
-                        "Not Your Monster-In-Law -> /title/maqwc"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 130,
+                    "message": "the site's origin server is not responding (HTTP 503); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 503"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,60 +61,82 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 316,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chainsaw Man -> /title/ldk62",
-                        "Chainsaw Man - Coffee with Makima-san (Doujinshi) -> /title/r97ty",
-                        "Chainsaw Man - The Hayakawa Family (Doujinshi) -> /title/ae38f"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 575,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 232 -> /title/ldk62/1897633",
-                        "Chapter 232 -> /title/ldk62/3795825",
-                        "Chapter 232 -> /title/ldk62/4264144"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 524,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://toonkotsu.com/cdn/e/WJAmg2cJt8JforX5RKUq96Ra0yiTvaq6INqvpWpmW8U.bin#EvS-1dK3SPMTk6J_UWBvE84ZJByW6T0MuW5smXkt-4s.Ez6vgX8MQhA",
-                        "https://toonkotsu.com/cdn/e/1kIgfuRG20cL8d2YiDXGdqvwGet0K7_-VYCbqejnxtQ.bin#fzH9cRQw3nLFEKo82O29iOmVBiDQJ0cZ1faBXRfxmSw.UZrV4IesMwA",
-                        "https://toonkotsu.com/cdn/e/71MGNB6z4qV2IW6khbM-jPT6ZziCCbcPXfUzZgoIW2Q.bin#Q2YBIp3b1SfmX5Tnx1znPSTld_iw0pHFuu6saNBkUQA.T6DVJOwiaYc"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 791,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:42:59.840994507Z",
+    "comparedTo": "2026-11-29T12:21:00.662343014Z",
     "changes": [
         {
             "source": "Toonkotsu",
             "lang": "en",
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Toonkotsu",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Toonkotsu",
+            "lang": "en",
             "scenario": "latest",
-            "from": "WARN",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Toonkotsu",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Toonkotsu",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Toonkotsu",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Toonkotsu",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

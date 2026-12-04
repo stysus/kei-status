@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:24:26.775030397Z",
+    "generatedAt": "2026-12-04T04:48:46.772892651Z",
     "module": ":src:tr:milasub",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "df27a074",
     "sources": [
         {
             "sourceId": 5672794736121634742,
             "name": "MilaSub",
             "lang": "tr",
             "baseUrl": "https://millascan.com",
-            "status": "BLOCKED",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 6396,
-                    "message": null,
-                    "notes": [],
+                    "status": "DOWN",
+                    "durationMs": 45,
+                    "message": "the site is unreachable (millascan.com: Name or service not known); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: millascan.com: Name or service not known"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 933,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Sıradan Bir İsekai Romanı Sanmıştım -> 1854",
-                        "Psikopatla Evlenmek -> 4304",
-                        "Çocukluk Arkadaşı Kompleksi -> 3810"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 3,
+                    "message": "the site is unreachable (millascan.com); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: millascan.com"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 917,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Kırık Yüzük: Nafile Yeminler -> 56440",
-                        "Düşmüş İmparatoriçe Maria -> 6094",
-                        "Kör Dükle Nişanlandım -> 40594"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 0,
+                    "message": "the site is unreachable (millascan.com); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: millascan.com"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,41 +61,76 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 488,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Sıradan Bir İsekai Romanı Sanmıştım -> 1854"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1463,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "115.Bölüm - Ek Bölüm Final -> nryih7pm",
-                        "114.Bölüm -> o6h0jivm",
-                        "113.Bölüm -> fszginx2"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "BLOCKED",
-                    "durationMs": 974,
-                    "message": "the source requires login or credentials the sweep cannot provide; the source is not broken",
-                    "notes": [
-                        "java.lang.Exception: Okumak için WebView üzerinden giriş yapın"
-                    ],
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-30T10:22:43.607101879Z",
-    "changes": [],
+    "comparedTo": "2026-11-29T12:24:26.775030397Z",
+    "changes": [
+        {
+            "source": "MilaSub",
+            "lang": "tr",
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "MilaSub",
+            "lang": "tr",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "MilaSub",
+            "lang": "tr",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "MilaSub",
+            "lang": "tr",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "MilaSub",
+            "lang": "tr",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "MilaSub",
+            "lang": "tr",
+            "scenario": "pages",
+            "from": "BLOCKED",
+            "to": "SKIP"
+        }
+    ],
     "throttledHosts": []
 }
