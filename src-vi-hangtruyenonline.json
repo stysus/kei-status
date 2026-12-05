@@ -1,42 +1,106 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:27:08.120975142Z",
+    "generatedAt": "2026-12-05T12:42:48.333939686Z",
     "module": ":src:vi:hangtruyenonline",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
-            "sourceId": 0,
-            "name": ":src:vi:hangtruyenonline",
-            "lang": "",
-            "baseUrl": "",
-            "status": "FAIL",
+            "sourceId": 2658264403201402304,
+            "name": "HangTruyenOnline",
+            "lang": "vi",
+            "baseUrl": "https://hangtruyen.online",
+            "status": "DOWN",
             "scenarios": [
                 {
-                    "name": "load",
-                    "status": "FAIL",
+                    "name": "metadata",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "Missing extensions-source/src/vi/hangtruyenonline/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:vi:hangtruyenonline :src:vi:hangtruyenonline:dumpHarnessClasspath",
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "connectivity",
+                    "status": "WARN",
+                    "durationMs": 2939,
+                    "message": null,
+                    "notes": [
+                        "home page returned HTTP 500"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "popular",
+                    "status": "DOWN",
+                    "durationMs": 1548,
+                    "message": "the site's origin server is not responding (HTTP 500); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 500"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "latest",
+                    "status": "DOWN",
+                    "durationMs": 1393,
+                    "message": "the site's origin server is not responding (HTTP 500); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 500"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "filters",
+                    "status": "PASS",
+                    "durationMs": 1,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "3 filters"
+                    ]
+                },
+                {
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "pages",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:42:17.913313869Z",
+    "comparedTo": "2026-12-04T04:27:08.120975142Z",
     "changes": [
-        {
-            "source": ":src:vi:hangtruyenonline",
-            "lang": "",
-            "scenario": null,
-            "from": null,
-            "to": "FAIL"
-        },
         {
             "source": "HangTruyenOnline",
             "lang": "vi",
             "scenario": null,
-            "from": "PASS",
+            "from": null,
+            "to": "DOWN"
+        },
+        {
+            "source": ":src:vi:hangtruyenonline",
+            "lang": "",
+            "scenario": null,
+            "from": "FAIL",
             "to": null
         }
     ],

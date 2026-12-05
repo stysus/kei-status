@@ -1,61 +1,59 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-03T02:46:58.519964547Z",
+    "generatedAt": "2026-12-05T12:21:29.490965890Z",
     "module": ":src:vi:nettruyenx",
     "sourceRoot": "",
-    "extensionCommit": "3d10cf18",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 3129953610837449394,
             "name": "NetTruyenX (unoriginal)",
             "lang": "vi",
             "baseUrl": "https://nettruyenx.net",
-            "status": "WARN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
                     "status": "PASS",
-                    "durationMs": 0,
+                    "durationMs": 3,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 5473,
+                    "status": "WARN",
+                    "durationMs": 128,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 403"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 635,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Bách Luyện Thành Thần -> /truyen-tranh/bach-luyen-thanh-than",
-                        "Đại Phụng Đả Canh Nhân -> /truyen-tranh/dai-phung-da-canh-nhan",
-                        "Tinh Giáp Hồn Tướng -> /truyen-tranh/tinh-giap-hon-tuong"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 20,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from nettruyenx.net (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 34,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Tam Lưu Võ Gia Thiên Hạ Đệ Nhất Nhân -> /truyen-tranh/tam-luu-vo-gia-thien-ha-de-nhat-nhan",
-                        "Gacha Vô Hạn -> /truyen-tranh/gacha-vo-han",
-                        "Con Rể Điên Rồ Của Đại Công Tước Phương Bắc -> /truyen-tranh/con-re-dien-ro-cua-dai-cong-tuoc-phuong-bac"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 18,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from nettruyenx.net (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 3,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,55 +61,83 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 493,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Bách Luyện Thành Thần -> /truyen-tranh/bach-luyen-thanh-than"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1313,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 1295 -> /truyen-tranh/bach-luyen-thanh-than/chapter-1295",
-                        "Chapter 1294 -> /truyen-tranh/bach-luyen-thanh-than/chapter-1294",
-                        "Chapter 1293 -> /truyen-tranh/bach-luyen-thanh-than/chapter-1293"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 671,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "https://static3.kptackpte.com/nettruyen/bach-luyen-thanh-than/1/0.jpg",
-                        "https://static3.kptackpte.com/nettruyen/bach-luyen-thanh-than/1/1.jpg",
-                        "https://static3.kptackpte.com/nettruyen/bach-luyen-thanh-than/1/2.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "WARN",
-                    "durationMs": 18,
-                    "message": null,
-                    "notes": [
-                        "page[0] image request failed: UnknownHostException: static3.kptackpte.com",
-                        "page[1] image request failed: UnknownHostException: static3.kptackpte.com: Name or service not known",
-                        "page[2] image request failed: UnknownHostException: static3.kptackpte.com"
-                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-29T12:30:08.110026197Z",
-    "changes": [],
+    "comparedTo": "2026-12-03T02:46:58.519964547Z",
+    "changes": [
+        {
+            "source": "NetTruyenX (unoriginal)",
+            "lang": "vi",
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "NetTruyenX (unoriginal)",
+            "lang": "vi",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "NetTruyenX (unoriginal)",
+            "lang": "vi",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "NetTruyenX (unoriginal)",
+            "lang": "vi",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "NetTruyenX (unoriginal)",
+            "lang": "vi",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "NetTruyenX (unoriginal)",
+            "lang": "vi",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "NetTruyenX (unoriginal)",
+            "lang": "vi",
+            "scenario": "images",
+            "from": "WARN",
+            "to": null
+        }
+    ],
     "throttledHosts": []
 }

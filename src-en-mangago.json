@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:36:00.873607216Z",
+    "generatedAt": "2026-12-05T12:19:12.910945126Z",
     "module": ":src:en:mangago",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 2470059397662084186,
             "name": "Mangago",
             "lang": "en",
             "baseUrl": "https://www.mangago.me",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 480,
+                    "durationMs": 503,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,7 +31,7 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 1047,
+                    "durationMs": 1041,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -42,15 +42,13 @@
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 990,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Morpheus -> /read-manga/morpheus/",
-                        "A Dragon Lives in Kunlun -> /read-manga/a_dragon_lives_in_kunlun/",
-                        "Love: Zero -> /read-manga/love_zero_1/"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 752,
+                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -65,7 +63,7 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 1805,
+                    "durationMs": 1024,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -75,7 +73,7 @@
                 {
                     "name": "chapters",
                     "status": "PASS",
-                    "durationMs": 1483,
+                    "durationMs": 1145,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -87,7 +85,7 @@
                 {
                     "name": "pages",
                     "status": "PASS",
-                    "durationMs": 697,
+                    "durationMs": 1008,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -99,7 +97,7 @@
                 {
                     "name": "images",
                     "status": "PASS",
-                    "durationMs": 42,
+                    "durationMs": 58,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -107,21 +105,14 @@
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:29:41.054101981Z",
+    "comparedTo": "2026-12-04T04:36:00.873607216Z",
     "changes": [
         {
             "source": "Mangago",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
-        },
-        {
-            "source": ":src:en:mangago",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
         }
     ],
     "throttledHosts": []

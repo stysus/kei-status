@@ -1,40 +1,122 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:27:08.070115342Z",
+    "generatedAt": "2026-12-05T12:13:44.125822254Z",
     "module": ":src:en:mangahereonl",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
-            "sourceId": 0,
-            "name": ":src:en:mangahereonl",
-            "lang": "",
-            "baseUrl": "",
+            "sourceId": 3901872639081578162,
+            "name": "MangaHere.onl",
+            "lang": "en",
+            "baseUrl": "https://mangahere.onl",
             "status": "FAIL",
             "scenarios": [
                 {
-                    "name": "load",
-                    "status": "FAIL",
+                    "name": "metadata",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "Missing extensions-source/src/en/mangahereonl/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:en:mangahereonl :src:en:mangahereonl:dumpHarnessClasspath",
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "connectivity",
+                    "status": "PASS",
+                    "durationMs": 1030,
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "popular",
+                    "status": "PASS",
+                    "durationMs": 262,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Martial Peak -> /manga/martial-peak",
+                        "Tales of Demons And Gods -> /manga/tales-of-demons-and-gods",
+                        "Solo Leveling -> /manga/solo-leveling_102"
+                    ]
+                },
+                {
+                    "name": "latest",
+                    "status": "PASS",
+                    "durationMs": 325,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Isekai de Skill wo Kaitai Shitara Cheat na Yome ga Zoushoku Shimashita: Gainen Kousa no Structure -> /manga/isekai-de-skill-wo-kaitai-shitara-cheat-na-yome-ga-zoushoku-shimashita-gainen-kousa-no-structure",
+                        "Henjyo - Hen na Jyoshi Kousei Amaguri Senko -> /manga/henjyo-hen-na-jyoshi-kousei-amaguri-senko",
+                        "God of Martial Arts -> /manga/god-of-martial-arts"
+                    ]
+                },
+                {
+                    "name": "filters",
+                    "status": "PASS",
+                    "durationMs": 2,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "5 filters"
+                    ]
+                },
+                {
+                    "name": "search",
+                    "status": "FAIL",
+                    "durationMs": 234,
+                    "message": "select `s`.`mangaID` as `mangaID`, `s`.`rank` as `rank`, `s`.`title` as `title`, `s`.`slug` as `slug`, `s`.`image` as `image`, `s`.`licenceLevel` as `licenceLevel`, `m`.`isLicensed` as `isLicensed`, `m`.`id` as `id`, `m`.`status` as `status`, `m`.`latestChapter` as `latestChapter`, `m`.`author` as `author`, `m`.`genres` as `genres`, `m`.`isSafe` as `isSafe`, `m`.`createdDate` as `createdDate`, `m`.`updatedDate` as `updatedDate`, (MATCH(`s`.`title`, `s`.`alternativeTitle`) AGAINST ('Martial Peak' IN NATURAL LANGUAGE MODE)\n      + CASE\n          WHEN `s`.`title` = 'Martial Peak' OR `s`.`slug` = 'martial-peak' THEN 1000\n          ELSE 0\n        END) AS `relevance` from `mh01` as `s` inner join `Manga` as `m` on `s`.`mangaID` = `m`.`id` where `s`.`sourceStatus` = '0' and `m`.`latestChapter` > -1 and (MATCH(`s`.`title`, `s`.`alternativeTitle`) AGAINST ('Martial Peak' IN NATURAL LANGUAGE MODE)) order by `relevance` desc, s.rank ASC limit 30 - Can't find FULLTEXT index matching the column list",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 540,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Chapter 3862 -> /martial-peak/chapter-3862.0",
+                        "Chapter 3861 -> /martial-peak/chapter-3861.0",
+                        "CHapter 3860 -> /martial-peak/chapter-3860.0"
+                    ]
+                },
+                {
+                    "name": "pages",
+                    "status": "PASS",
+                    "durationMs": 803,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://imgx.mghcdn.com/martial-peak/1/1.jpg",
+                        "https://imgx.mghcdn.com/martial-peak/1/2.jpg",
+                        "https://imgx.mghcdn.com/martial-peak/1/3.jpg"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 166,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-01T21:25:44.161215380Z",
+    "comparedTo": "2026-12-04T04:27:08.070115342Z",
     "changes": [
         {
-            "source": ":src:en:mangahereonl",
-            "lang": "",
+            "source": "MangaHere.onl",
+            "lang": "en",
             "scenario": null,
             "from": null,
             "to": "FAIL"
         },
         {
-            "source": "MangaHere.onl",
-            "lang": "en",
+            "source": ":src:en:mangahereonl",
+            "lang": "",
             "scenario": null,
             "from": "FAIL",
             "to": null

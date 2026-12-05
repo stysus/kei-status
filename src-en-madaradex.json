@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:36:36.440139072Z",
+    "generatedAt": "2026-12-05T12:13:09.554106888Z",
     "module": ":src:en:madaradex",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 2136088453725931591,
             "name": "MadaraDex",
             "lang": "en",
             "baseUrl": "https://madaradex.org",
-            "status": "WARN",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,29 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 921,
+                    "status": "WARN",
+                    "durationMs": 592,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 400"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 469,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 541,
+                    "message": "HTTP error 400",
                     "notes": [],
-                    "samples": [
-                        "Secret Class (Uncensored) -> /title/secret-class-uncensored/",
-                        "Wireless Onahole -> /title/wireless-onahole/",
-                        "Stop Smoking -> /title/stop-smoking/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 481,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 534,
+                    "message": "HTTP error 400",
                     "notes": [],
-                    "samples": [
-                        "A Hard Scrub Until You Quiver -> /title/a-hard-scrub-until-you-quiver/",
-                        "Living with My Teacher! -> /title/living-with-my-teacher/",
-                        "A Magical Girl Never Loses! -> /title/a-magical-girl-never-loses/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,68 +57,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 796,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Secret Class (Uncensored) -> /title/secret-class-uncensored/"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1346,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 171 -> chapter-171",
-                        "Chapter 170 -> chapter-170",
-                        "Chapter 169 -> chapter-169"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 288,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "https://cdn.madaradex.org/manga_689a36f8c50e1/chapter-171/0.webp",
-                        "https://cdn.madaradex.org/manga_689a36f8c50e1/chapter-171/1.webp",
-                        "https://cdn.madaradex.org/manga_689a36f8c50e1/chapter-171/2.webp"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "WARN",
-                    "durationMs": 9460,
-                    "message": null,
-                    "notes": [
-                        "page[0] image request failed: IOException: Open chapter in WebView and retry",
-                        "page[1] image request failed: IOException: Open chapter in WebView and retry",
-                        "page[2] image request failed: IOException: Open chapter in WebView and retry"
-                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:29:40.714022259Z",
+    "comparedTo": "2026-12-04T04:36:36.440139072Z",
     "changes": [
         {
             "source": "MadaraDex",
             "lang": "en",
-            "scenario": null,
-            "from": null,
+            "scenario": "connectivity",
+            "from": "PASS",
             "to": "WARN"
         },
         {
-            "source": ":src:en:madaradex",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "MadaraDex",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "MadaraDex",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "MadaraDex",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "MadaraDex",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "MadaraDex",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "MadaraDex",
+            "lang": "en",
+            "scenario": "images",
+            "from": "WARN",
             "to": null
         }
     ],

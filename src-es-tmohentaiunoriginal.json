@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:37:51.912926586Z",
+    "generatedAt": "2026-12-05T12:17:06.063234474Z",
     "module": ":src:es:tmohentaiunoriginal",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 6465093267346907024,
             "name": "TMOHentai (unoriginal)",
             "lang": "es",
             "baseUrl": "https://tmohentai.app",
-            "status": "PASS",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 919,
+                    "status": "WARN",
+                    "durationMs": 125,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 403"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 768,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "La Degradación De Delia (Pokémon) -> /library/doujinshi/23048/la-degradacion-de-delia",
-                        "El Club De Senderismo -> /library/doujinshi/23047/el-club-de-senderismo",
-                        "Shonen Tsuiraku Tan Sono Ichi Relato de la caída de un muchacho – Parte 1 -> /library/doujinshi/23046/shonen-tsuiraku-tan-sono-ichi-relato-de-la-caida-de-un-muchacho-parte-1"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 966,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from tmohentai.app (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 755,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "La Degradación De Delia (Pokémon) -> /library/doujinshi/23048/la-degradacion-de-delia",
-                        "El Club De Senderismo -> /library/doujinshi/23047/el-club-de-senderismo",
-                        "Shonen Tsuiraku Tan Sono Ichi Relato de la caída de un muchacho – Parte 1 -> /library/doujinshi/23046/shonen-tsuiraku-tan-sono-ichi-relato-de-la-caida-de-un-muchacho-parte-1"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 999,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from tmohentai.app (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,62 +61,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 1150,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "La Degradación De Delia (Pokémon) -> /library/doujinshi/23048/la-degradacion-de-delia"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 746,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Capítulo único -> /view_uploads/23048"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 939,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://storage.tmohentai.app/mangas/23048/1.webp",
-                        "https://storage.tmohentai.app/mangas/23048/2.webp",
-                        "https://storage.tmohentai.app/mangas/23048/3.webp"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 263,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:29:41.075941490Z",
+    "comparedTo": "2026-12-04T04:37:51.912926586Z",
     "changes": [
         {
             "source": "TMOHentai (unoriginal)",
             "lang": "es",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
         },
         {
-            "source": ":src:es:tmohentaiunoriginal",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "TMOHentai (unoriginal)",
+            "lang": "es",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "TMOHentai (unoriginal)",
+            "lang": "es",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "TMOHentai (unoriginal)",
+            "lang": "es",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "TMOHentai (unoriginal)",
+            "lang": "es",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "TMOHentai (unoriginal)",
+            "lang": "es",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "TMOHentai (unoriginal)",
+            "lang": "es",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

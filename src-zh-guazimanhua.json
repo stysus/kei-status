@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T21:34:20.618231067Z",
+    "generatedAt": "2026-12-05T12:19:21.552100065Z",
     "module": ":src:zh:guazimanhua",
     "sourceRoot": "",
-    "extensionCommit": "c5803ad5",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 9103931521355991619,
             "name": "瓜子漫画",
             "lang": "zh",
             "baseUrl": "https://www.guazimanhua.com",
-            "status": "WARN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,40 +22,38 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 1005,
+                    "status": "WARN",
+                    "durationMs": 797,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 403"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 300,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "从姑获鸟开始 -> /comic.php?id=14109",
-                        "原来，她们才是主角 -> /comic.php?id=14422",
-                        "高武进化：从觉醒怪兽之王开始 -> /comic.php?id=19575"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 402,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 292,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "致我丈夫的情妇 -> /comic.php?id=24187",
-                        "平成敗殘兵-堇醬 -> /comic.php?id=38946",
-                        "吞噬大地的雨 -> /comic.php?id=38999"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 182,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 0,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,56 +61,82 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 456,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "从姑获鸟开始 -> /comic.php?id=14109"
-                    ]
-                },
-                {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 314,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "334 鬼梦貘 -> /chapter.php?id=1633768",
-                        "333 梦地府 -> /chapter.php?id=1633754",
-                        "公告 -> /chapter.php?id=1633736"
-                    ]
-                },
-                {
-                    "name": "pages",
-                    "status": "WARN",
-                    "durationMs": 111,
-                    "message": null,
-                    "notes": [
-                        "page list is empty"
-                    ],
                     "samples": []
                 },
                 {
-                    "name": "images",
-                    "status": "PASS",
+                    "name": "search",
+                    "status": "SKIP",
                     "durationMs": 0,
-                    "message": null,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "pages",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T12:44:22.546592079Z",
+    "comparedTo": "2026-12-01T21:34:20.618231067Z",
     "changes": [
         {
             "source": "瓜子漫画",
             "lang": "zh",
-            "scenario": "pages",
+            "scenario": "connectivity",
             "from": "PASS",
             "to": "WARN"
+        },
+        {
+            "source": "瓜子漫画",
+            "lang": "zh",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "瓜子漫画",
+            "lang": "zh",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "瓜子漫画",
+            "lang": "zh",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "瓜子漫画",
+            "lang": "zh",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "瓜子漫画",
+            "lang": "zh",
+            "scenario": "pages",
+            "from": "WARN",
+            "to": "SKIP"
+        },
+        {
+            "source": "瓜子漫画",
+            "lang": "zh",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

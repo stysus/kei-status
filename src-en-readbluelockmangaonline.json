@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:34:00.551753975Z",
+    "generatedAt": "2026-12-05T12:14:15.843352550Z",
     "module": ":src:en:readbluelockmangaonline",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 808579735886687031,
             "name": "Read Blue Lock Manga Online",
             "lang": "en",
             "baseUrl": "https://ww3.bluelockread.com",
-            "status": "WARN",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 601,
+                    "durationMs": 18898,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -84,53 +84,46 @@
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 527,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Blue Lock Chapter 370.2 - TYRANT’S SCRIPTURE (PART 2) -> https://ww3.bluelockread.com/chapter/blue-lock-chapter-370.2/",
-                        "Blue Lock Chapter 370 - TYRANT’S SCRIPTURE (PART 1) -> https://ww3.bluelockread.com/chapter/blue-lock-chapter-370/",
-                        "Blue Lock Chapter 369 - CONCORD -> https://ww3.bluelockread.com/chapter/blue-lock-chapter-369/"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 30005,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 223,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.bluelockread.com/file/mangap/2026/49/580/10370200/01a23235-c00c-73d5-86c8-6fba2d129571/1.jpeg",
-                        "https://cdn.bluelockread.com/file/mangap/2026/49/580/10370200/01a23235-c00c-73d5-86c8-6fba2d129571/2.jpeg",
-                        "https://cdn.bluelockread.com/file/mangap/2026/49/580/10370200/01a23235-c00c-73d5-86c8-6fba2d129571/3.jpeg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 108,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:29:41.062728770Z",
+    "comparedTo": "2026-12-04T04:34:00.551753975Z",
     "changes": [
         {
             "source": "Read Blue Lock Manga Online",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "WARN"
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
-            "source": ":src:en:readbluelockmangaonline",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Read Blue Lock Manga Online",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Read Blue Lock Manga Online",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

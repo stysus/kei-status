@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-03T02:38:14.621202441Z",
+    "generatedAt": "2026-12-05T12:16:07.763520843Z",
     "module": ":src:es:aedex",
     "sourceRoot": "",
-    "extensionCommit": "3d10cf18",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 4334604114708629478,
             "name": "Aedex",
             "lang": "es",
             "baseUrl": "https://aedexnox.com",
-            "status": "BLOCKED",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,38 +22,40 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "BLOCKED",
-                    "durationMs": 136,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from aedexnox.com (HTTP 403)"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 4466,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "BLOCKED",
-                    "durationMs": 32,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from aedexnox.com (HTTP 403)"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 308,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Lágrimas entre Flores Marchitas -> lagrimas-entre-flores-marchitas",
+                        "Amor Accidental -> amor-accidental",
+                        "Plan De Intercambio De Madres -> plan-de-intercambio-de-madres"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "BLOCKED",
-                    "durationMs": 22,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from aedexnox.com (HTTP 403)"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 182,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Indigno De Ser Humano -> indigno-de-ser-humano",
+                        "Fuera de Acto -> fuera-de-acto",
+                        "Mind The Gap -> mind-the-gap"
+                    ]
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 3,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -61,18 +63,20 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 1020,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Lágrimas entre Flores Marchitas -> lagrimas-entre-flores-marchitas"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "FAIL",
+                    "durationMs": 329,
+                    "message": "No se encontraron los capítulos de la serie; actualiza la extensión",
                     "notes": [],
                     "samples": []
                 },
@@ -80,56 +84,49 @@
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-01T21:32:48.774682239Z",
+    "comparedTo": "2026-12-03T02:38:14.621202441Z",
     "changes": [
         {
             "source": "Aedex",
             "lang": "es",
             "scenario": "connectivity",
-            "from": "PASS",
-            "to": "BLOCKED"
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
             "source": "Aedex",
             "lang": "es",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "BLOCKED"
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
             "source": "Aedex",
             "lang": "es",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "BLOCKED"
-        },
-        {
-            "source": "Aedex",
-            "lang": "es",
-            "scenario": "chapters",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
             "source": "Aedex",
             "lang": "es",
             "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
         },
         {
             "source": "Aedex",
             "lang": "es",
-            "scenario": "pages",
-            "from": "FAIL",
-            "to": "SKIP"
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "FAIL"
         }
     ],
     "throttledHosts": []

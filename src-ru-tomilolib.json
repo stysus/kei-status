@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-03T02:42:02.916288758Z",
+    "generatedAt": "2026-12-05T12:47:49.197072896Z",
     "module": ":src:ru:tomilolib",
     "sourceRoot": "",
-    "extensionCommit": "3d10cf18",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 7420534233267322527,
             "name": "Tomilo-lib",
             "lang": "ru",
             "baseUrl": "https://tomilo-lib.ru",
-            "status": "DOWN",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,30 +23,34 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 1096,
+                    "durationMs": 1051,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 30005,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 565,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Моё перерождение в древо: Начало эволюции -> moe-pererozhdenie-v-drevo-nachalo-evolyutsii-evolu/69483be137431a042d492671",
+                        "Я прокачиваюсь во сне, убивая монстров -> ya-prokachivayus-vo-sne-ubivaya-monstrov/693c6ab5e623333a1078ae2f",
+                        "Начало после конца -> nachalo-posle-kontsa/693d1075e623333a1079049f"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 30001,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 468,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Освободите эту ведьму -> osvobodite-etu-ved-mu/6a1667681f6407865aba2da1",
+                        "Типичная реинкарнация -> tipichnaya-reinkarnatsiya/69470cc8f5b6410bd435bd11",
+                        "Начало после конца -> nachalo-posle-kontsa/693d1075e623333a1079049f"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -59,61 +63,67 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
+                    "name": "search",
+                    "status": "WARN",
+                    "durationMs": 299,
+                    "message": null,
+                    "notes": [
+                        "returned an empty list",
+                        "query \"Моё перерождение в древо: Начало эволюции\" matched no results in the first page",
+                        "a retry without punctuation (\"Моё перерождение в древо Начало эволюции\") also matched nothing"
+                    ],
                     "samples": []
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
+                    "name": "chapters",
+                    "status": "WARN",
+                    "durationMs": 604,
+                    "message": null,
+                    "notes": [
+                        "chapter list is empty"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-24T14:22:42.364298823Z",
+    "comparedTo": "2026-12-03T02:42:02.916288758Z",
     "changes": [
         {
             "source": "Tomilo-lib",
             "lang": "ru",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "Tomilo-lib",
             "lang": "ru",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "DOWN"
-        },
-        {
-            "source": "Tomilo-lib",
-            "lang": "ru",
-            "scenario": "chapters",
-            "from": "WARN",
-            "to": "SKIP"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "Tomilo-lib",
             "lang": "ru",
             "scenario": "search",
-            "from": "WARN",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "WARN"
+        },
+        {
+            "source": "Tomilo-lib",
+            "lang": "ru",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "WARN"
         }
     ],
     "throttledHosts": []

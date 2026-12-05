@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:52:52.727006840Z",
+    "generatedAt": "2026-12-05T12:20:03.041543465Z",
     "module": ":src:zh:jiuermanhua",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 1520913911854846698,
             "name": "92漫画",
             "lang": "zh",
             "baseUrl": "http://www.92mh.com",
-            "status": "DOWN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -24,38 +24,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "DOWN",
-                    "durationMs": 30050,
-                    "message": "the site is unreachable (Socket closed); the source is not at fault",
+                    "status": "BLOCKED",
+                    "durationMs": 20280,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
                     "notes": [
-                        "java.net.SocketTimeoutException: timeout",
-                        "java.net.SocketException: Socket closed"
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from www.92mh.com (HTTP 403)"
                     ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 39,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "暴夜 -> /manhua/1212/",
-                        "魔咒 -> /manhua/653/",
-                        "魔法禁书目录 -> /manhua/370/"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 40,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from www.92mh.com (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 40,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "优等生跑来买成人玩具了 -> /manhua/7701/",
-                        "灰宫学姐可怕但又很可爱 -> /manhua/7114/",
-                        "战姬求生记-背负异世界命运的不正经异性交流 -> /manhua/6708/"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 32,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from www.92mh.com (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -68,57 +63,75 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "DOWN",
-                    "durationMs": 30929,
-                    "message": "the site is unreachable (Socket closed); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout",
-                        "java.net.SocketException: Socket closed"
-                    ],
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 137,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "外传2 -> /manhua/1212/305421.html",
-                        "外传1 -> /manhua/1212/305420.html",
-                        "第96话完 -> /manhua/1212/305419.html"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "DOWN",
-                    "durationMs": 30001,
-                    "message": "the site is unreachable (Socket closed); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout",
-                        "java.net.SocketException: Socket closed"
-                    ],
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:29:40.782875881Z",
+    "comparedTo": "2026-12-04T04:52:52.727006840Z",
     "changes": [
         {
             "source": "92漫画",
             "lang": "zh",
-            "scenario": null,
-            "from": null,
-            "to": "DOWN"
+            "scenario": "connectivity",
+            "from": "DOWN",
+            "to": "BLOCKED"
         },
         {
-            "source": ":src:zh:jiuermanhua",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "92漫画",
+            "lang": "zh",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "92漫画",
+            "lang": "zh",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "92漫画",
+            "lang": "zh",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "92漫画",
+            "lang": "zh",
+            "scenario": "search",
+            "from": "DOWN",
+            "to": "SKIP"
+        },
+        {
+            "source": "92漫画",
+            "lang": "zh",
+            "scenario": "pages",
+            "from": "DOWN",
+            "to": "SKIP"
         }
     ],
     "throttledHosts": []

@@ -1,42 +1,109 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:27:14.249488892Z",
+    "generatedAt": "2026-12-05T12:15:41.148612256Z",
     "module": ":src:es:nekoscans",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
-            "sourceId": 0,
-            "name": ":src:es:nekoscans",
-            "lang": "",
-            "baseUrl": "",
-            "status": "FAIL",
+            "sourceId": 8396340084333456288,
+            "name": "NekoScans",
+            "lang": "es",
+            "baseUrl": "https://nekoproject.org",
+            "status": "DOWN",
             "scenarios": [
                 {
-                    "name": "load",
-                    "status": "FAIL",
+                    "name": "metadata",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "Missing extensions-source/src/es/nekoscans/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:es:nekoscans :src:es:nekoscans:dumpHarnessClasspath",
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "connectivity",
+                    "status": "DOWN",
+                    "durationMs": 269,
+                    "message": "the site's TLS/SSL certificate is invalid or the connection was rejected; the source is not at fault",
+                    "notes": [
+                        "javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake",
+                        "java.io.EOFException: SSL peer shut down incorrectly"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "popular",
+                    "status": "DOWN",
+                    "durationMs": 156,
+                    "message": "the site's TLS/SSL certificate is invalid or the connection was rejected; the source is not at fault",
+                    "notes": [
+                        "javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake",
+                        "java.io.EOFException: SSL peer shut down incorrectly"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "latest",
+                    "status": "DOWN",
+                    "durationMs": 156,
+                    "message": "the site's TLS/SSL certificate is invalid or the connection was rejected; the source is not at fault",
+                    "notes": [
+                        "javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake",
+                        "java.io.EOFException: SSL peer shut down incorrectly"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "filters",
+                    "status": "PASS",
+                    "durationMs": 1,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "8 filters"
+                    ]
+                },
+                {
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "pages",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-19T11:59:03.102102557Z",
+    "comparedTo": "2026-12-04T04:27:14.249488892Z",
     "changes": [
-        {
-            "source": ":src:es:nekoscans",
-            "lang": "",
-            "scenario": null,
-            "from": null,
-            "to": "FAIL"
-        },
         {
             "source": "NekoScans",
             "lang": "es",
             "scenario": null,
-            "from": "PASS",
+            "from": null,
+            "to": "DOWN"
+        },
+        {
+            "source": ":src:es:nekoscans",
+            "lang": "",
+            "scenario": null,
+            "from": "FAIL",
             "to": null
         }
     ],

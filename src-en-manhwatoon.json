@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-22T11:42:20.807300903Z",
+    "generatedAt": "2026-12-05T12:14:50.417745532Z",
     "module": ":src:en:manhwatoon",
     "sourceRoot": "",
-    "extensionCommit": "293eb3cd",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 3590279382085161370,
             "name": "Manhwa Toon",
             "lang": "en",
             "baseUrl": "https://www.manhwatoon.me",
-            "status": "WARN",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,29 +22,31 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 1579,
-                    "message": null,
-                    "notes": [],
+                    "status": "DOWN",
+                    "durationMs": 30152,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "WARN",
-                    "durationMs": 1475,
-                    "message": null,
+                    "status": "DOWN",
+                    "durationMs": 30020,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
                     "notes": [
-                        "returned an empty list"
+                        "java.net.SocketTimeoutException: timeout"
                     ],
                     "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "WARN",
-                    "durationMs": 1501,
-                    "message": null,
+                    "status": "DOWN",
+                    "durationMs": 30013,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
                     "notes": [
-                        "returned an empty list"
+                        "java.net.SocketTimeoutException: timeout"
                     ],
                     "samples": []
                 },
@@ -85,21 +87,28 @@
             ]
         }
     ],
-    "comparedTo": "2026-11-21T11:13:43.672345543Z",
+    "comparedTo": "2026-11-22T11:42:20.807300903Z",
     "changes": [
         {
             "source": "Manhwa Toon",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "WARN"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
-            "source": ":src:en:manhwatoon",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "Manhwa Toon",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "WARN",
+            "to": "DOWN"
+        },
+        {
+            "source": "Manhwa Toon",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "WARN",
+            "to": "DOWN"
         }
     ],
     "throttledHosts": []

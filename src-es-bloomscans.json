@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:37:34.332060297Z",
+    "generatedAt": "2026-12-05T12:15:19.238202816Z",
     "module": ":src:es:bloomscans",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 2598725055968738551,
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "WARN",
-                    "durationMs": 257,
+                    "durationMs": 141,
                     "message": null,
                     "notes": [
                         "home page returned HTTP 403"
@@ -33,27 +33,23 @@
                 {
                     "name": "popular",
                     "status": "FAIL",
-                    "durationMs": 86,
+                    "durationMs": 69,
                     "message": "HTTP error 404",
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 52,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 14,
+                    "message": "HTTP error 404",
                     "notes": [],
-                    "samples": [
-                        "Renacida para Gobernar -> /series/renacida-para-gobernar/",
-                        "Mi esposo debía desaparecer, pero resulto imposible -> /series/mi-esposo-debia-desaparecer-pero-resulto-imposible/",
-                        "Matrimonio por venganza -> /series/matrimonio-por-venganza/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -61,18 +57,18 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "FAIL",
-                    "durationMs": 144,
-                    "message": "HTTP error 404",
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "FAIL",
-                    "durationMs": 80,
-                    "message": "HTTP error 404",
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 },
@@ -80,35 +76,35 @@
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no chapters available",
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:39:35.835546852Z",
+    "comparedTo": "2026-12-04T04:37:34.332060297Z",
     "changes": [
         {
             "source": "Bloom Scans",
             "lang": "es",
             "scenario": "latest",
-            "from": "FAIL",
-            "to": "PASS"
-        },
-        {
-            "source": "Bloom Scans",
-            "lang": "es",
-            "scenario": "search",
-            "from": "SKIP",
+            "from": "PASS",
             "to": "FAIL"
         },
         {
             "source": "Bloom Scans",
             "lang": "es",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "FAIL"
+            "from": "FAIL",
+            "to": "SKIP"
+        },
+        {
+            "source": "Bloom Scans",
+            "lang": "es",
+            "scenario": "search",
+            "from": "FAIL",
+            "to": "SKIP"
         }
     ],
     "throttledHosts": []

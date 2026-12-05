@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-10-30T01:38:36.313687811Z",
+    "generatedAt": "2026-12-05T12:13:29.517804724Z",
     "module": ":src:en:hentaixyuri",
     "sourceRoot": "",
-    "extensionCommit": "dbf6c05d",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 1089473637776666044,
             "name": "HentaiXYuri",
             "lang": "en",
             "baseUrl": "https://hentaixyuri.com",
-            "status": "PASS",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,34 +23,26 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 949,
+                    "durationMs": 410,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 895,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 90,
+                    "message": "HTTP error 400",
                     "notes": [],
-                    "samples": [
-                        "3P Yuri Ecchi Anthology -> 2381",
-                        "Office Sweet 365 -APPEND- -> 332",
-                        "Sakura x Hinata -> 122"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 624,
-                    "message": null,
+                    "status": "FAIL",
+                    "durationMs": 81,
+                    "message": "HTTP error 400",
                     "notes": [],
-                    "samples": [
-                        "Yatto -> 5242",
-                        "Gokujou Drops 1 -> 5246",
-                        "Good Girl -> 5253"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,58 +55,75 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 257,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "3P Yuri Ecchi Anthology -> 2381"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 255,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 09 -> chapter-09",
-                        "Chapter 08 -> chapter-08",
-                        "Chapter 07 -> chapter-07"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 588,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://hentaixyuri.com/wp-content/uploads/WP-manga/data/manga_649c6f04adde9/3e6f707035f9832c2a21f0e3baceed17/PG_3yuriansoro_195.webp",
-                        "https://hentaixyuri.com/wp-content/uploads/WP-manga/data/manga_649c6f04adde9/3e6f707035f9832c2a21f0e3baceed17/PG_3yuriansoro_196.webp",
-                        "https://hentaixyuri.com/wp-content/uploads/WP-manga/data/manga_649c6f04adde9/3e6f707035f9832c2a21f0e3baceed17/PG_3yuriansoro_197.webp"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 585,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-28T18:32:48.192435413Z",
+    "comparedTo": "2026-10-30T01:38:36.313687811Z",
     "changes": [
         {
             "source": "HentaiXYuri",
             "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "HentaiXYuri",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "FAIL"
+        },
+        {
+            "source": "HentaiXYuri",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "HentaiXYuri",
+            "lang": "en",
             "scenario": "search",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "HentaiXYuri",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "HentaiXYuri",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-10-30T01:33:51.206685515Z",
+    "generatedAt": "2026-12-05T12:15:19.001196275Z",
     "module": ":src:es:akaya",
     "sourceRoot": "",
-    "extensionCommit": "dbf6c05d",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 670820877691078900,
             "name": "AKAYA",
             "lang": "es",
             "baseUrl": "https://akaya.io",
-            "status": "PASS",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,34 +23,30 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 733,
+                    "durationMs": 554,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 2019,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "EON -> /serie/645",
-                        "Vecino Gourmet -> /serie/1191",
-                        "La bruja y el gato negro -> /serie/913"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 613,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 601,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Makotadas -> /serie/99",
-                        "Luchador Invicto -> /serie/1183",
-                        "Mercado de Otro Mundo -> /serie/1188"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 999,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,60 +59,75 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 1716,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Transorbital [ESP] -> /serie/6690",
-                        "Inexplicable Fantasía -> /serie/7182",
-                        "Morita -> /serie/666"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 31950,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Cap 122 -> /chapter/8146",
-                        "Cap 121 -> /chapter/8040",
-                        "Cap 120 -> /chapter/7888"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 1286,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://api.akayamedia.com/chapters/8146/zvpqhYCGZRrcIAygbYKGOAf3GNQGWkkNW0FcnsX7.png",
-                        "https://api.akayamedia.com/chapters/8146/aFSvaVFe1teDiVd05jBWpb1Cevt5rYefHDcwTWkC.png",
-                        "https://api.akayamedia.com/chapters/8146/5j59AeDD3h5bRy7tKlppfEsmdPmkiunivJFHwa7I.png"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 2753,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-10-28T18:33:30.579089463Z",
+    "comparedTo": "2026-10-30T01:33:51.206685515Z",
     "changes": [
         {
             "source": "AKAYA",
             "lang": "es",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "AKAYA",
+            "lang": "es",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "AKAYA",
+            "lang": "es",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "AKAYA",
+            "lang": "es",
             "scenario": "search",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "AKAYA",
+            "lang": "es",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "AKAYA",
+            "lang": "es",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

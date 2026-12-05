@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-26T12:57:05.573031931Z",
+    "generatedAt": "2026-12-05T12:16:17.479226029Z",
     "module": ":src:en:bunmanga",
     "sourceRoot": "",
-    "extensionCommit": "5244cf49",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 5944672760629857205,
             "name": "Bun Manga",
             "lang": "en",
             "baseUrl": "https://bunmanga.com",
-            "status": "BLOCKED",
+            "status": "PASS",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,30 +23,34 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 1541,
+                    "durationMs": 1384,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "BLOCKED",
-                    "durationMs": 208,
-                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 818,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Seize My Boyfriend -> 2543",
+                        "My Father-in-Law Is My Wife -> 1900",
+                        "Desharow Mermaid -> 2050"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "BLOCKED",
-                    "durationMs": 232,
-                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 921,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Trap -> 3921",
+                        "HIJACKED -> 26510",
+                        "Horizon of Gaze -> 26578"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -55,72 +59,97 @@
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "8 filters"
+                        "3 filters"
+                    ]
+                },
+                {
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 1590,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Seize My Boyfriend -> 2543"
                     ]
                 },
                 {
                     "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 1092,
+                    "message": null,
                     "notes": [],
-                    "samples": []
-                },
-                {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Chap 583 -> chap-583",
+                        "Chap 582 -> chap-582",
+                        "Chap 581 -> chap-581"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 3674,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://cdn.bunmanga.com/manga_66ee397e845eb/d7b70f39cd8e4c3684efe9b1dddfe400/583-(1).jpg",
+                        "https://cdn.bunmanga.com/manga_66ee397e845eb/d7b70f39cd8e4c3684efe9b1dddfe400/583-(2).jpg",
+                        "https://cdn.bunmanga.com/manga_66ee397e845eb/d7b70f39cd8e4c3684efe9b1dddfe400/583-(3).jpg"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 1564,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-25T13:13:26.095563422Z",
+    "comparedTo": "2026-11-26T12:57:05.573031931Z",
     "changes": [
         {
             "source": "Bun Manga",
             "lang": "en",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "BLOCKED"
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
             "source": "Bun Manga",
             "lang": "en",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "BLOCKED"
-        },
-        {
-            "source": "Bun Manga",
-            "lang": "en",
-            "scenario": "chapters",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "BLOCKED",
+            "to": "PASS"
         },
         {
             "source": "Bun Manga",
             "lang": "en",
             "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Bun Manga",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
         },
         {
             "source": "Bun Manga",
             "lang": "en",
             "scenario": "pages",
-            "from": "DOWN",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Bun Manga",
+            "lang": "en",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

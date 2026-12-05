@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:42:40.008846409Z",
+    "generatedAt": "2026-12-05T12:45:36.085305407Z",
     "module": ":src:fr:yureiscan",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
             "sourceId": 2709762600252838524,
             "name": "Yurei Scan",
             "lang": "fr",
             "baseUrl": "https://yurei-scan.fr",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,33 +23,31 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 795,
+                    "durationMs": 746,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 3550,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Tonikaku Kawaii -> /manga.php?id=40",
-                        "Beast Tamer -> /manga.php?id=41",
-                        "Mushoku Tensei - l'Anthologie : Les Chroniques d'Eris -> /manga.php?id=43"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 4560,
+                    "message": "the site's origin server is not responding (HTTP 520); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 520"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 191,
+                    "durationMs": 165,
                     "message": null,
                     "notes": [],
                     "samples": [
+                        "Beast Tamer -> /manga.php?id=41",
                         "Colorist -> /manga.php?id=44",
-                        "Undead-san no Bukiyou na Seishun -> /manga.php?id=53",
-                        "I Made Friends with the Second Prettiest Girl in My Class -> /manga.php?id=57"
+                        "Undead-san no Bukiyou na Seishun -> /manga.php?id=53"
                     ]
                 },
                 {
@@ -64,63 +62,70 @@
                 },
                 {
                     "name": "search",
-                    "status": "PASS",
-                    "durationMs": 192,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Tonikaku Kawaii -> /manga.php?id=40"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 136,
+                    "message": "the site's origin server is not responding (HTTP 520); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 520"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 698,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Chapitre 122 -> /chapter.php?id=40&chapter_id=296",
-                        "Chapitre 121 -> /chapter.php?id=40&chapter_id=295",
-                        "Chapitre 120 -> /chapter.php?id=40&chapter_id=294"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 135,
+                    "message": "the site's origin server is not responding (HTTP 520); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 520"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 397,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://yurei-scan.fr/images/manga/tonikaku-kawaii/chapter-122-0/page-001.webp",
-                        "https://yurei-scan.fr/images/manga/tonikaku-kawaii/chapter-122-0/page-002.webp",
-                        "https://yurei-scan.fr/images/manga/tonikaku-kawaii/chapter-122-0/page-003.webp"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1306,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:29:41.084704798Z",
+    "comparedTo": "2026-12-04T04:42:40.008846409Z",
     "changes": [
         {
             "source": "Yurei Scan",
             "lang": "fr",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
-            "source": ":src:fr:yureiscan",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Yurei Scan",
+            "lang": "fr",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Yurei Scan",
+            "lang": "fr",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Yurei Scan",
+            "lang": "fr",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Yurei Scan",
+            "lang": "fr",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

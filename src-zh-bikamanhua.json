@@ -1,42 +1,106 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:27:14.285610376Z",
+    "generatedAt": "2026-12-05T12:44:14.527065965Z",
     "module": ":src:zh:bikamanhua",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "4cdd8948",
     "sources": [
         {
-            "sourceId": 0,
-            "name": ":src:zh:bikamanhua",
-            "lang": "",
-            "baseUrl": "",
-            "status": "FAIL",
+            "sourceId": 8976260719331701966,
+            "name": "哔咔漫画 (unoriginal)",
+            "lang": "zh",
+            "baseUrl": "https://m.bikamanhua.com",
+            "status": "DOWN",
             "scenarios": [
                 {
-                    "name": "load",
-                    "status": "FAIL",
+                    "name": "metadata",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "Missing extensions-source/src/zh/bikamanhua/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:zh:bikamanhua :src:zh:bikamanhua:dumpHarnessClasspath",
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "connectivity",
+                    "status": "DOWN",
+                    "durationMs": 50,
+                    "message": "the site is unreachable (m.bikamanhua.com: Name or service not known); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: m.bikamanhua.com: Name or service not known"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "popular",
+                    "status": "DOWN",
+                    "durationMs": 3,
+                    "message": "the site is unreachable (m.bikamanhua.com); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: m.bikamanhua.com"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "latest",
+                    "status": "DOWN",
+                    "durationMs": 0,
+                    "message": "the site is unreachable (m.bikamanhua.com); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: m.bikamanhua.com"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "filters",
+                    "status": "PASS",
+                    "durationMs": 2,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "3 filters"
+                    ]
+                },
+                {
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "pages",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:45:44.088669632Z",
+    "comparedTo": "2026-12-04T04:27:14.285610376Z",
     "changes": [
-        {
-            "source": ":src:zh:bikamanhua",
-            "lang": "",
-            "scenario": null,
-            "from": null,
-            "to": "FAIL"
-        },
         {
             "source": "哔咔漫画 (unoriginal)",
             "lang": "zh",
             "scenario": null,
-            "from": "DOWN",
+            "from": null,
+            "to": "DOWN"
+        },
+        {
+            "source": ":src:zh:bikamanhua",
+            "lang": "",
+            "scenario": null,
+            "from": "FAIL",
             "to": null
         }
     ],
