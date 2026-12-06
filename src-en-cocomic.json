@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T12:30:00.529049655Z",
+    "generatedAt": "2026-12-06T12:12:18.480723015Z",
     "module": ":src:en:cocomic",
     "sourceRoot": "",
-    "extensionCommit": "cf65ae94",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 3544369893051520689,
             "name": "Cocomic",
             "lang": "en",
             "baseUrl": "https://cocomic.co",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,40 +22,38 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 870,
+                    "status": "WARN",
+                    "durationMs": 27033,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 504"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 1539,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "The Cheat Batter Takes All -> 59528",
-                        "Adult Reading Club -> 74443",
-                        "Low Tide in Twilight「Official」 -> 5662"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 30014,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 1966,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Yane no Shita no Artemis -> 92018",
-                        "I, the Strongest Demon, Have Regained My Youth?! -> 49996",
-                        "Yasei no Last Boss ga Arawareta! -> 11700"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 30003,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,63 +61,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 5997,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "The Cheat Batter Takes All -> 59528"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 3974,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 105 -> chapter-105",
-                        "Chapter 104 -> chapter-104",
-                        "Chapter 103 -> chapter-103"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 2083,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cocomic.co/wp-content/uploads/2026/11/page_00.jpg",
-                        "https://cdn2.cocomic.co/manga_638600453798366558/0363cc453eda9458e38657d5d83128d2/105.png"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 859,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-26T12:45:06.812583635Z",
+    "comparedTo": "2026-11-29T12:30:00.529049655Z",
     "changes": [
         {
             "source": "Cocomic",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
         },
         {
-            "source": ":src:en:cocomic",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Cocomic",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Cocomic",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Cocomic",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Cocomic",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Cocomic",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Cocomic",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

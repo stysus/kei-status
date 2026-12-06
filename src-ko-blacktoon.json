@@ -1,42 +1,106 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:06:50.525297028Z",
+    "generatedAt": "2026-12-06T12:30:43.865234509Z",
     "module": ":src:ko:blacktoon",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
-            "sourceId": 0,
-            "name": ":src:ko:blacktoon",
-            "lang": "",
-            "baseUrl": "",
-            "status": "FAIL",
+            "sourceId": 7080800841003944426,
+            "name": "블랙툰",
+            "lang": "ko",
+            "baseUrl": "https://blacktoon426.com",
+            "status": "DOWN",
             "scenarios": [
                 {
-                    "name": "load",
-                    "status": "FAIL",
+                    "name": "metadata",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "Missing extensions-source/src/ko/blacktoon/build/harness-classpath.json. Run:\n  ./gradlew -I ../tools/harness.init.gradle.kts -PharnessModule=:src:ko:blacktoon :src:ko:blacktoon:dumpHarnessClasspath",
+                    "message": null,
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "connectivity",
+                    "status": "DOWN",
+                    "durationMs": 454,
+                    "message": "the site is unreachable (blacktoon426.com: No address associated with hostname); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: blacktoon426.com: No address associated with hostname"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "popular",
+                    "status": "DOWN",
+                    "durationMs": 1,
+                    "message": "the site is unreachable (blacktoon426.com); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: blacktoon426.com"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "latest",
+                    "status": "DOWN",
+                    "durationMs": 0,
+                    "message": "the site is unreachable (blacktoon426.com); the source is not at fault",
+                    "notes": [
+                        "java.net.UnknownHostException: blacktoon426.com"
+                    ],
+                    "samples": []
+                },
+                {
+                    "name": "filters",
+                    "status": "PASS",
+                    "durationMs": 1,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "5 filters"
+                    ]
+                },
+                {
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "pages",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:40:26.193886598Z",
+    "comparedTo": "2026-12-05T12:06:50.525297028Z",
     "changes": [
-        {
-            "source": ":src:ko:blacktoon",
-            "lang": "",
-            "scenario": null,
-            "from": null,
-            "to": "FAIL"
-        },
         {
             "source": "블랙툰",
             "lang": "ko",
             "scenario": null,
-            "from": "PASS",
+            "from": null,
+            "to": "DOWN"
+        },
+        {
+            "source": ":src:ko:blacktoon",
+            "lang": "",
+            "scenario": null,
+            "from": "FAIL",
             "to": null
         }
     ],

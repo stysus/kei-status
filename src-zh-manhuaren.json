@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:45:22.587257273Z",
+    "generatedAt": "2026-12-06T12:19:37.379185299Z",
     "module": ":src:zh:manhuaren",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 3616827811449702173,
             "name": "漫画人",
             "lang": "zh",
             "baseUrl": "https://mangaapi.manhuaren.com",
-            "status": "PASS",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 3513,
+                    "durationMs": 1421,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,7 +31,7 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 5172,
+                    "durationMs": 1059,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -43,13 +43,13 @@
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 98,
+                    "durationMs": 54,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "草莓超人 -> /v1/manga/getDetail?mangaId=22330",
-                        "芙兰喜欢的姐姐大人是… -> /v1/manga/getDetail?mangaId=100302",
-                        "南宫世家的齐天大圣 -> /v1/manga/getDetail?mangaId=100178"
+                        "漆黑魔法师 -> /v1/manga/getDetail?mangaId=99789",
+                        "重生使用说明书 -> /v1/manga/getDetail?mangaId=95177",
+                        "无能之战 -> /v1/manga/getDetail?mangaId=89228"
                     ]
                 },
                 {
@@ -65,7 +65,7 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 98,
+                    "durationMs": 48,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -77,7 +77,7 @@
                 {
                     "name": "chapters",
                     "status": "PASS",
-                    "durationMs": 219,
+                    "durationMs": 116,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -89,41 +89,38 @@
                 {
                     "name": "pages",
                     "status": "PASS",
-                    "durationMs": 77,
+                    "durationMs": 44,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "https://manhua1003zjcdn26.cdndm5.com/h/海贼王[one_piece]/海贼王[one_piece]vol1/op01-001.jpg?cid=4761&key=85a425fc8af917ef698c59cc67645c51&type=1",
-                        "https://manhua1003zjcdn26.cdndm5.com/h/海贼王[one_piece]/海贼王[one_piece]vol1/op01-002.jpg?cid=4761&key=85a425fc8af917ef698c59cc67645c51&type=1",
-                        "https://manhua1003zjcdn26.cdndm5.com/h/海贼王[one_piece]/海贼王[one_piece]vol1/op01-003.jpg?cid=4761&key=85a425fc8af917ef698c59cc67645c51&type=1"
+                        "https://manhua1003zjcdn26.cdndm5.com/h/海贼王[one_piece]/海贼王[one_piece]vol1/op01-001.jpg?cid=4761&key=1e858dcad09c04b03723d32bcc6bb52b&type=1",
+                        "https://manhua1003zjcdn26.cdndm5.com/h/海贼王[one_piece]/海贼王[one_piece]vol1/op01-002.jpg?cid=4761&key=1e858dcad09c04b03723d32bcc6bb52b&type=1",
+                        "https://manhua1003zjcdn26.cdndm5.com/h/海贼王[one_piece]/海贼王[one_piece]vol1/op01-003.jpg?cid=4761&key=1e858dcad09c04b03723d32bcc6bb52b&type=1"
                     ]
                 },
                 {
                     "name": "images",
-                    "status": "PASS",
-                    "durationMs": 3013,
+                    "status": "WARN",
+                    "durationMs": 30266,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "page[0] image request failed: SocketTimeoutException: Read timed out",
+                        "page[1] image request failed: SocketTimeoutException: Read timed out",
+                        "page[2] image request failed: SocketTimeoutException: Read timed out"
+                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-04T04:27:08.128441914Z",
+    "comparedTo": "2026-12-05T12:45:22.587257273Z",
     "changes": [
         {
             "source": "漫画人",
             "lang": "zh",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
-        },
-        {
-            "source": ":src:zh:manhuaren",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "scenario": "images",
+            "from": "PASS",
+            "to": "WARN"
         }
     ],
     "throttledHosts": []

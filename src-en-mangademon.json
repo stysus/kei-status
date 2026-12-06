@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:40:32.603438232Z",
+    "generatedAt": "2026-12-06T12:29:12.541412834Z",
     "module": ":src:en:mangademon",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 2900023289777642714,
             "name": "Manga Demon",
             "lang": "en",
             "baseUrl": "https://demonicscans.org",
-            "status": "FAIL",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 382,
+                    "durationMs": 474,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,25 +31,25 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 273,
+                    "durationMs": 231,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "Martial Peak -> %2Fmanga%2FMartial-Peak",
-                        "Pick Me Up -> %2Fmanga%2FPick-Me-Up",
-                        "Magic Emperor -> %2Fmanga%2FMagic-Emperor"
+                        "Martial Peak -> /manga/Martial-Peak",
+                        "Pick Me Up -> /manga/Pick-Me-Up",
+                        "Magic Emperor -> /manga/Magic-Emperor"
                     ]
                 },
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 791,
+                    "durationMs": 816,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "Heavenly Demon Apocalypse -> %2Fmanga%2FHeavenly-Demon-Apocalypse",
-                        "National-Level Big Shots Flock to My ... -> %2Fmanga%2FNational%2525252DLevel-Big-Shots-Flock-to-My-Farm",
-                        "Rise of The Soul-Devouring God -> %2Fmanga%2FRise-of-The-Soul%2525252DDevouring-God"
+                        "Smash -> /manga/Smash",
+                        "The Human Table -> /manga/The-Human-Table",
+                        "The Strongest Manager -> /manga/The-Strongest-Manager"
                     ]
                 },
                 {
@@ -65,39 +65,71 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 266,
+                    "durationMs": 226,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "Martial Peak -> %2Fmanga%2FMartial-Peak"
+                        "Martial Peak -> /manga/Martial-Peak"
                     ]
                 },
                 {
                     "name": "chapters",
-                    "status": "FAIL",
-                    "durationMs": 1,
-                    "message": "Invalid URL host: \"demonicscans.org%2Fmanga%2FMartial-Peak\"",
-                    "notes": [],
-                    "samples": []
+                    "status": "WARN",
+                    "durationMs": 1204,
+                    "message": null,
+                    "notes": [
+                        "duplicate chapter urls: [/chaptered.php?manga=1&chapter=3705]"
+                    ],
+                    "samples": [
+                        "Chapter 3862 -> /chaptered.php?manga=1&chapter=3862",
+                        "Chapter 3861 -> /chaptered.php?manga=1&chapter=3861",
+                        "Chapter 3860 -> /chaptered.php?manga=1&chapter=3860"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no chapters available",
+                    "status": "PASS",
+                    "durationMs": 834,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://cdn.demoniclibs.com/Martial Peak/3862./1.jpg",
+                        "https://cdn.demoniclibs.com/Martial Peak/3862./2.jpg",
+                        "https://cdn.demoniclibs.com/Martial Peak/3862./3.jpg"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 1209,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:39:32.183745337Z",
+    "comparedTo": "2026-12-04T04:40:32.603438232Z",
     "changes": [
         {
             "source": "Manga Demon",
             "lang": "en",
-            "scenario": "latest",
-            "from": "WARN",
+            "scenario": "chapters",
+            "from": "FAIL",
+            "to": "WARN"
+        },
+        {
+            "source": "Manga Demon",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Manga Demon",
+            "lang": "en",
+            "scenario": "images",
+            "from": null,
             "to": "PASS"
         }
     ],

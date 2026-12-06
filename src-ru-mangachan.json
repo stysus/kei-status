@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:39:08.781823439Z",
+    "generatedAt": "2026-12-06T12:16:12.756962351Z",
     "module": ":src:ru:mangachan",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 7,
@@ -22,33 +22,35 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 835,
+                    "status": "PASS",
+                    "durationMs": 913,
                     "message": null,
-                    "notes": [
-                        "home page returned HTTP 502"
-                    ],
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 468,
-                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 631,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Girl the Wild's -> /manga/33-girl-the-wilds.html",
+                        "The Breaker: New waves -> /manga/5335-the-breaker-new-waves.html",
+                        "Monster Musume no Iru Nichijou -> /manga/13614-monster-musume-no-iru-nichijou.html"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 436,
-                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 290,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Evil's Return -> /manga/175133-evils-return.html",
+                        "Oh My Goddess! The Adventures of Mini-Goddess -> /manga/175132-oh-my-goddess-the-adventures-of-mini-goddess.html",
+                        "Yaoyorozu Toriatsukai Setsumeisho -> /manga/175125-yaoyorozu-toriatsukai-setsumeisho.html"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -61,47 +63,74 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 1170,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Girl the Wild's (Шальные девчонки) -> /manga/33-girl-the-wilds.html",
+                        "Mahou Shoujo Fatal Fate (Махо сёдзё фатальная судьба) -> /manga/15007-mahou-shoujo-fatal-fate.html",
+                        "Rise of the Outlaw Tamer and His Wild S-Rank Cat Girl (Восхождение Укротителя-изгоя и его дикой девушки-кошки ранга S) -> /manga/156080-rise-of-the-outlaw-tamer-and-his-wild-s-rank-cat-girl.html"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
+                    "name": "chapters",
+                    "status": "DOWN",
+                    "durationMs": 89,
+                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
                     "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-04T04:27:14.274158790Z",
+    "comparedTo": "2026-12-05T12:39:08.781823439Z",
     "changes": [
         {
             "source": "MangaChan",
             "lang": "ru",
-            "scenario": null,
-            "from": null,
-            "to": "DOWN"
+            "scenario": "connectivity",
+            "from": "WARN",
+            "to": "PASS"
         },
         {
-            "source": ":src:ru:mangachan",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "MangaChan",
+            "lang": "ru",
+            "scenario": "popular",
+            "from": "DOWN",
+            "to": "PASS"
+        },
+        {
+            "source": "MangaChan",
+            "lang": "ru",
+            "scenario": "latest",
+            "from": "DOWN",
+            "to": "PASS"
+        },
+        {
+            "source": "MangaChan",
+            "lang": "ru",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "MangaChan",
+            "lang": "ru",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "DOWN"
         }
     ],
     "throttledHosts": []

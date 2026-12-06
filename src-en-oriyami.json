@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T21:24:12.565261761Z",
+    "generatedAt": "2026-12-06T12:09:24.881956303Z",
     "module": ":src:en:oriyami",
     "sourceRoot": "",
-    "extensionCommit": "c5803ad5",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 3786594066286839843,
             "name": "OriYami",
             "lang": "en",
             "baseUrl": "https://oriyami.com",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,7 +23,7 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 980,
+                    "durationMs": 14821,
                     "message": null,
                     "notes": [],
                     "samples": []
@@ -31,31 +31,31 @@
                 {
                     "name": "popular",
                     "status": "PASS",
-                    "durationMs": 809,
+                    "durationMs": 73,
                     "message": null,
                     "notes": [],
                     "samples": [
                         "Daily Chaldea -> daily-chaldea",
                         "Martial Peak -> martial-peak",
-                        "Fabulous Beasts -> fabulous-beasts"
+                        "Chiikawa: Nanka Chiisakute Kawaii Yatsu (Webcomic Pages) -> chiikawa-nanka-chiisakute-kawaii-yatsu-webcomic-pages"
                     ]
                 },
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 732,
+                    "durationMs": 570,
                     "message": null,
                     "notes": [],
                     "samples": [
-                        "Real Man -> real-man",
-                        "Munou Na Mamahaha Desu Ga, Kazoku No Dekiai Ga Tomarimasen! -> munou-na-mamahaha-desu-ga-kazoku-no-dekiai-ga-tomarimasen",
-                        "Primal Hunter -> primal-hunter"
+                        "The Remarried Empress -> the-remarried-empress",
+                        "Ryuu: Ron -> ryuu-ron",
+                        "All Hail The Sect Leader -> all-hail-the-sect-leader"
                     ]
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 2,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -64,62 +64,64 @@
                 },
                 {
                     "name": "search",
-                    "status": "PASS",
-                    "durationMs": 704,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Daily Chaldea -> daily-chaldea"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 19400,
+                    "message": "the site's origin server is not responding (HTTP 522); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 522"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 966,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Chapter 2770 -> daily-chaldea/chapter-2770",
-                        "Chapter 2769 -> daily-chaldea/chapter-2769",
-                        "Chapter 2768 -> daily-chaldea/chapter-2768"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 19676,
+                    "message": "the site's origin server is not responding (HTTP 522); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 522"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 632,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn.oriyami.com/manga/daily-chaldea/2770/JPEG/42860965.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 899,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no chapters available",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-30T14:01:26.052882075Z",
+    "comparedTo": "2026-12-01T21:24:12.565261761Z",
     "changes": [
         {
             "source": "OriYami",
             "lang": "en",
-            "scenario": "connectivity",
-            "from": "WARN",
-            "to": "PASS"
+            "scenario": "search",
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
             "source": "OriYami",
             "lang": "en",
-            "scenario": "latest",
-            "from": "DOWN",
-            "to": "PASS"
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "OriYami",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "OriYami",
+            "lang": "en",
+            "scenario": "images",
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

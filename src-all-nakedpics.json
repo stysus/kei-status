@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:21:04.109165219Z",
+    "generatedAt": "2026-12-06T12:08:33.471828729Z",
     "module": ":src:all:nakedpics",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 6711216111994206341,
             "name": "NakedPics",
             "lang": "all",
             "baseUrl": "https://hotnakedwomen.com",
-            "status": "PASS",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 181,
+                    "status": "WARN",
+                    "durationMs": 534,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 403"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 17,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Hot amateur blonde Kennedy gets naked to show her breasts and bald pussy -> /gals/hot-amateur-blonde-kennedy-gets-naked-to-show-her-breasts-and-bald-pussy-29994296/",
-                        "Tanned Russian girl and beautiful friend come to guy for anal threesome -> /gals/tanned-russian-girl-and-beautiful-friend-come-to-guy-for-anal-threesome-31486675/",
-                        "Asian mom Meg shows her small breasts and trimmed pussy as well -> /gals/asian-mom-meg-shows-her-small-breasts-and-trimmed-pussy-as-well-49545009/"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 225,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 6,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Femjoy starring Anneth Nude Pics -> /gals/femjoy-starring-anneth-nude-pics-12421230/",
-                        "Femjoy starring Niki Meow Hot Porn Pics -> /gals/femjoy-starring-niki-meow-hot-porn-pics-12498237/",
-                        "Femjoy featuring Emi Mur XXX Pictures -> /gals/femjoy-featuring-emi-mur-xxx-pictures-12613348/"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 93,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,98 +61,82 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 990,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Hot amateur blonde Kennedy gets naked to show her breasts and bald pussy -> /gals/hot-amateur-blonde-kennedy-gets-naked-to-show-her-breasts-and-bald-pussy-29994296/"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 21,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Gallery -> /gals/hot-amateur-blonde-kennedy-gets-naked-to-show-her-breasts-and-bald-pussy-29994296/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 923,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdni.hotnakedwomen.com/1280/7/234/29994296/29994296_005_e532.jpg",
-                        "https://cdni.hotnakedwomen.com/1280/7/234/29994296/29994296_009_bb22.jpg",
-                        "https://cdni.hotnakedwomen.com/1280/7/234/29994296/29994296_013_964b.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 98,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-01T21:24:01.403751565Z",
+    "comparedTo": "2026-12-05T12:21:04.109165219Z",
     "changes": [
         {
             "source": "NakedPics",
             "lang": "all",
             "scenario": "connectivity",
-            "from": "WARN",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "WARN"
         },
         {
             "source": "NakedPics",
             "lang": "all",
             "scenario": "popular",
-            "from": "BLOCKED",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
             "source": "NakedPics",
             "lang": "all",
             "scenario": "latest",
-            "from": "BLOCKED",
-            "to": "PASS"
-        },
-        {
-            "source": "NakedPics",
-            "lang": "all",
-            "scenario": "search",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "BLOCKED"
         },
         {
             "source": "NakedPics",
             "lang": "all",
             "scenario": "chapters",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "NakedPics",
+            "lang": "all",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "NakedPics",
             "lang": "all",
             "scenario": "pages",
-            "from": "SKIP",
-            "to": "PASS"
+            "from": "PASS",
+            "to": "SKIP"
         },
         {
             "source": "NakedPics",
             "lang": "all",
             "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

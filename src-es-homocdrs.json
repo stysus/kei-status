@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:28:24.216829917Z",
+    "generatedAt": "2026-12-06T12:09:16.892620119Z",
     "module": ":src:es:homocdrs",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
-            "sourceId": 9152760302020017063,
+            "sourceId": 4240915782000403343,
             "name": "HOMOcdrs",
             "lang": "es",
-            "baseUrl": "https://homocdrscan.blogspot.com",
-            "status": "THROTTLED",
+            "baseUrl": "https://hmcdrscan.site",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,20 +22,22 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "THROTTLED",
-                    "durationMs": 7321,
-                    "message": "the site is rate-limiting this sweep (HTTP 429); the source was not checked",
+                    "status": "WARN",
+                    "durationMs": 644,
+                    "message": null,
                     "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 429"
+                        "home page returned HTTP 403"
                     ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "homocdrscan.blogspot.com answered HTTP 429 earlier in this run",
-                    "notes": [],
+                    "status": "WARN",
+                    "durationMs": 279,
+                    "message": null,
+                    "notes": [
+                        "returned an empty list"
+                    ],
                     "samples": []
                 },
                 {
@@ -48,11 +50,13 @@
                 },
                 {
                     "name": "filters",
-                    "status": "SKIP",
+                    "status": "PASS",
                     "durationMs": 0,
-                    "message": "homocdrscan.blogspot.com answered HTTP 429 earlier in this run",
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "3 filters"
+                    ]
                 },
                 {
                     "name": "chapters",
@@ -81,24 +85,22 @@
             ]
         }
     ],
-    "comparedTo": "2026-12-04T04:27:14.247473886Z",
+    "comparedTo": "2026-12-05T12:28:24.216829917Z",
     "changes": [
         {
             "source": "HOMOcdrs",
             "lang": "es",
             "scenario": null,
             "from": null,
-            "to": "THROTTLED"
+            "to": "WARN"
         },
         {
-            "source": ":src:es:homocdrs",
-            "lang": "",
+            "source": "HOMOcdrs",
+            "lang": "es",
             "scenario": null,
-            "from": "FAIL",
+            "from": "THROTTLED",
             "to": null
         }
     ],
-    "throttledHosts": [
-        "homocdrscan.blogspot.com"
-    ]
+    "throttledHosts": []
 }

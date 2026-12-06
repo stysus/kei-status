@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:39:28.614301458Z",
+    "generatedAt": "2026-12-06T12:15:21.595095125Z",
     "module": ":src:pt:galaxscanlator",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 5553519415877811746,
             "name": "GALAX Scans",
             "lang": "pt-BR",
             "baseUrl": "https://galaxscanlator.blogspot.com",
-            "status": "WARN",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,27 +23,25 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 109,
+                    "durationMs": 143,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 79,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Savage Hero -> /2024/01/savage-hero.html?m=1",
-                        "Uragirareta S Rank Boukensha no Ore wa -> /2024/01/uragirareta-s-rank-boukensha-no-ore-wa.html?m=1",
-                        "Shinka no Mi: Shiranai Uchi ni Kachigumi Jinsei -> /2024/01/shinka-no-mi-shiranai-uchi-ni-kachigumi.html?m=1"
-                    ]
+                    "status": "FAIL",
+                    "durationMs": 100,
+                    "message": "NullPointerException at ZeistManga.parsePopularManga(ZeistManga.kt:68)",
+                    "notes": [
+                        "java.lang.NullPointerException: <no message>"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
                     "status": "PASS",
-                    "durationMs": 84,
+                    "durationMs": 481,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -55,7 +53,7 @@
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -65,7 +63,7 @@
                 {
                     "name": "search",
                     "status": "PASS",
-                    "durationMs": 368,
+                    "durationMs": 315,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -75,7 +73,7 @@
                 {
                     "name": "chapters",
                     "status": "PASS",
-                    "durationMs": 1658,
+                    "durationMs": 1173,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -87,7 +85,7 @@
                 {
                     "name": "pages",
                     "status": "WARN",
-                    "durationMs": 352,
+                    "durationMs": 303,
                     "message": null,
                     "notes": [
                         "page list is empty"
@@ -105,28 +103,14 @@
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:46:48.956678590Z",
+    "comparedTo": "2026-12-04T04:39:28.614301458Z",
     "changes": [
         {
             "source": "GALAX Scans",
             "lang": "pt-BR",
-            "scenario": "chapters",
-            "from": "DOWN",
-            "to": "PASS"
-        },
-        {
-            "source": "GALAX Scans",
-            "lang": "pt-BR",
-            "scenario": "pages",
-            "from": "SKIP",
-            "to": "WARN"
-        },
-        {
-            "source": "GALAX Scans",
-            "lang": "pt-BR",
-            "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "FAIL"
         }
     ],
     "throttledHosts": []

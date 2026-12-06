@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:20:41.907761487Z",
+    "generatedAt": "2026-12-06T12:22:46.053343523Z",
     "module": ":src:zh:manhuamanga",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 325122966187249774,
             "name": "漫画manga",
             "lang": "zh",
             "baseUrl": "https://www.mh03.com",
-            "status": "DOWN",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,33 +22,35 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "DOWN",
-                    "durationMs": 30282,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 991,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 30005,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 684,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "一人之下 -> /comic_yirenzhixia.html",
+                        "大奉打更人 -> /comic_dafengdagengren.html",
+                        "精卫 -> /comic_jingwei.html"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 30001,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
-                    "notes": [
-                        "java.net.SocketTimeoutException: timeout"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 715,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "罗斯玛丽的苏醒 -> /comic_luosimalidesuxing.html",
+                        "异狱暴君：我的... -> /comic_yiyubaojunwodeyingzinengwuxianjinhua.html",
+                        "密探的魔教生活 -> /comic_mitandemojiaoshenghuo.html"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -61,82 +63,101 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 564,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "一人之下 -> /comic_yirenzhixia.html",
+                        "一人之下番外·... -> /comic_yirenzhixiafanwaixiutie.html"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 198,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "最新公告 -> /chapter_13871_2070970.html",
+                        "公告 -> /chapter_13871_1346833.html",
+                        "767 坦率 -> /chapter_13871_1346570.html"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 435,
+                    "message": null,
                     "notes": [],
+                    "samples": [
+                        "https://manhua.5um.net/colafm/yirenzhixia/824/075ff1e6cb65ef829ac9e1e76f9d4a40.webp"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "WARN",
+                    "durationMs": 747,
+                    "message": null,
+                    "notes": [
+                        "page[0] image bytes did not decode ('text/html; charset=utf-8')"
+                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-27T13:06:52.636690573Z",
+    "comparedTo": "2026-12-05T12:20:41.907761487Z",
     "changes": [
         {
             "source": "漫画manga",
             "lang": "zh",
             "scenario": "connectivity",
-            "from": "PASS",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "漫画manga",
             "lang": "zh",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "漫画manga",
             "lang": "zh",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "DOWN"
-        },
-        {
-            "source": "漫画manga",
-            "lang": "zh",
-            "scenario": "chapters",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "DOWN",
+            "to": "PASS"
         },
         {
             "source": "漫画manga",
             "lang": "zh",
             "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "漫画manga",
+            "lang": "zh",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
         },
         {
             "source": "漫画manga",
             "lang": "zh",
             "scenario": "pages",
-            "from": "PASS",
-            "to": "SKIP"
+            "from": "SKIP",
+            "to": "PASS"
         },
         {
             "source": "漫画manga",
             "lang": "zh",
             "scenario": "images",
-            "from": "WARN",
-            "to": null
+            "from": null,
+            "to": "WARN"
         }
     ],
     "throttledHosts": []

@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:39:40.525746640Z",
+    "generatedAt": "2026-12-06T12:31:59.748462862Z",
     "module": ":src:pt:mangotoons",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 8989984812354857153,
             "name": "Mango Toons",
             "lang": "pt-BR",
             "baseUrl": "https://mangotoons.com",
-            "status": "DOWN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,28 +23,28 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 397,
+                    "durationMs": 798,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 340,
-                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
+                    "status": "BLOCKED",
+                    "durationMs": 501,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
                     "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
                     ],
                     "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 427,
-                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
+                    "status": "BLOCKED",
+                    "durationMs": 164,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
                     "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
                     ],
                     "samples": []
                 },
@@ -85,49 +85,21 @@
             ]
         }
     ],
-    "comparedTo": "2026-11-29T12:42:57.423494327Z",
+    "comparedTo": "2026-12-04T04:39:40.525746640Z",
     "changes": [
         {
             "source": "Mango Toons",
             "lang": "pt-BR",
             "scenario": "popular",
-            "from": "PASS",
-            "to": "DOWN"
+            "from": "DOWN",
+            "to": "BLOCKED"
         },
         {
             "source": "Mango Toons",
             "lang": "pt-BR",
             "scenario": "latest",
-            "from": "PASS",
-            "to": "DOWN"
-        },
-        {
-            "source": "Mango Toons",
-            "lang": "pt-BR",
-            "scenario": "chapters",
-            "from": "PASS",
-            "to": "SKIP"
-        },
-        {
-            "source": "Mango Toons",
-            "lang": "pt-BR",
-            "scenario": "search",
-            "from": "PASS",
-            "to": "SKIP"
-        },
-        {
-            "source": "Mango Toons",
-            "lang": "pt-BR",
-            "scenario": "pages",
-            "from": "PASS",
-            "to": "SKIP"
-        },
-        {
-            "source": "Mango Toons",
-            "lang": "pt-BR",
-            "scenario": "images",
-            "from": "PASS",
-            "to": null
+            "from": "DOWN",
+            "to": "BLOCKED"
         }
     ],
     "throttledHosts": []

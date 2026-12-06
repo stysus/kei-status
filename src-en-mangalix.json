@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:26:12.617477771Z",
+    "generatedAt": "2026-12-06T12:07:57.971122128Z",
     "module": ":src:en:mangalix",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 2280035516075993115,
             "name": "MangaLix",
             "lang": "en",
             "baseUrl": "https://mangalix.com",
-            "status": "DOWN",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,38 +22,32 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 19731,
+                    "status": "PASS",
+                    "durationMs": 714,
                     "message": null,
-                    "notes": [
-                        "home page returned HTTP 522"
-                    ],
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 19754,
-                    "message": "the site's origin server is not responding (HTTP 522); the source is not at fault",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 522"
-                    ],
+                    "status": "FAIL",
+                    "durationMs": 352,
+                    "message": "Manga catalog not found",
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 19670,
-                    "message": "the site's origin server is not responding (HTTP 522); the source is not at fault",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 522"
-                    ],
+                    "status": "FAIL",
+                    "durationMs": 996,
+                    "message": "Manga catalog not found",
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -87,21 +81,28 @@
             ]
         }
     ],
-    "comparedTo": "2026-12-04T04:27:08.071363153Z",
+    "comparedTo": "2026-12-05T12:26:12.617477771Z",
     "changes": [
         {
             "source": "MangaLix",
             "lang": "en",
-            "scenario": null,
-            "from": null,
-            "to": "DOWN"
+            "scenario": "connectivity",
+            "from": "WARN",
+            "to": "PASS"
         },
         {
-            "source": ":src:en:mangalix",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "MangaLix",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "DOWN",
+            "to": "FAIL"
+        },
+        {
+            "source": "MangaLix",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "DOWN",
+            "to": "FAIL"
         }
     ],
     "throttledHosts": []

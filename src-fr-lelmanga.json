@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:29:22.362261127Z",
+    "generatedAt": "2026-12-06T12:18:06.383360090Z",
     "module": ":src:fr:lelmanga",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 8647761747185981431,
             "name": "Lelmanga",
             "lang": "fr",
             "baseUrl": "https://www.lelmanga.com",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,34 +23,30 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 528,
+                    "durationMs": 400,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 1601,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "One Piece -> /manga/one-piece",
-                        "Jujutsu Kaisen -> /manga/jujutsu-kaisen",
-                        "One Punch Man -> /manga/one-punch-man"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 30005,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 1269,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Digimon Dreamers -> /manga/digimon-dreamers",
-                        "Shiokaze to Ryuu no Sumika -> /manga/shiokaze-to-ryuu-no-sumika",
-                        "Violet Blooming In Patronage -> /manhwa/violet-blooming-in-patronage"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 30001,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
+                    "notes": [
+                        "java.net.SocketTimeoutException: timeout"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,66 +59,74 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 1196,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "One Piece -> /manga/one-piece",
-                        "One Piece: Ace’s Story -> /manga/one-piece-aces-story",
-                        "Shards Of A Broken Glass Slipper -> /manhwa/shards-of-a-broken-glass-slipper"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 210,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapitre 1201 -> /one-piece-1201",
-                        "Chapitre 1200 -> /one-piece-1200",
-                        "Chapitre 1199 -> /one-piece-1199"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 134,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://www.lelmanga.com/wp-content/uploads/2026/12/one-piece-1201-update-20261203201043-vwjr6z/001.webp?lmv=1796328643",
-                        "https://www.lelmanga.com/wp-content/uploads/2026/12/one-piece-1201-update-20261203201043-vwjr6z/002.webp?lmv=1796328643",
-                        "https://www.lelmanga.com/wp-content/uploads/2026/12/one-piece-1201-update-20261203201043-vwjr6z/003.webp?lmv=1796328643"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 136,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-04T04:27:08.092726116Z",
+    "comparedTo": "2026-12-05T12:29:22.362261127Z",
     "changes": [
         {
             "source": "Lelmanga",
             "lang": "fr",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
         },
         {
-            "source": ":src:fr:lelmanga",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Lelmanga",
+            "lang": "fr",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Lelmanga",
+            "lang": "fr",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Lelmanga",
+            "lang": "fr",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Lelmanga",
+            "lang": "fr",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Lelmanga",
+            "lang": "fr",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

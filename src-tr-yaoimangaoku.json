@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-26T12:57:57.248883880Z",
+    "generatedAt": "2026-12-06T12:12:02.665481951Z",
     "module": ":src:tr:yaoimangaoku",
     "sourceRoot": "",
-    "extensionCommit": "5244cf49",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 4161874521076039470,
             "name": "Yaoi Manga Oku",
             "lang": "tr",
             "baseUrl": "https://yaoimangaoku.net",
-            "status": "DOWN",
+            "status": "FAIL",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,38 +22,36 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "DOWN",
-                    "durationMs": 97,
-                    "message": "the site's TLS/SSL certificate is invalid or the connection was rejected; the source is not at fault",
-                    "notes": [
-                        "javax.net.ssl.SSLHandshakeException: (handshake_failure) Received fatal alert: handshake_failure"
-                    ],
+                    "status": "PASS",
+                    "durationMs": 486,
+                    "message": null,
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "DOWN",
-                    "durationMs": 13,
-                    "message": "the site's TLS/SSL certificate is invalid or the connection was rejected; the source is not at fault",
+                    "status": "FAIL",
+                    "durationMs": 820,
+                    "message": "\\n not found: limit=0 content=…",
                     "notes": [
-                        "javax.net.ssl.SSLHandshakeException: (handshake_failure) Received fatal alert: handshake_failure"
+                        "java.io.IOException: unexpected end of stream on https://yaoimangaoku.net/..."
                     ],
                     "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "DOWN",
-                    "durationMs": 8,
-                    "message": "the site's TLS/SSL certificate is invalid or the connection was rejected; the source is not at fault",
+                    "status": "FAIL",
+                    "durationMs": 505,
+                    "message": "\\n not found: limit=0 content=…",
                     "notes": [
-                        "javax.net.ssl.SSLHandshakeException: (handshake_failure) Received fatal alert: handshake_failure"
+                        "java.io.IOException: unexpected end of stream on https://yaoimangaoku.net/..."
                     ],
                     "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -87,7 +85,29 @@
             ]
         }
     ],
-    "comparedTo": "2026-11-25T13:20:33.278895249Z",
-    "changes": [],
+    "comparedTo": "2026-11-26T12:57:57.248883880Z",
+    "changes": [
+        {
+            "source": "Yaoi Manga Oku",
+            "lang": "tr",
+            "scenario": "connectivity",
+            "from": "DOWN",
+            "to": "PASS"
+        },
+        {
+            "source": "Yaoi Manga Oku",
+            "lang": "tr",
+            "scenario": "popular",
+            "from": "DOWN",
+            "to": "FAIL"
+        },
+        {
+            "source": "Yaoi Manga Oku",
+            "lang": "tr",
+            "scenario": "latest",
+            "from": "DOWN",
+            "to": "FAIL"
+        }
+    ],
     "throttledHosts": []
 }

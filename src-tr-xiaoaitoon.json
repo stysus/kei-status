@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T14:21:31.171886849Z",
+    "generatedAt": "2026-12-06T12:18:20.090532513Z",
     "module": ":src:tr:xiaoaitoon",
     "sourceRoot": "",
-    "extensionCommit": "0793b1b5",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 3151409498215291942,
@@ -23,34 +23,30 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 1115,
+                    "durationMs": 1090,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 767,
+                    "status": "WARN",
+                    "durationMs": 227,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Sahne Arkası -> /manga/sahne-arkasi/",
-                        "Ustalık Eseri -> /manga/peace-of-god/",
-                        "Aşağılık Biri -> /manga/mangjong/"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 741,
+                    "status": "WARN",
+                    "durationMs": 220,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Unchanged Man -> /manga/unchanged-man/",
-                        "Aşağılık Biri -> /manga/mangjong/",
-                        "Mutlu Beraberlik -> /manga/happy-twogether/"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,62 +59,74 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 606,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Sahne Arkası -> /manga/sahne-arkasi/"
-                    ]
-                },
-                {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 1014,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "🔒 Bölüm 49.5 Özel Bölüm: Omegaverse 2 -> /manga/sahne-arkasi/bolum-49-5/",
-                        "🔒 Bölüm 49 -> /manga/sahne-arkasi/bolum-49/",
-                        "🔒 Bölüm 48 -> /manga/sahne-arkasi/bolum-48/"
-                    ]
-                },
-                {
-                    "name": "pages",
-                    "status": "WARN",
-                    "durationMs": 504,
-                    "message": null,
-                    "notes": [
-                        "page list is empty"
-                    ],
                     "samples": []
                 },
                 {
-                    "name": "images",
-                    "status": "PASS",
+                    "name": "search",
+                    "status": "SKIP",
                     "durationMs": 0,
-                    "message": null,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "pages",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-29T12:04:37.460778675Z",
+    "comparedTo": "2026-11-30T14:21:31.171886849Z",
     "changes": [
         {
             "source": "Xiaoaitoon",
             "lang": "tr",
-            "scenario": null,
-            "from": null,
+            "scenario": "popular",
+            "from": "PASS",
             "to": "WARN"
         },
         {
-            "source": ":src:tr:xiaoaitoon",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Xiaoaitoon",
+            "lang": "tr",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Xiaoaitoon",
+            "lang": "tr",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Xiaoaitoon",
+            "lang": "tr",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Xiaoaitoon",
+            "lang": "tr",
+            "scenario": "pages",
+            "from": "WARN",
+            "to": "SKIP"
+        },
+        {
+            "source": "Xiaoaitoon",
+            "lang": "tr",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

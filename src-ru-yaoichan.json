@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:17:20.761270858Z",
+    "generatedAt": "2026-12-06T12:18:44.368729221Z",
     "module": ":src:ru:yaoichan",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 2466512768990363955,
@@ -22,18 +22,18 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 874,
-                    "message": null,
+                    "status": "DOWN",
+                    "durationMs": 31256,
+                    "message": "the site is unreachable (timeout); the source is not at fault",
                     "notes": [
-                        "home page returned HTTP 502"
+                        "java.net.SocketTimeoutException: timeout"
                     ],
                     "samples": []
                 },
                 {
                     "name": "popular",
                     "status": "DOWN",
-                    "durationMs": 417,
+                    "durationMs": 308,
                     "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
                     "notes": [
                         "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
@@ -43,17 +43,17 @@
                 {
                     "name": "latest",
                     "status": "DOWN",
-                    "durationMs": 30420,
-                    "message": "the site is unreachable (timeout); the source is not at fault",
+                    "durationMs": 156,
+                    "message": "the site's origin server is not responding (HTTP 502); the source is not at fault",
                     "notes": [
-                        "java.net.SocketTimeoutException: timeout"
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 502"
                     ],
                     "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 0,
+                    "durationMs": 1,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -87,7 +87,15 @@
             ]
         }
     ],
-    "comparedTo": "2026-12-04T04:37:08.932628793Z",
-    "changes": [],
+    "comparedTo": "2026-12-05T12:17:20.761270858Z",
+    "changes": [
+        {
+            "source": "YaoiChan",
+            "lang": "ru",
+            "scenario": "connectivity",
+            "from": "WARN",
+            "to": "DOWN"
+        }
+    ],
     "throttledHosts": []
 }

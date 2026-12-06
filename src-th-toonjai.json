@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:17:47.944864182Z",
+    "generatedAt": "2026-12-06T12:21:33.064480449Z",
     "module": ":src:th:toonjai",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 4083371529884897098,
             "name": "Toonjai",
             "lang": "th",
             "baseUrl": "https://toonjai.com",
-            "status": "WARN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,40 +22,38 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 422,
+                    "status": "WARN",
+                    "durationMs": 526,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 403"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 814,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Jinx (Mingwa) - จิงซ์ -> /content/jinx",
-                        "Blossom Under the Sun's Night - บุปผาใต้คืนตะวันฉาย -> /content/blossom-under-the-suns-night",
-                        "Codename Anastasia - รหัสลับอนาสตาเซีย -> /content/codename-anastasia"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 216,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 329,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Assassin Lawyer - ทนายสายนักฆ่า -> /content/assassin-lawyer",
-                        "Bodyguard of the Young Lady - บอดี้การ์ดลับของคุณหนู -> /content/bodyguard-of-the-young-lady",
-                        "Collection of One-shots (Yandere) - รวมเรื่องสั้นสาวคลั่งรักยันเดเระ -> /content/collection-of-one-shots-yandere"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 206,
+                    "message": "the site refused the request (HTTP 403); typically geo-blocking or bot rejection, though a chapters/pages 403 can be hotlink protection",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 403"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 0,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,100 +61,82 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 695,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Jinx (Mingwa) - จิงซ์ -> /content/jinx",
-                        "Love Jinx - จินซ์แห่งความรัก -> /content/love-jinx",
-                        "How to Break a Jinx - วิธีแก้จิงซ์ของหัวใจ -> /content/how-to-break-a-jinx"
-                    ]
-                },
-                {
                     "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 322,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "🔒 ตอนที่ 102 END -> /content/jinx/episode/102",
-                        "🔒 ตอนที่ 101 -> /content/jinx/episode/101",
-                        "🔒 ตอนที่ 100 -> /content/jinx/episode/100"
-                    ]
-                },
-                {
-                    "name": "pages",
-                    "status": "WARN",
+                    "status": "SKIP",
                     "durationMs": 0,
-                    "message": null,
-                    "notes": [
-                        "page list is empty"
-                    ],
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
                     "samples": []
                 },
                 {
-                    "name": "images",
-                    "status": "PASS",
+                    "name": "search",
+                    "status": "SKIP",
                     "durationMs": 0,
-                    "message": null,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
+                },
+                {
+                    "name": "pages",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-20T12:10:41.885304241Z",
+    "comparedTo": "2026-12-05T12:17:47.944864182Z",
     "changes": [
         {
             "source": "Toonjai",
             "lang": "th",
             "scenario": "connectivity",
-            "from": "WARN",
-            "to": "PASS"
-        },
-        {
-            "source": "Toonjai",
-            "lang": "th",
-            "scenario": "popular",
-            "from": "BLOCKED",
-            "to": "PASS"
-        },
-        {
-            "source": "Toonjai",
-            "lang": "th",
-            "scenario": "latest",
-            "from": "BLOCKED",
-            "to": "PASS"
-        },
-        {
-            "source": "Toonjai",
-            "lang": "th",
-            "scenario": "search",
-            "from": "SKIP",
-            "to": "PASS"
-        },
-        {
-            "source": "Toonjai",
-            "lang": "th",
-            "scenario": "chapters",
-            "from": "SKIP",
-            "to": "PASS"
-        },
-        {
-            "source": "Toonjai",
-            "lang": "th",
-            "scenario": "pages",
-            "from": "SKIP",
+            "from": "PASS",
             "to": "WARN"
         },
         {
             "source": "Toonjai",
             "lang": "th",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "Toonjai",
+            "lang": "th",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "Toonjai",
+            "lang": "th",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Toonjai",
+            "lang": "th",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Toonjai",
+            "lang": "th",
+            "scenario": "pages",
+            "from": "WARN",
+            "to": "SKIP"
+        },
+        {
+            "source": "Toonjai",
+            "lang": "th",
             "scenario": "images",
-            "from": null,
-            "to": "PASS"
+            "from": "PASS",
+            "to": null
         }
     ],
     "throttledHosts": []

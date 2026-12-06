@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:31:53.178095996Z",
+    "generatedAt": "2026-12-06T12:16:16.962954957Z",
     "module": ":src:id:sektedoujin",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 7949854430526190429,
             "name": "Sekte Doujin",
             "lang": "id",
             "baseUrl": "https://sektedoujin.cc",
-            "status": "PASS",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -23,34 +23,30 @@
                 {
                     "name": "connectivity",
                     "status": "PASS",
-                    "durationMs": 281,
+                    "durationMs": 405,
                     "message": null,
                     "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 509,
+                    "status": "WARN",
+                    "durationMs": 173,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Secret Class -> /manga/secret-class/",
-                        "Stepmothers Friends -> /manga/stepmothers-friends/",
-                        "MILF Hunting In Another World -> /manga/milf-hunting-in-another-world/"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 271,
+                    "status": "WARN",
+                    "durationMs": 157,
                     "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Your Mom Is the Best -> /manga/your-mom-is-the-best/",
-                        "Mother and Daughters Home -> /manga/mother-and-daughters-home/",
-                        "Living With My Teacher! -> /manga/living-with-my-teacher/"
-                    ]
+                    "notes": [
+                        "returned an empty list"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,65 +59,74 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 755,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Secret Class -> /manga/secret-class/",
-                        "Secret Class Uncen -> /manga/secret-class-uncen/"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 215,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Chapter 324 -> /secret-class-chapter-324/",
-                        "Chapter 323 -> /secret-class-chapter-323/",
-                        "Chapter 322 -> /secret-class-chapter-322/"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 165,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://cdn-2.uqni.net/users/25/2026/11/00-736253.jpeg",
-                        "https://cdn-2.uqni.net/users/25/2026/11/1-408552.jpeg",
-                        "https://cdn-2.uqni.net/users/25/2026/11/2-795338.jpeg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 928,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-04T04:27:08.097770162Z",
+    "comparedTo": "2026-12-05T12:31:53.178095996Z",
     "changes": [
         {
             "source": "Sekte Doujin",
             "lang": "id",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "WARN"
         },
         {
-            "source": ":src:id:sektedoujin",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Sekte Doujin",
+            "lang": "id",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "WARN"
+        },
+        {
+            "source": "Sekte Doujin",
+            "lang": "id",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Sekte Doujin",
+            "lang": "id",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Sekte Doujin",
+            "lang": "id",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Sekte Doujin",
+            "lang": "id",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T12:45:07.789126968Z",
+    "generatedAt": "2026-12-06T12:13:27.666992419Z",
     "module": ":src:en:wildtoon",
     "sourceRoot": "",
-    "extensionCommit": "4cdd8948",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 4082152694771839662,
             "name": "Wildtoon",
             "lang": "en",
             "baseUrl": "https://wildtoon.com",
-            "status": "WARN",
+            "status": "BLOCKED",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,35 +22,33 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 25162,
-                    "message": null,
-                    "notes": [],
+                    "status": "BLOCKED",
+                    "durationMs": 33777,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from wildtoon.com (HTTP 403)"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 8069,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "The Boss’s Wife (Official) -> /webtoon/the-bosss-wife-official/",
-                        "Power Play (Siren) (Official) -> /webtoon/power-play-siren-official/",
-                        "Synced for Pleasure (Official) -> /webtoon/synced-for-pleasure-official/"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 22,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from wildtoon.com (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 8472,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Five Girls, One Dorm -> /webtoon/five-girls-one-dorm/",
-                        "Mojo Leveling (Uncensored) -> /webtoon/mojo-leveling-uncensored/",
-                        "Hot Serve (Uncensored) -> /webtoon/hot-serve-uncensored/"
-                    ]
+                    "status": "BLOCKED",
+                    "durationMs": 15,
+                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from wildtoon.com (HTTP 403)"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
@@ -63,64 +61,82 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 9670,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "The Boss’s Wife (Official) -> /webtoon/the-bosss-wife-official/"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "WARN",
-                    "durationMs": 6756,
-                    "message": null,
-                    "notes": [
-                        "duplicate chapter urls: [/the-bosss-wife-official-chapter-47/, /the-bosss-wife-official-chapter-48/, /the-bosss-wife-official-chapter-49/]"
-                    ],
-                    "samples": [
-                        "Chapter 81 -> /the-bosss-wife-official-chapter-81/",
-                        "Chapter 82 -> /the-bosss-wife-official-chapter-82/",
-                        "Chapter 80 -> /the-bosss-wife-official-chapter-80/"
-                    ]
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
+                    "notes": [],
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 1104,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "https://wildtoon.com/wp-content/uploads/focus/en_03/the-bosss-wife-official/chapter-81/0001.jpg",
-                        "https://wildtoon.com/wp-content/uploads/focus/en_03/the-bosss-wife-official/chapter-81/0002.jpg",
-                        "https://wildtoon.com/wp-content/uploads/focus/en_03/the-bosss-wife-official/chapter-81/0003.jpg"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "WARN",
-                    "durationMs": 701,
-                    "message": null,
-                    "notes": [
-                        "page[0] image returned HTTP 404",
-                        "page[1] image returned HTTP 404",
-                        "page[2] image returned HTTP 404"
-                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-30T14:05:36.037748771Z",
+    "comparedTo": "2026-12-05T12:45:07.789126968Z",
     "changes": [
         {
             "source": "Wildtoon",
             "lang": "en",
-            "scenario": "images",
+            "scenario": "connectivity",
             "from": "PASS",
-            "to": "WARN"
+            "to": "BLOCKED"
+        },
+        {
+            "source": "Wildtoon",
+            "lang": "en",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "Wildtoon",
+            "lang": "en",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "BLOCKED"
+        },
+        {
+            "source": "Wildtoon",
+            "lang": "en",
+            "scenario": "chapters",
+            "from": "WARN",
+            "to": "SKIP"
+        },
+        {
+            "source": "Wildtoon",
+            "lang": "en",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Wildtoon",
+            "lang": "en",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Wildtoon",
+            "lang": "en",
+            "scenario": "images",
+            "from": "WARN",
+            "to": null
         }
     ],
     "throttledHosts": []

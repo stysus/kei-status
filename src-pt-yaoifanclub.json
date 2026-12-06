@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T14:19:47.722073208Z",
+    "generatedAt": "2026-12-06T12:17:12.479048807Z",
     "module": ":src:pt:yaoifanclub",
     "sourceRoot": "",
-    "extensionCommit": "0793b1b5",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 1639406669358106687,
             "name": "Yaoi Fan Club",
             "lang": "pt-BR",
             "baseUrl": "https://yaoifanclub.com",
-            "status": "PASS",
+            "status": "DOWN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,40 +22,38 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "PASS",
-                    "durationMs": 1532,
+                    "status": "WARN",
+                    "durationMs": 2836,
                     "message": null,
-                    "notes": [],
+                    "notes": [
+                        "home page returned HTTP 523"
+                    ],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "PASS",
-                    "durationMs": 5557,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Parceiros Secretos -> 2978",
-                        "Em Foco -> 2970",
-                        "Best Actor’s Life: Take Two -> 3015"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 7082,
+                    "message": "the site's origin server is not responding (HTTP 523); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 523"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "latest",
-                    "status": "PASS",
-                    "durationMs": 1305,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "Na ponta da Espada -> 3087",
-                        "Entre os Anos -> 3085",
-                        "Em Chamas -> 3082"
-                    ]
+                    "status": "DOWN",
+                    "durationMs": 2549,
+                    "message": "the site's origin server is not responding (HTTP 523); the source is not at fault",
+                    "notes": [
+                        "eu.kanade.tachiyomi.network.HttpException: HTTP error 523"
+                    ],
+                    "samples": []
                 },
                 {
                     "name": "filters",
                     "status": "PASS",
-                    "durationMs": 1,
+                    "durationMs": 2,
                     "message": null,
                     "notes": [],
                     "samples": [
@@ -63,64 +61,81 @@
                     ]
                 },
                 {
-                    "name": "search",
-                    "status": "PASS",
-                    "durationMs": 899,
-                    "message": null,
+                    "name": "chapters",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Parceiros Secretos -> 2978"
-                    ]
+                    "samples": []
                 },
                 {
-                    "name": "chapters",
-                    "status": "PASS",
-                    "durationMs": 954,
-                    "message": null,
+                    "name": "search",
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
-                    "samples": [
-                        "Capítulo 114 - Extra Especial -> capitulo-114",
-                        "Capítulo 113 - Extra 02 - Parte 02 -> capitulo-113",
-                        "Capítulo 112 - Extra 02 - Parte 01 -> capitulo-112"
-                    ]
+                    "samples": []
                 },
                 {
                     "name": "pages",
-                    "status": "PASS",
-                    "durationMs": 1002,
-                    "message": null,
-                    "notes": [],
-                    "samples": [
-                        "https://yaoifanclub.com/wp-content/uploads/WP-manga/data/manga_6a9df7b55fbc7/29dd2eba889aa983147239fb29fd9b06/1.webp",
-                        "https://yaoifanclub.com/wp-content/uploads/WP-manga/data/manga_6a9df7b55fbc7/29dd2eba889aa983147239fb29fd9b06/2.webp",
-                        "https://yaoifanclub.com/wp-content/uploads/WP-manga/data/manga_6a9df7b55fbc7/29dd2eba889aa983147239fb29fd9b06/3.webp"
-                    ]
-                },
-                {
-                    "name": "images",
-                    "status": "PASS",
-                    "durationMs": 1135,
-                    "message": null,
+                    "status": "SKIP",
+                    "durationMs": 0,
+                    "message": "no manga available from popular or latest",
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-11-29T12:04:25.636904236Z",
+    "comparedTo": "2026-11-30T14:19:47.722073208Z",
     "changes": [
         {
             "source": "Yaoi Fan Club",
             "lang": "pt-BR",
-            "scenario": null,
-            "from": null,
-            "to": "PASS"
+            "scenario": "connectivity",
+            "from": "PASS",
+            "to": "WARN"
         },
         {
-            "source": ":src:pt:yaoifanclub",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
+            "source": "Yaoi Fan Club",
+            "lang": "pt-BR",
+            "scenario": "popular",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Yaoi Fan Club",
+            "lang": "pt-BR",
+            "scenario": "latest",
+            "from": "PASS",
+            "to": "DOWN"
+        },
+        {
+            "source": "Yaoi Fan Club",
+            "lang": "pt-BR",
+            "scenario": "chapters",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Yaoi Fan Club",
+            "lang": "pt-BR",
+            "scenario": "search",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Yaoi Fan Club",
+            "lang": "pt-BR",
+            "scenario": "pages",
+            "from": "PASS",
+            "to": "SKIP"
+        },
+        {
+            "source": "Yaoi Fan Club",
+            "lang": "pt-BR",
+            "scenario": "images",
+            "from": "PASS",
             "to": null
         }
     ],

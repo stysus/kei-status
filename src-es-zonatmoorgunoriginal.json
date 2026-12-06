@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:40:47.859470683Z",
+    "generatedAt": "2026-12-06T12:15:23.737720270Z",
     "module": ":src:es:zonatmoorgunoriginal",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 7391754027638645731,
             "name": "ZonaTMO.org (unoriginal)",
             "lang": "es",
             "baseUrl": "https://zonatmo.org",
-            "status": "BLOCKED",
+            "status": "PASS",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,33 +22,35 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 104,
+                    "status": "PASS",
+                    "durationMs": 551,
                     "message": null,
-                    "notes": [
-                        "home page returned HTTP 403"
-                    ],
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "BLOCKED",
-                    "durationMs": 50,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from zonatmo.org (HTTP 403)"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 314,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "La Ventura Del Caballero Blanco -> /biblioteca?title=la ventura del caballero blanco&type=manhwa",
+                        "Jinx -> /biblioteca?title=jinx&type=manhwa",
+                        "Marea baja en el Crepúsculo -> /biblioteca?title=marea baja en el crepúsculo&type=manhwa"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "BLOCKED",
-                    "durationMs": 910,
-                    "message": "Cloudflare anti-bot challenge; the source needs a browser session that passes it",
-                    "notes": [
-                        "eu.kanade.tachiyomi.network.interceptor.AntiBotChallengeException: Cloudflare challenge from zonatmo.org (HTTP 403)"
-                    ],
-                    "samples": []
+                    "status": "PASS",
+                    "durationMs": 487,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "Kamen Rider SPIRITS: Forget Memories -> /biblioteca?title=kamen rider spirits: forget memories&type=manga",
+                        "Sensei, Watashi wo Koroshite -> /biblioteca?title=sensei, watashi wo koroshite&type=manga",
+                        "El fénix de los nueve cielos -> /biblioteca?title=el fénix de los nueve cielos&type=manhua"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -61,47 +63,100 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 1031,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "La Ventura Del Caballero Blanco -> /biblioteca?title=la ventura del caballero blanco&type=manhwa"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 747,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Capítulo 30 -> /view_uploads/985018",
+                        "Capítulo 29 -> /view_uploads/978791",
+                        "Capítulo 28 -> /view_uploads/975646"
+                    ]
                 },
                 {
                     "name": "pages",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "status": "PASS",
+                    "durationMs": 383,
+                    "message": null,
+                    "notes": [],
+                    "samples": [
+                        "https://storage2.zonatmo.org/chapters/985018/96634408fdbe1c1dcd097dec1074d86f.webp",
+                        "https://storage2.zonatmo.org/chapters/985018/e3db1835e2baa48c212052e80506d9a3.webp",
+                        "https://storage.zonatmo.org/chapters/985018/c1126f34ab0bdfaec71ef7846a8a8ef3.webp"
+                    ]
+                },
+                {
+                    "name": "images",
+                    "status": "PASS",
+                    "durationMs": 45,
+                    "message": null,
                     "notes": [],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:29:39.295694608Z",
+    "comparedTo": "2026-12-04T04:40:47.859470683Z",
     "changes": [
         {
             "source": "ZonaTMO.org (unoriginal)",
             "lang": "es",
-            "scenario": null,
-            "from": null,
-            "to": "BLOCKED"
+            "scenario": "connectivity",
+            "from": "WARN",
+            "to": "PASS"
         },
         {
-            "source": ":src:es:zonatmoorgunoriginal",
-            "lang": "",
-            "scenario": null,
-            "from": "FAIL",
-            "to": null
+            "source": "ZonaTMO.org (unoriginal)",
+            "lang": "es",
+            "scenario": "popular",
+            "from": "BLOCKED",
+            "to": "PASS"
+        },
+        {
+            "source": "ZonaTMO.org (unoriginal)",
+            "lang": "es",
+            "scenario": "latest",
+            "from": "BLOCKED",
+            "to": "PASS"
+        },
+        {
+            "source": "ZonaTMO.org (unoriginal)",
+            "lang": "es",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "ZonaTMO.org (unoriginal)",
+            "lang": "es",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "ZonaTMO.org (unoriginal)",
+            "lang": "es",
+            "scenario": "pages",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "ZonaTMO.org (unoriginal)",
+            "lang": "es",
+            "scenario": "images",
+            "from": null,
+            "to": "PASS"
         }
     ],
     "throttledHosts": []

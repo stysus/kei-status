@@ -1,16 +1,16 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T04:41:42.283268053Z",
+    "generatedAt": "2026-12-06T12:14:06.377444905Z",
     "module": ":src:fr:scanmanga",
     "sourceRoot": "",
-    "extensionCommit": "df27a074",
+    "extensionCommit": "2dab4900",
     "sources": [
         {
             "sourceId": 2062108502806113139,
             "name": "Scan-Manga",
             "lang": "fr",
             "baseUrl": "https://m.scan-manga.com",
-            "status": "FAIL",
+            "status": "WARN",
             "scenarios": [
                 {
                     "name": "metadata",
@@ -22,29 +22,37 @@
                 },
                 {
                     "name": "connectivity",
-                    "status": "WARN",
-                    "durationMs": 108,
+                    "status": "PASS",
+                    "durationMs": 686,
                     "message": null,
-                    "notes": [
-                        "home page returned HTTP 404"
-                    ],
+                    "notes": [],
                     "samples": []
                 },
                 {
                     "name": "popular",
-                    "status": "FAIL",
-                    "durationMs": 25,
-                    "message": "HTTP error 404",
+                    "status": "PASS",
+                    "durationMs": 304,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Swordmaster's Youngest Son -> /10834-12372/Swordmaster-s-Youngest-Son.html",
+                        "Damn Reincarnation -> /11086-17226/Damn-Reincarnation.html",
+                        "A Dragonslayer's Peerless Regression -> /14952/A-Dragonslayer-s-Peerless-Regression.html"
+                    ]
                 },
                 {
                     "name": "latest",
-                    "status": "FAIL",
-                    "durationMs": 10,
-                    "message": "HTTP error 404",
-                    "notes": [],
-                    "samples": []
+                    "status": "WARN",
+                    "durationMs": 373,
+                    "message": null,
+                    "notes": [
+                        "duplicate manga urls: [/17524/Wild-Dog.html]"
+                    ],
+                    "samples": [
+                        "Wild Dog -> /17524/Wild-Dog.html",
+                        "Hirahirahira -> /17522/Hirahirahira.html",
+                        "Unnamed Memory -> /9326/Unnamed-Memory.html"
+                    ]
                 },
                 {
                     "name": "filters",
@@ -57,47 +65,76 @@
                     ]
                 },
                 {
-                    "name": "chapters",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "search",
+                    "status": "PASS",
+                    "durationMs": 320,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Swordmaster's Youngest Son -> /10834-12372/Swordmaster-s-Youngest-Son.html"
+                    ]
                 },
                 {
-                    "name": "search",
-                    "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
+                    "name": "chapters",
+                    "status": "PASS",
+                    "durationMs": 326,
+                    "message": null,
                     "notes": [],
-                    "samples": []
+                    "samples": [
+                        "Ch. 224 -> /lecture-en-ligne/Swordmaster-s-Youngest-Son-Chapitre-224-FR_587961.html",
+                        "Ch. 223 -> /lecture-en-ligne/Swordmaster-s-Youngest-Son-Chapitre-223-FR_586444.html",
+                        "Ch. 222 -> /lecture-en-ligne/Swordmaster-s-Youngest-Son-Chapitre-222-FR_585010.html"
+                    ]
                 },
                 {
                     "name": "pages",
                     "status": "SKIP",
-                    "durationMs": 0,
-                    "message": "no manga available from popular or latest",
-                    "notes": [],
+                    "durationMs": 56,
+                    "message": "not supported by this source",
+                    "notes": [
+                        "java.lang.UnsupportedOperationException: CUSTOM_REQUEST_HEADERS is not supported on this WebView (requires Chromium 142+)"
+                    ],
                     "samples": []
                 }
             ]
         }
     ],
-    "comparedTo": "2026-12-03T02:29:39.297633571Z",
+    "comparedTo": "2026-12-04T04:41:42.283268053Z",
     "changes": [
         {
             "source": "Scan-Manga",
             "lang": "fr",
-            "scenario": null,
-            "from": null,
-            "to": "FAIL"
+            "scenario": "connectivity",
+            "from": "WARN",
+            "to": "PASS"
         },
         {
-            "source": ":src:fr:scanmanga",
-            "lang": "",
-            "scenario": null,
+            "source": "Scan-Manga",
+            "lang": "fr",
+            "scenario": "popular",
             "from": "FAIL",
-            "to": null
+            "to": "PASS"
+        },
+        {
+            "source": "Scan-Manga",
+            "lang": "fr",
+            "scenario": "latest",
+            "from": "FAIL",
+            "to": "WARN"
+        },
+        {
+            "source": "Scan-Manga",
+            "lang": "fr",
+            "scenario": "search",
+            "from": "SKIP",
+            "to": "PASS"
+        },
+        {
+            "source": "Scan-Manga",
+            "lang": "fr",
+            "scenario": "chapters",
+            "from": "SKIP",
+            "to": "PASS"
         }
     ],
     "throttledHosts": []
